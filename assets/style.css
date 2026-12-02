@@ -5,9 +5,8 @@
    COLOUR white ground, ink, Tübingen red #a51e37, gold #b4a069
    TYPE Source Serif 4 for headings + Source Sans 3 for text
    LAYOUT laptop: name left, portrait/contact right, sticky nav below; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15130f);--ink:light-dark(#1d1b19,#ece8e1);--mute:light-dark(#5f5a54,#a9a299);--line:light-dark(#e6e1da,#2e2a25);--soft:light-dark(#f7f4ef,#1d1a16);--red:light-dark(#a51e37,#e2677d);--gold:light-dark(#8d7a3e,#cdb874)}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1d1b19;--mute:#5f5a54;--line:#e6e1da;--soft:#f7f4ef;--red:#a51e37;--gold:#8d7a3e}
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
 a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:3px}
