@@ -1,13 +1,19 @@
-interests:
-  - Adiabatic perturbation theory and multiscale problems in quantum mechanics
-  - Semiclassical and microlocal analysis
-  - Geometric and topological effects in quantum mechanics
-  - Exponential asymptotics
-  - Rigorous models in quantum field theory and the ultraviolet problem
-  - Bohmian mechanics and foundations of quantum mechanics
-# Projects and roles: "text" may contain simple HTML links.
-roles:
-  - '<a href="https://www.trr352.de/">CRC TR 352</a> Mathematics of many-body quantum systems and their collective phenomena'
-  - '<a href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/dfg-research-unit-for-5413/">Research Unit FOR 5413</a> Long-range interacting quantum spin systems out of equilibrium: experiment, theory and mathematics'
-  - '<a href="https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/">Center for Quantum Science</a> Tübingen'
-  - '<b>Editor</b> of <a href="https://elibm.org/DM">Documenta Mathematica</a>, <a href="https://www.springer.com/journal/11005">Letters in Mathematical Physics</a> and <a href="https://www.worldscientific.com/worldscinet/rmp">Reviews in Mathematical Physics</a>'
+# Short research description. Each entry is one paragraph (simple HTML allowed).
+text:
+  - "My research is in mathematical physics, with a focus on the rigorous analysis of quantum systems with many degrees of freedom. In recent years my group has worked on adiabatic theorems and linear response theory for infinitely extended lattice systems, on locality and Lieb-Robinson bounds, including systems with long-range interactions, on the stability and classification of gapped phases, and on the quantum Hall effect and other topological phenomena in interacting fermion systems. Further topics are the locality of thermal equilibrium states and typicality and thermalization in large quantum systems."
+  - "A second, long-standing line of work concerns the foundations of quantum mechanics and Bohmian mechanics, including Hamiltonians with interior-boundary conditions as a route to quantum field theories without ultraviolet divergence."
+
+# Projects and centres, shown with their logos. Leave "logo" empty for a text-only entry.
+projects:
+  - name: "CRC TR 352: Mathematics of many-body quantum systems and their collective phenomena"
+    url: https://www.trr352.de/
+    logo: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/logosfb.jpg
+  - name: "DFG Research Unit FOR 5413: Long-range interacting quantum spin systems out of equilibrium"
+    url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/dfg-research-unit-for-5413/
+    logo: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/logo.jpg
+  - name: "Center for Quantum Science, Tübingen"
+    url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/
+    logo: ""
+
+# Editorial work (simple HTML allowed)
+editor: 'Editor of <a href="https://elibm.org/DM">Documenta Mathematica</a>, <a href="https://www.springer.com/journal/11005">Letters in Mathematical Physics</a> and <a href="https://www.worldscientific.com/worldscinet/rmp">Reviews in Mathematical Physics</a>.'

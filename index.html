@@ -13,12 +13,15 @@
 <link rel="stylesheet" href="assets/style.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span>Eberhard Karls Universität Tübingen · Fachbereich Mathematik</span><a href="https://www.math.uni-tuebingen.de/de/forschung/maphy">Mathematical Physics group</a></div></div>
+<div class="topbar"><div class="wrap">
+  <a href="{{ site.university_url }}"><img src="{{ site.logo }}" alt="{{ site.university }}"></a>
+  <div class="links"><a href="{{ site.department_url }}">{{ site.department }}</a><a href="{{ site.group_url }}">{{ site.group }} group</a></div>
+</div></div>
 
 <header><div class="wrap">
   <div>
     <h1>{{ site.name }}</h1>
-    <p class="role"><b>{{ site.position }}</b><br>{{ site.group }}</p>
+    <p class="role"><b>{{ site.position }}</b><br><a href="{{ site.group_url }}">{{ site.group }}</a> · <a href="{{ site.department_url }}">{{ site.department }}</a><br><a href="{{ site.university_url }}">{{ site.university }}</a></p>
     <p class="lead">{{ site.intro }}</p>
   </div>
   <aside class="card" aria-label="Contact">
@@ -37,16 +40,18 @@
 
 <main class="wrap">
   <section id="research">
-    <h2>Research interests</h2>
-    <ul class="interests">
-      {% for i in site.data.research.interests %}<li>{{ i }}</li>
-      {% endfor %}
-    </ul>
-    <h3 class="sub">Projects and roles</h3>
-    <ul class="roles">
-      {% for r in site.data.research.roles %}<li>{{ r }}</li>
-      {% endfor %}
-    </ul>
+    <h2>Research</h2>
+    <div class="research">
+      <div>{% for p in site.data.research.text %}<p>{{ p }}</p>{% endfor %}</div>
+      <div class="side">
+        <h3>Projects and centres</h3>
+        <ul class="projects">
+          {% for pr in site.data.research.projects %}<li><a href="{{ pr.url }}"><span class="logo">{% if pr.logo != "" %}<img src="{{ pr.logo }}" alt="" loading="lazy">{% else %}<span>Quantum Science</span>{% endif %}</span><span>{{ pr.name }}</span></a></li>
+          {% endfor %}
+        </ul>
+        <p class="editor">{{ site.data.research.editor }}</p>
+      </div>
+    </div>
   </section>
 
   <section id="teaching">
@@ -64,8 +69,8 @@
     <h2>Books</h2>
     <div class="books">
       {% for b in site.data.books %}<div class="book">
-        <div class="cover" style="background:{{ b.color }}"><span>{{ b.short }}</span><small>{{ b.year }}</small></div>
-        <div><h3>{% if b.url %}<a href="{{ b.url }}" style="color:inherit;text-decoration:none">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3><p>{{ b.authors }}<br>{{ b.publisher }}, {{ b.year }}</p></div>
+        <img src="{{ b.cover }}" alt="Cover of {{ b.title }}" loading="lazy">
+        <div><h3>{% if b.url %}<a href="{{ b.url }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3><p>{{ b.authors }}<br>{{ b.publisher }}, {{ b.year }}</p></div>
       </div>
       {% endfor %}
     </div>
@@ -100,7 +105,7 @@
   </section>
 </main>
 
-<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }}</span><span>Last updated {{ site.last_updated }}</span></div></footer>
+<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></span><span>Last updated {{ site.last_updated }}</span></div></footer>
 
 <script>
 {

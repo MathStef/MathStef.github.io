@@ -1,8 +1,14 @@
 # Basic information shown at the top of the page
 name: Stefan Teufel
 position: Professor of Mathematics
-group: Mathematical Physics, University of Tübingen
-intro: I work on the mathematics of quantum mechanics, including adiabatic and multiscale problems, semiclassical analysis, topological phases of matter and the foundations of quantum theory.
+university: University of Tübingen
+university_url: https://uni-tuebingen.de/
+department: Department of Mathematics
+department_url: https://www.math.uni-tuebingen.de/
+group: Mathematical Physics
+group_url: https://www.math.uni-tuebingen.de/de/forschung/maphy
+logo: https://www.math.uni-tuebingen.de/++theme++Uni-Tue-CD-v2.1/img/Logo_Universitaet_Tuebingen.svg
+intro: I work on the mathematics of quantum many-body systems, in particular adiabatic theory and linear response, locality, topological phases of matter, and the foundations of quantum mechanics.
 email: stefan.teufel@uni-tuebingen.de
 phone: +49 7071 29 74315
 office: C4 A39, Auf der Morgenstelle 10
