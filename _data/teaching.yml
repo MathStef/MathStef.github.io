@@ -1,0 +1,18 @@
+# Teaching. Each block is one card on the page.
+- title: Winter semester 2026/27
+  url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/lehrveranstaltungen-ws2026-27
+  items:
+    - name: Operator Algebras in Mathematical Physics
+      url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/opal/home
+    - name: Oberseminar Mathematical Physics
+      url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/oberseminar-mathematical-physics/os_maphy
+    - name: Romseminar
+- title: Summer semester 2026
+  url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ss-2026/lehrveranstaltungen-ss2026
+  text: Research semester
+- title: Course archive
+  url: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/lehre-st
+  text: All lectures and seminars since summer semester 2015.
+- title: Master in Mathematical Physics
+  url: https://www.math.uni-tuebingen.de/en/mmp/master-in-mathematical-physics
+  text: Information for prospective students.
