@@ -4,6 +4,6 @@
     <time datetime="{{ n.date }}">{% if de %}{% assign m = n.date | date: "%-m" | minus: 1 %}{{ t.months[m] }} {{ n.date | date: "%Y" }}{% else %}{{ n.date | date: "%B %Y" }}{% endif %}</time>
     <h3>{% if n.link %}<a href="{{ n.link }}">{{ nt }}</a>{% else %}{{ nt }}{% endif %}</h3>
     <p>{{ nx }}</p>
-    {% if n.link_label %}<p class="news-link"><a href="{{ n.link }}">{{ n.link_label }} →</a></p>{% endif %}
+    {% if n.link_label %}<p class="news-link"><a href="{{ n.link }}">{% if de and n.link_label_de %}{{ n.link_label_de }}{% else %}{{ n.link_label }}{% endif %} →</a></p>{% endif %}
   </div>
 </article>

@@ -12,7 +12,7 @@ The site rebuilds within about a minute.
 | Intro sentence, research text, editorial roles, all labels (English) | `_data/en.yml` |
 | The same in German | `_data/de.yml` |
 | Email, phone, office, links | `_config.yml` |
-| News (newest at the top; the home page shows three, older ones move to "Past news" automatically; images in `assets/img/news/`) | `_data/news.yml` |
+| News (newest at the top; the home page shows the newest four (`news_count` in `_config.yml`), older ones move to "Past news" automatically; images in `assets/img/news/`) | `_data/news.yml` |
 | Recent papers on the home page (one list for both languages; titles are not translated) | `_data/publications.yml` |
 | Complete list on the "All publications" page (`/publications/`, `/de/publications/`) | `_data/all_publications.yml` |
 | Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |

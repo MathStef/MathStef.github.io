@@ -21,7 +21,7 @@
 <main class="wrap">
   <section id="news">
     <h2>{{ t.nav_news }}</h2>
-    <div class="news">{% assign recent = site.data.news | slice: 0, 3 %}{% for n in recent %}{% include news-item.html n=n %}{% endfor %}</div>
+    <div class="news">{% assign recent = site.data.news | slice: 0, site.news_count %}{% for n in recent %}{% include news-item.html n=n %}{% endfor %}</div>
     <p class="older"><a href="{% if de %}/de{% endif %}/news/">{{ t.past_news }} →</a></p>
   </section>
 

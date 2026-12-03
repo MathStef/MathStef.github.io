@@ -6,7 +6,7 @@
 <main class="wrap">
   <section id="news">
     <h2>{{ t.past_news }}</h2>
-    {% assign past = site.data.news | slice: 3, 1000 %}
+    {% assign past = site.data.news | slice: site.news_count, 1000 %}
     {% if past.size > 0 %}<div class="news">{% for n in past %}{% include news-item.html n=n %}{% endfor %}</div>
     {% else %}<p class="muted">{{ t.no_past_news }}</p>{% endif %}
   </section>

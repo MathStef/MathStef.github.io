@@ -6,3 +6,4 @@ phone: +49 7071 29 74315
 office: C4 A39, Auf der Morgenstelle 10
 
 exclude: [README.md]
+news_count: 4   # how many news items the home page shows; older ones go to Past news
