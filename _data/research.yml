@@ -5,12 +5,12 @@ projects:
     name_de: "SFB/TRR 352: Mathematik der Vielteilchen-Quantensysteme und ihrer kollektiven Phänomene"
     short: "TRR 352"
     url: https://www.trr352.de/
-    logo: /assets/img/logo-trr352.png
+    logo: /assets/img/logo-trr352.jpg
   - name: "DFG Research Unit FOR 5413: Long-range interacting quantum spin systems out of equilibrium"
     name_de: "DFG-Forschungsgruppe FOR 5413: Long-range interacting quantum spin systems out of equilibrium"
     short: "FOR 5413"
     url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/dfg-research-unit-for-5413/
-    logo: ""
+    logo: /assets/img/logo-for5413.jpg
   - name: "Center for Quantum Science, Tübingen"
     short: "Quantum Science"
     url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/
