@@ -107,10 +107,10 @@ footer a{color:#fff}
 .courses a{color:var(--ink)}
 /* news */
 .news{display:grid;gap:26px}
-.news-item{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start}
+.news-item{display:grid;grid-template-columns:250px 1fr;gap:24px;align-items:start}
 .news-item+.news-item{border-top:1px solid var(--line);padding-top:26px}
 .news-img{position:relative;display:flex;align-items:flex-end;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#000));color:#fff;font:600 15px/1.25 "Source Serif 4",serif;padding:12px;text-decoration:none}
-.news-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:6px}
+.news-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:2px}
 .news-item time{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px}
 .news-item h3{margin:0 0 8px;font-size:1.15rem}
 .news-item p{margin:0 0 8px}
