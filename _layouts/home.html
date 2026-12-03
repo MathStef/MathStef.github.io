@@ -72,14 +72,16 @@
       <span class="count" id="count"></span>
     </div>
     <div id="pub-list">
-      {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+      {% assign cutoff = site.time | date: "%Y" | plus: 0 | minus: site.recent_years | plus: 1 %}
+      {% assign recent = site.data.all_publications | where_exp: "p", "p.year >= cutoff" %}
+      {% assign groups = recent | group_by: "year" | sort: "name" | reverse %}
       {% for g in groups %}<div class="year">
         <h3>{{ g.name }}</h3>
         <ul class="pubs">
-          {% for p in g.items %}<li data-type="{% if p.journal == '' %}preprint{% else %}journal{% endif %}">
+          {% for p in g.items %}<li data-type="{% if p.type == 'preprint' %}preprint{% else %}journal{% endif %}">
             <span class="t">{{ p.title }}</span><span class="a">{{ p.authors }}</span><br>
-            <span class="v">{% if p.journal == '' %}Preprint{% else %}{{ p.journal }}{% endif %}</span>{% if p.journal == '' %}<span class="tag">preprint</span>{% endif %}
-            <span class="links"> · {% if p.link != '' %}<a href="{{ p.link }}">{{ t.journal }}</a>{% endif %}{% if p.arxiv != '' %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span>
+            <span class="v">{% if p.venue and p.venue != "" %}{{ p.venue }}{% else %}Preprint{% endif %}</span>{% if p.type != "article" %}<span class="tag">{{ t["tag_" | append: p.type] }}</span>{% endif %}
+            <span class="links">{% if p.doi or p.arxiv %} · {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span>
           </li>
           {% endfor %}
         </ul>

@@ -13,8 +13,7 @@ The site rebuilds within about a minute.
 | The same in German | `_data/de.yml` |
 | Email, phone, office, links | `_config.yml` |
 | News (newest at the top; the home page shows the newest four (`news_count` in `_config.yml`), older ones move to "Past news" automatically; images in `assets/img/news/`) | `_data/news.yml` |
-| Recent papers on the home page (one list for both languages; titles are not translated) | `_data/publications.yml` |
-| Complete list on the "All publications" page (`/publications/`, `/de/publications/`) | `_data/all_publications.yml` |
+| All papers (one list for both languages; titles are not translated). The home page shows the last `recent_years` years (set in `_config.yml`, currently 5); the "All publications" page (`/publications/`) shows everything | `_data/all_publications.yml` |
 | Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |
 | Projects and logos | `_data/research.yml` |
 | Books | `_data/books.yml` |
@@ -26,18 +25,14 @@ The English page is at `/`, the German page at `/de/`.
 
 ### Adding a paper
 
-Copy an existing block at the top of `_data/publications.yml` and change it:
+Copy an existing line at the top of `_data/all_publications.yml` and change it:
 
 ```yaml
-- year: 2026
-  authors: "A. Author, S. Teufel"
-  title: "Title of the paper"
-  journal: ""          # empty for a preprint, e.g. "Commun. Math. Phys. 407" once published
-  arxiv: "2612.01234"
-  link: ""             # journal URL, optional
+- {year: 2026, type: preprint, authors: "A. Author, S. Teufel", title: "Title of the paper", venue: "", arxiv: "2612.01234"}
 ```
 
-Indentation matters: keep two spaces before `authors`, `title` and the others.
+`type` is one of `article`, `preprint`, `chapter`, `book`. Once published, set `type: article`, fill in `venue`
+(e.g. `"Commun. Math. Phys. 407, 12 (2027)"`) and add `doi: "10.…"`.
 
 ## Publishing
 
