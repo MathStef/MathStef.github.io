@@ -17,7 +17,7 @@ Auf der Morgenstelle 10<br>
 Germany
 </address>
 
-Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+Email: {% include email.html %}<br>
 Phone: {{ site.phone }}
 
 ### Responsible for content according to § 18 (2) MStV

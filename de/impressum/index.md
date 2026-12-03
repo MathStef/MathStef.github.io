@@ -17,7 +17,7 @@ Auf der Morgenstelle 10<br>
 Deutschland
 </address>
 
-E-Mail: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+E-Mail: {% include email.html %}<br>
 Telefon: {{ site.phone }}
 
 ### Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV

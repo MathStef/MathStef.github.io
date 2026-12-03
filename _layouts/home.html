@@ -7,7 +7,7 @@
   <aside class="card" aria-label="{{ t.contact }}">
     <img class="portrait" src="/assets/portrait.jpg" alt="{{ site.name }}">
     <dl>
-      <dt>{{ t.email }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+      <dt>{{ t.email }}</dt><dd>{% include email.html %}</dd>
       <dt>{{ t.phone }}</dt><dd>{{ site.phone }}</dd>
       <dt>{{ t.office }}</dt><dd>{{ site.office }}<br>{{ t.city }}</dd>
     </dl>
