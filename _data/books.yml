@@ -4,7 +4,7 @@
   publisher: "Trends in Mathematics, Birkhäuser"
   year: 2013
   color: "#2f5d62"
-  cover: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/microlocal-methods.jpg
+  cover: /assets/img/cover-microlocal.jpg
   url: http://www.springer.com/birkhauser/mathematics/book/978-3-0348-0465-3
 - title: "Bohmian Mechanics: The Physics and Mathematics of Quantum Theory"
   short: "Bohmian Mechanics"
@@ -12,7 +12,7 @@
   publisher: "Springer"
   year: 2009
   color: "#7a2434"
-  cover: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/bohmian-mechanics.jpg
+  cover: /assets/img/cover-bohmian.jpg
   url: http://www.springer.com/physics/quantum+physics/book/978-3-540-89343-1
 - title: "Adiabatic Perturbation Theory in Quantum Dynamics"
   short: "Adiabatic Perturbation Theory in Quantum Dynamics"
@@ -20,5 +20,5 @@
   publisher: "Lecture Notes in Mathematics 1821, Springer"
   year: 2003
   color: "#c9a227"
-  cover: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/adiabatic-perturbation.jpg
+  cover: /assets/img/cover-adiabatic.jpg
   url: http://www.springer.com/physics/theoretical,+mathematical+%26+computational+physics/book/978-3-540-40723-2
