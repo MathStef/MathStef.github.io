@@ -13,15 +13,11 @@ Prof. Dr. Stefan Teufel, address and contact details in the [legal notice](/impr
 
 ### No cookies, no tracking
 
-This website sets no cookies and uses no analytics or tracking tools. Fonts are served by this website itself; no data is sent to Google.
+This website sets no cookies and uses no analytics or tracking tools. All content, including fonts, is served by this website itself; no third-party resources are loaded.
 
 ### Hosting by GitHub Pages
 
 The website is served by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you open a page, GitHub processes technically necessary data such as your IP address, date and time, the page requested and browser information, in order to deliver the page and keep the service secure. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in providing the website securely and reliably). Data may be transferred to the USA; GitHub is certified under the EU-U.S. Data Privacy Framework. Details: [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
-### University of Tübingen logo
-
-The university logo is loaded from the University of Tübingen's server, which technically requires transmitting your IP address to the university.
 
 ### Contact by email
 
