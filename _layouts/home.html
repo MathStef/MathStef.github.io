@@ -47,7 +47,7 @@
       <div class="side">
         <h3>{{ t.projects }}</h3>
         <ul class="projects">
-          {% for pr in site.data.research.projects %}<li><a href="{{ pr.url }}"><span class="logo">{% if pr.logo != "" %}<img src="{{ pr.logo }}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'{{ pr.short }}'}))">{% else %}<span>Quantum Science</span>{% endif %}</span><span>{% if de and pr.name_de %}{{ pr.name_de }}{% else %}{{ pr.name }}{% endif %}</span></a></li>
+          {% for pr in site.data.research.projects %}<li><a href="{{ pr.url }}"><span class="logo">{% if pr.logo != "" %}<img src="{{ pr.logo }}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'{{ pr.short }}'}))">{% else %}<span>{{ pr.short }}</span>{% endif %}</span><span>{% if de and pr.name_de %}{{ pr.name_de }}{% else %}{{ pr.name }}{% endif %}</span></a></li>
           {% endfor %}
         </ul>
         <p class="editor">{{ t.editor }}</p>
