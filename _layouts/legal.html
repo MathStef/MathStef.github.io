@@ -1,0 +1,14 @@
+{% include top.html %}
+<nav aria-label="Sections"><div class="wrap">
+  <a href="{% if de %}/de{% endif %}/">← {{ site.name }}</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="legal-text">
+    <h2>{{ t[page.title] }}</h2>
+    {{ content }}
+  </section>
+</main>
+{% include footer.html %}
+</body>
+</html>
