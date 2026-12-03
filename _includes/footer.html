@@ -1,2 +1,2 @@
-<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · {% include email.html %}</span><span class="legal"><a href="{{ t.imprint_url }}">{{ t.imprint }}</a> · <a href="{{ t.privacy_url }}">{{ t.privacy }}</a></span><span>{{ t.last_updated }}</span></div></footer>
+<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · {% include email.html code=t.contact_code hint=t.contact_hint %}</span><span class="legal"><a href="{{ t.imprint_url }}">{{ t.imprint }}</a> · <a href="{{ t.privacy_url }}">{{ t.privacy }}</a></span><span>{{ t.last_updated }}</span></div></footer>
 <script>document.querySelectorAll("a.em").forEach(function(a){var e=atob(a.dataset.e).split("").reverse().join("");a.textContent=e;a.href="mailto:"+e;});</script>

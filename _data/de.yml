@@ -49,3 +49,5 @@ imprint: Impressum
 imprint_url: /de/impressum/
 privacy: Datenschutz
 privacy_url: /de/datenschutz/
+contact_code: dWUuc2xlZnVldEB0a2F0bm9r   # kontakt [at] teufels.eu, encoded against spam crawlers
+contact_hint: "kontakt [at] teufels [dot] eu"
