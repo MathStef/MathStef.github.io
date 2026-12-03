@@ -60,7 +60,7 @@
     lautet die Antwort: kaum. Störungen, die nur in einem Randstreifen wirken, lassen Observablen
     im Inneren praktisch unverändert, und ihr Einfluss fällt mit dem Abstand zum Rand ab. In diesem
     Sinn sind Zustände niedriger Energie lokal bestimmt.
-  image: /assets/img/news/local.jpg
+  image: /assets/img/news/local.jpg?v=2
   short: "Local determination"
   color: "#9a8247"
   link: https://arxiv.org/abs/2610.40337
