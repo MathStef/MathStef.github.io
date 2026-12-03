@@ -2,7 +2,7 @@
 # The home page shows the first news_count items (set in _config.yml, currently 4); older ones appear automatically on the "Past news" page.
 # To add news: put a new entry at the TOP. Image (optional) goes in /assets/img/news/.
 # Fields: date (YYYY-MM-DD), title, title_de (optional), text, text_de, image, short (label shown
-# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de (optional).
+# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de and link_de (optional German versions).
 
 - date: 2026-11-26
   title: "CRC TRR 352 funded for another four years"
@@ -78,3 +78,22 @@
   color: "#2a2421"
   link: https://arxiv.org/abs/2606.26256
   link_label: "arXiv:2606.26256"
+
+- date: 2026-03-27
+  title: "Research Unit FOR 5413 extended for a second funding period"
+  title_de: "Forschungsgruppe FOR 5413 für eine zweite Förderperiode verlängert"
+  text: >-
+    The DFG has extended our Tübingen Research Unit FOR 5413 "Long-range interacting quantum spin
+    systems out of equilibrium: Experiment, Theory and Mathematics" for a second funding period.
+    The unit brings together experimental physics, theoretical physics and mathematics.
+  text_de: >-
+    Die DFG hat unsere Tübinger Forschungsgruppe FOR 5413 „Long-range interacting quantum spin
+    systems out of equilibrium: Experiment, Theory and Mathematics“ um eine zweite Förderperiode
+    verlängert. Die Gruppe verbindet Experimentalphysik, theoretische Physik und Mathematik.
+  image: /assets/img/logo-for5413.jpg
+  short: "FOR 5413"
+  color: "#9a8247"
+  link: https://www.dfg.de/en/service/press/press-releases/2026/press-release-no-07
+  link_de: https://www.dfg.de/de/aktuelles/neuigkeiten-themen/pressemitteilungen/2026/pressemitteilung-nr-07
+  link_label: "DFG press release"
+  link_label_de: "Pressemitteilung der DFG"
