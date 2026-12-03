@@ -86,16 +86,16 @@
   link: "https://link.springer.com/article/10.1007/s00220-025-05361-y"
 
 - year: 2025
-  authors: "B. Roos, S. Teufel, R. Tumulka, C. Vogel"
+  authors: "B. Roos, S. Sugimoto, S. Teufel, R. Tumulka, C. Vogel"
   title: "Macroscopic thermalization for highly degenerate Hamiltonians after slight perturbation"
-  journal: "J. Stat. Phys. 192"
+  journal: "J. Stat. Phys. 192, 109"
   arxiv: "2408.15832"
   link: "https://link.springer.com/article/10.1007/s10955-025-03493-y"
 
-- year: 2025
+- year: 2026
   authors: "P. Hege, M. Moscolari, S. Teufel"
   title: "Computing the spectrum and pseudospectrum of infinite-volume operators from local patches"
-  journal: "Math. Comp."
+  journal: "Math. Comp. 95, 833–866"
   arxiv: "2403.19055"
   link: "https://www.ams.org/journals/mcom/0000-000-00/S0025-5718-2025-04075-4/"
 
@@ -113,25 +113,25 @@
   arxiv: "2403.17566"
   link: "https://link.springer.com/article/10.1007/s11040-024-09495-8"
 
-- year: 2024
+- year: 2025
   authors: "S. Teufel, R. Tumulka, C. Vogel"
   title: "Canonical typicality for other ensembles than micro-canonical"
-  journal: "Ann. Henri Poincaré"
+  journal: "Ann. Henri Poincaré 26, 1477–1518"
   arxiv: "2307.15624"
   link: "https://link.springer.com/article/10.1007/s00023-024-01466-7"
 
-- year: 2024
+- year: 2025
   authors: "S. Teufel, R. Tumulka, C. Vogel"
   title: "Typical macroscopic long-time behavior for random Hamiltonians"
-  journal: "Ann. Henri Poincaré"
+  journal: "Ann. Henri Poincaré 26, 3189–3231"
   arxiv: "2303.13242"
   link: "https://link.springer.com/article/10.1007/s00023-024-01521-3"
 
-- year: 2024
+- year: 2025
   authors: "H. Cornean, M. Moscolari, S. Teufel"
   title: "From orbital magnetism to bulk-edge correspondence"
-  journal: "Ann. Henri Poincaré"
-  arxiv: "2106.13780"
+  journal: "Ann. Henri Poincaré 26, 3579–3633"
+  arxiv: "2107.13456"
   link: "https://link.springer.com/article/10.1007/s00023-024-01501-7"
 
 - year: 2023
@@ -152,7 +152,7 @@
   authors: "J. Henheik, S. Teufel, T. Wessel"
   title: "Local stability of ground states in locally gapped and weakly interacting quantum spin systems"
   journal: "Lett. Math. Phys. 112, 9"
-  arxiv: ""
+  arxiv: "2106.13780"
   link: "https://link.springer.com/article/10.1007/s11005-021-01494-y"
 
 - year: 2022
@@ -197,12 +197,12 @@
   arxiv: "1809.10235"
   link: "https://link.springer.com/article/10.1007/s10955-019-02335-y"
 
-- year: 2019
-  authors: "S. Teufel, R. Tumulka"
+- year: 2025
+  authors: "L. Frolov, S. Teufel, R. Tumulka"
   title: "Existence of Schrödinger evolution with absorbing boundary condition"
-  journal: ""
+  journal: "Math. Phys. Anal. Geom. 28, 27"
   arxiv: "1912.12057"
-  link: ""
+  link: "https://doi.org/10.1007/s11040-025-09521-3"
 
 - year: 2019
   authors: "J. Schmidt, S. Teufel, R. Tumulka"
@@ -281,19 +281,19 @@
   arxiv: "1510.03243"
   link: "http://link.springer.com/article/10.1007/s00023-016-0487-4"
 
-- year: 2015
+- year: 2016
   authors: "S. Teufel, R. Tumulka"
   title: "Avoiding ultraviolet divergence by means of interior-boundary conditions"
-  journal: ""
+  journal: "In: Quantum Mathematical Physics, Birkhäuser, 293–311"
   arxiv: "1506.00497"
-  link: ""
+  link: "https://doi.org/10.1007/978-3-319-26902-3_14"
 
-- year: 2015
+- year: 2021
   authors: "S. Teufel, R. Tumulka"
-  title: "New type of Hamiltonians without ultraviolet divergence for quantum field theories"
-  journal: ""
+  title: "Hamiltonians without ultraviolet divergence for quantum field theories"
+  journal: "Quantum Stud. Math. Found. 8, 17–35"
   arxiv: "1505.04847"
-  link: ""
+  link: "https://doi.org/10.1007/s40509-020-00223-9"
 
 - year: 2015
   authors: "S. Haag, J. Lampart, S. Teufel"

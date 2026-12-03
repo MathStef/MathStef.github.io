@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+{% assign t = site.data[page.lang] %}{% assign de = false %}{% if page.lang == "de" %}{% assign de = true %}{% endif %}
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>{% if page.title %}{{ t[page.title] }} · {% endif %}{{ site.name }}</title>
+<link rel="alternate" hreflang="en" href="https://teufels.eu{{ page.en_url }}">
+<link rel="alternate" hreflang="de" href="https://teufels.eu{{ page.de_url }}">
+<meta name="description" content="{{ site.name }}, {{ t.position }}, {{ t.university }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a href="{{ t.university_url }}"><img src="{{ site.logo }}" alt="{{ t.university }}"></a>
+  <div class="links"><a href="{{ t.department_url }}">{{ t.department }}</a><a href="{{ t.group_url }}">{{ t.group_long }}</a><span class="lang" aria-label="Language">{% if de %}<a href="{{ page.en_url }}" hreflang="en" lang="en">EN</a><b>DE</b>{% else %}<b>EN</b><a href="{{ page.de_url }}" hreflang="de" lang="de">DE</a>{% endif %}</span></div>
+</div></div>
+

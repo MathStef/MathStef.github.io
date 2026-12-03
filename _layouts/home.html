@@ -1,25 +1,4 @@
-<!doctype html>
-<html lang="{{ page.lang }}">
-{% assign t = site.data[page.lang] %}{% assign de = false %}{% if page.lang == "de" %}{% assign de = true %}{% endif %}
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light only">
-<title>{{ site.name }}</title>
-<link rel="alternate" hreflang="en" href="https://teufels.eu/">
-<link rel="alternate" hreflang="de" href="https://teufels.eu/de/">
-<meta name="description" content="{{ site.name }}, {{ t.position }}, {{ t.university }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
-</head>
-<body>
-<div class="topbar"><div class="wrap">
-  <a href="{{ t.university_url }}"><img src="{{ site.logo }}" alt="{{ t.university }}"></a>
-  <div class="links"><a href="{{ t.department_url }}">{{ t.department }}</a><a href="{{ t.group_url }}">{{ t.group_long }}</a><span class="lang" aria-label="Language">{% if de %}<a href="/" hreflang="en" lang="en">EN</a><b>DE</b>{% else %}<b>EN</b><a href="/de/" hreflang="de" lang="de">DE</a>{% endif %}</span></div>
-</div></div>
-
-<header><div class="wrap">
+{% include top.html %}<header><div class="wrap">
   <div>
     <h1>{{ site.name }}</h1>
     <p class="role"><b>{{ t.position }}</b><br><a href="{{ t.group_url }}">{{ t.group }}</a> · <a href="{{ t.department_url }}">{{ t.department }}</a><br><a href="{{ t.university_url }}">{{ t.university }}</a></p>
@@ -36,7 +15,7 @@
 </div></header>
 
 <nav aria-label="Sections"><div class="wrap">
-  <a href="#research">{{ t.nav_research }}</a><a href="#teaching">{{ t.nav_teaching }}</a><a href="#books">{{ t.nav_books }}</a><a href="#publications">{{ t.nav_publications }}</a>
+  <a href="#research">{{ t.nav_research }}</a><a href="#teaching">{{ t.nav_teaching }}</a><a href="#books">{{ t.nav_books }}</a><a href="#publications">{{ t.nav_publications }}</a><a href="{% if de %}/de{% endif %}/publications/">{{ t.all_publications }}</a>
 </div></nav>
 
 <main class="wrap">
@@ -102,11 +81,11 @@
       {% endfor %}
       <p class="empty" id="empty" hidden>{{ t.no_match }}</p>
     </div>
-    <p class="older"><a href="{{ site.older_publications }}">{{ t.older }}</a></p>
+    <p class="older"><a href="{% if de %}/de{% endif %}/publications/">{{ t.all_publications }} →</a></p>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></span><span>{{ t.last_updated }}</span></div></footer>
+{% include footer.html %}
 
 <script>
 {

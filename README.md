@@ -12,13 +12,14 @@ The site rebuilds within about a minute.
 | Intro sentence, research text, editorial roles, all labels (English) | `_data/en.yml` |
 | The same in German | `_data/de.yml` |
 | Email, phone, office, links | `_config.yml` |
-| New paper or published version of a preprint (one list for both languages; titles are not translated) | `_data/publications.yml` |
+| Recent papers on the home page (one list for both languages; titles are not translated) | `_data/publications.yml` |
+| Complete list on the "All publications" page (`/publications/`, `/de/publications/`) | `_data/all_publications.yml` |
 | Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |
 | Projects and logos | `_data/research.yml` |
 | Books | `_data/books.yml` |
 | Portrait | replace `assets/portrait.jpg` |
 | Colours and layout | `assets/style.css` |
-| Page structure (shared by both languages) | `_layouts/home.html` |
+| Page structure (shared by both languages) | `_layouts/home.html`, `_layouts/publications.html`, `_includes/` |
 
 The English page is at `/`, the German page at `/de/`.
 

@@ -33,3 +33,11 @@ journal: Zeitschrift
 of: von
 no_match: Keine Publikationen gefunden.
 older: Ältere Publikationen
+all_publications: Alle Publikationen
+type_article: Artikel
+type_preprint: Preprints
+type_books: Bücher und Kapitel
+tag_preprint: Preprint
+tag_chapter: Buchkapitel
+tag_book: Buch
+tag_thesis: Dissertation

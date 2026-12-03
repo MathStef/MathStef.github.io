@@ -33,3 +33,11 @@ journal: Journal
 of: of
 no_match: No publications match this search.
 older: Older publications
+all_publications: All publications
+type_article: Articles
+type_preprint: Preprints
+type_books: Books and chapters
+tag_preprint: preprint
+tag_chapter: chapter
+tag_book: book
+tag_thesis: thesis

@@ -1,0 +1,53 @@
+{% include top.html %}
+<nav aria-label="Sections"><div class="wrap">
+  <a href="{% if de %}/de{% endif %}/">← {{ site.name }}</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="all">
+    <h2>{{ t.all_publications }}</h2>
+    <div class="tools">
+      <input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}">
+      <button class="chip" data-f="all" aria-pressed="true">{{ t.all }}</button>
+      <button class="chip" data-f="article" aria-pressed="false">{{ t.type_article }}</button>
+      <button class="chip" data-f="preprint" aria-pressed="false">{{ t.type_preprint }}</button>
+      <button class="chip" data-f="book" aria-pressed="false">{{ t.type_books }}</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="pub-list">
+      {% assign groups = site.data.all_publications | group_by: "year" | sort: "name" | reverse %}
+      {% for g in groups %}<div class="year">
+        <h3>{{ g.name }}</h3>
+        <ul class="pubs">
+          {% for p in g.items %}{% assign f = p.type %}{% if p.type == "chapter" or p.type == "thesis" %}{% assign f = "book" %}{% endif %}<li data-type="{{ f }}">
+            <span class="t">{{ p.title }}</span><span class="a">{{ p.authors }}</span><br>
+            <span class="v">{% if p.venue and p.venue != "" %}{{ p.venue }}{% else %}Preprint{% endif %}</span>{% if p.type != "article" %}<span class="tag">{{ t["tag_" | append: p.type] }}</span>{% endif %}
+            <span class="links">{% if p.doi or p.arxiv %} · {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+      <p class="empty" id="empty" hidden>{{ t.no_match }}</p>
+    </div>
+  </section>
+</main>
+{% include footer.html %}
+<script>
+{
+const q=document.getElementById("q"),count=document.getElementById("count"),empty=document.getElementById("empty");
+const items=[...document.querySelectorAll(".pubs li")];
+let filt="all";
+const render=()=>{
+  const s=q.value.trim().toLowerCase();let n=0;
+  items.forEach(li=>{const ok=(filt==="all"||li.dataset.type===filt)&&(!s||li.textContent.toLowerCase().includes(s));li.hidden=!ok;if(ok)n++});
+  document.querySelectorAll(".year").forEach(y=>{y.hidden=![...y.querySelectorAll("li")].some(li=>!li.hidden)});
+  count.textContent=n+" {{ t.of }} "+items.length;empty.hidden=n>0;
+};
+q.addEventListener("input",render);
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{filt=b.dataset.f;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));render()}));
+render();
+}
+</script>
+</body>
+</html>
