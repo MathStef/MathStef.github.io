@@ -1,4 +1,8 @@
 # English texts. The German versions are in de.yml – keep both in sync.
+# Links (English versions)
+university_url: https://uni-tuebingen.de/en/
+department_url: https://uni-tuebingen.de/en/faculties/faculty-of-science/departments/mathematics/department/
+group_url: https://www.math.uni-tuebingen.de/de/forschung/maphy   # no English version of the group page exists yet
 position: Professor of Mathematics
 university: University of Tübingen
 department: Department of Mathematics

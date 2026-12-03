@@ -1,8 +1,5 @@
 # Basic information. Texts that differ by language are in _data/en.yml and _data/de.yml.
 name: Stefan Teufel
-university_url: https://uni-tuebingen.de/
-department_url: https://www.math.uni-tuebingen.de/
-group_url: https://www.math.uni-tuebingen.de/de/forschung/maphy
 logo: https://www.math.uni-tuebingen.de/++theme++Uni-Tue-CD-v2.1/img/Logo_Universitaet_Tuebingen.svg
 email: stefan.teufel@uni-tuebingen.de
 phone: +49 7071 29 74315

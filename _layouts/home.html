@@ -15,14 +15,14 @@
 </head>
 <body>
 <div class="topbar"><div class="wrap">
-  <a href="{{ site.university_url }}"><img src="{{ site.logo }}" alt="{{ t.university }}"></a>
-  <div class="links"><a href="{{ site.department_url }}">{{ t.department }}</a><a href="{{ site.group_url }}">{{ t.group_long }}</a><span class="lang" aria-label="Language">{% if de %}<a href="/" hreflang="en" lang="en">EN</a><b>DE</b>{% else %}<b>EN</b><a href="/de/" hreflang="de" lang="de">DE</a>{% endif %}</span></div>
+  <a href="{{ t.university_url }}"><img src="{{ site.logo }}" alt="{{ t.university }}"></a>
+  <div class="links"><a href="{{ t.department_url }}">{{ t.department }}</a><a href="{{ t.group_url }}">{{ t.group_long }}</a><span class="lang" aria-label="Language">{% if de %}<a href="/" hreflang="en" lang="en">EN</a><b>DE</b>{% else %}<b>EN</b><a href="/de/" hreflang="de" lang="de">DE</a>{% endif %}</span></div>
 </div></div>
 
 <header><div class="wrap">
   <div>
     <h1>{{ site.name }}</h1>
-    <p class="role"><b>{{ t.position }}</b><br><a href="{{ site.group_url }}">{{ t.group }}</a> · <a href="{{ site.department_url }}">{{ t.department }}</a><br><a href="{{ site.university_url }}">{{ t.university }}</a></p>
+    <p class="role"><b>{{ t.position }}</b><br><a href="{{ t.group_url }}">{{ t.group }}</a> · <a href="{{ t.department_url }}">{{ t.department }}</a><br><a href="{{ t.university_url }}">{{ t.university }}</a></p>
     <p class="lead">{{ t.intro }}</p>
   </div>
   <aside class="card" aria-label="{{ t.contact }}">
