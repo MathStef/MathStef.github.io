@@ -1,0 +1,31 @@
+# Deutsche Texte. Die englischen Fassungen stehen in en.yml – bitte beide aktuell halten.
+position: Professor für Mathematik
+university: Universität Tübingen
+department: Fachbereich Mathematik
+group: Mathematische Physik
+group_long: Arbeitsbereich Mathematische Physik
+city: 72076 Tübingen
+intro: Ich arbeite an der Mathematik von Quanten-Vielteilchensystemen, insbesondere an adiabatischer Theorie und linearer Antwort, Lokalität, topologischen Phasen der Materie und den Grundlagen der Quantenmechanik.
+research:
+  - "Mein Forschungsgebiet ist die mathematische Physik, mit dem Schwerpunkt auf der rigorosen Analyse von Quantensystemen mit vielen Freiheitsgraden. In den letzten Jahren hat meine Arbeitsgruppe an adiabatischen Theoremen und linearer Antworttheorie für unendlich ausgedehnte Gittersysteme gearbeitet, an Lokalität und Lieb-Robinson-Schranken, auch für Systeme mit langreichweitigen Wechselwirkungen, an der Stabilität und Klassifikation von Phasen mit Spektrallücke sowie am Quanten-Hall-Effekt und anderen topologischen Phänomenen in wechselwirkenden Fermionensystemen. Weitere Themen sind die Lokalität thermischer Gleichgewichtszustände sowie Typizität und Thermalisierung in großen Quantensystemen."
+  - "Ein zweiter, langjähriger Schwerpunkt sind die Grundlagen der Quantenmechanik und die Bohmsche Mechanik, darunter Hamiltonoperatoren mit inneren Randbedingungen als Weg zu Quantenfeldtheorien ohne Ultraviolett-Divergenz."
+editor: 'Herausgeber von <a href="https://elibm.org/DM">Documenta Mathematica</a>, <a href="https://www.springer.com/journal/11005">Letters in Mathematical Physics</a> und <a href="https://www.worldscientific.com/worldscinet/rmp">Reviews in Mathematical Physics</a>.'
+last_updated: Zuletzt aktualisiert im Dezember 2026
+# Beschriftungen
+contact: Kontakt
+email: E-Mail
+phone: Telefon
+office: Büro
+nav_research: Forschung
+nav_teaching: Lehre
+nav_books: Bücher
+nav_publications: Publikationen
+projects: Projekte und Zentren
+cover_of: Umschlag von
+search: Suche nach Titel, Koautor, Zeitschrift
+all: Alle
+published: Veröffentlicht
+journal: Zeitschrift
+of: von
+no_match: Keine Publikationen gefunden.
+older: Ältere Publikationen

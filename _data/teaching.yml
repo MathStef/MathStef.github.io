@@ -1,18 +1,26 @@
-# Teaching. Each block is one card on the page.
+# Teaching. Each block is one card on the page. Fields ending in _de are the German versions.
 - title: Winter semester 2026/27
+  title_de: Wintersemester 2026/27
   url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/lehrveranstaltungen-ws2026-27
   items:
     - name: Operator Algebras in Mathematical Physics
       url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/opal/home
     - name: Oberseminar Mathematical Physics
+      name_de: Oberseminar Mathematische Physik
       url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ws-2026-27/oberseminar-mathematical-physics/os_maphy
     - name: Romseminar
 - title: Summer semester 2026
+  title_de: Sommersemester 2026
   url: https://www.math.uni-tuebingen.de/de/forschung/maphy/lehre/ss-2026/lehrveranstaltungen-ss2026
   text: Research semester
+  text_de: Forschungssemester
 - title: Course archive
+  title_de: Archiv der Lehrveranstaltungen
   url: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/lehre-st
   text: All lectures and seminars since summer semester 2015.
+  text_de: Alle Vorlesungen und Seminare seit dem Sommersemester 2015.
 - title: Master in Mathematical Physics
+  title_de: Masterstudiengang Mathematical Physics
   url: https://www.math.uni-tuebingen.de/en/mmp/master-in-mathematical-physics
   text: Information for prospective students.
+  text_de: Informationen für Studieninteressierte.

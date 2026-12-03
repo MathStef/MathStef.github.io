@@ -9,13 +9,18 @@ The site rebuilds within about a minute.
 
 | What | File |
 |---|---|
-| Name, position, intro sentence, contact | `_config.yml` |
-| New paper or published version of a preprint | `_data/publications.yml` |
-| Courses | `_data/teaching.yml` |
-| Research interests, projects, editorial roles | `_data/research.yml` |
+| Intro sentence, research text, editorial roles, all labels (English) | `_data/en.yml` |
+| The same in German | `_data/de.yml` |
+| Email, phone, office, links | `_config.yml` |
+| New paper or published version of a preprint (one list for both languages; titles are not translated) | `_data/publications.yml` |
+| Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |
+| Projects and logos | `_data/research.yml` |
 | Books | `_data/books.yml` |
 | Portrait | replace `assets/portrait.jpg` |
 | Colours and layout | `assets/style.css` |
+| Page structure (shared by both languages) | `_layouts/home.html` |
+
+The English page is at `/`, the German page at `/de/`.
 
 ### Adding a paper
 

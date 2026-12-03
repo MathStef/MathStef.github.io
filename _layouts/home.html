@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+{% assign t = site.data[page.lang] %}{% assign de = false %}{% if page.lang == "de" %}{% assign de = true %}{% endif %}
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>{{ site.name }}</title>
+<link rel="alternate" hreflang="en" href="https://teufels.eu/">
+<link rel="alternate" hreflang="de" href="https://teufels.eu/de/">
+<meta name="description" content="{{ site.name }}, {{ t.position }}, {{ t.university }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a href="{{ site.university_url }}"><img src="{{ site.logo }}" alt="{{ t.university }}"></a>
+  <div class="links"><a href="{{ site.department_url }}">{{ t.department }}</a><a href="{{ site.group_url }}">{{ t.group_long }}</a><span class="lang" aria-label="Language">{% if de %}<a href="/" hreflang="en" lang="en">EN</a><b>DE</b>{% else %}<b>EN</b><a href="/de/" hreflang="de" lang="de">DE</a>{% endif %}</span></div>
+</div></div>
+
+<header><div class="wrap">
+  <div>
+    <h1>{{ site.name }}</h1>
+    <p class="role"><b>{{ t.position }}</b><br><a href="{{ site.group_url }}">{{ t.group }}</a> · <a href="{{ site.department_url }}">{{ t.department }}</a><br><a href="{{ site.university_url }}">{{ t.university }}</a></p>
+    <p class="lead">{{ t.intro }}</p>
+  </div>
+  <aside class="card" aria-label="{{ t.contact }}">
+    <img class="portrait" src="/assets/portrait.jpg" alt="{{ site.name }}">
+    <dl>
+      <dt>{{ t.email }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+      <dt>{{ t.phone }}</dt><dd>{{ site.phone }}</dd>
+      <dt>{{ t.office }}</dt><dd>{{ site.office }}<br>{{ t.city }}</dd>
+    </dl>
+  </aside>
+</div></header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#research">{{ t.nav_research }}</a><a href="#teaching">{{ t.nav_teaching }}</a><a href="#books">{{ t.nav_books }}</a><a href="#publications">{{ t.nav_publications }}</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="research">
+    <h2>{{ t.nav_research }}</h2>
+    <div class="research">
+      <div>{% for p in t.research %}<p>{{ p }}</p>{% endfor %}</div>
+      <div class="side">
+        <h3>{{ t.projects }}</h3>
+        <ul class="projects">
+          {% for pr in site.data.research.projects %}<li><a href="{{ pr.url }}"><span class="logo">{% if pr.logo != "" %}<img src="{{ pr.logo }}" alt="" loading="lazy">{% else %}<span>Quantum Science</span>{% endif %}</span><span>{% if de and pr.name_de %}{{ pr.name_de }}{% else %}{{ pr.name }}{% endif %}</span></a></li>
+          {% endfor %}
+        </ul>
+        <p class="editor">{{ t.editor }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>{{ t.nav_teaching }}</h2>
+    <div class="teach">
+      {% for c0 in site.data.teaching %}{% if de and c0.title_de %}{% assign ttl = c0.title_de %}{% else %}{% assign ttl = c0.title %}{% endif %}{% if de and c0.text_de %}{% assign txt = c0.text_de %}{% else %}{% assign txt = c0.text %}{% endif %}<div>
+        <h3>{% if c0.url %}<a href="{{ c0.url }}">{{ ttl }}</a>{% else %}{{ ttl }}{% endif %}</h3>
+        <p>{% if c0.items %}{% for c in c0.items %}{% if c.url %}<a href="{{ c.url }}">{% if de and c.name_de %}{{ c.name_de }}{% else %}{{ c.name }}{% endif %}</a>{% else %}{% if de and c.name_de %}{{ c.name_de }}{% else %}{{ c.name }}{% endif %}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %}{% else %}{{ txt }}{% endif %}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="books">
+    <h2>{{ t.nav_books }}</h2>
+    <div class="books">
+      {% for b in site.data.books %}<div class="book">
+        <img src="{{ b.cover }}" alt="{{ t.cover_of }} {{ b.title }}" loading="lazy">
+        <div><h3>{% if b.url %}<a href="{{ b.url }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3><p>{{ b.authors }}<br>{{ b.publisher }}, {{ b.year }}</p></div>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>{{ t.nav_publications }}</h2>
+    <div class="tools">
+      <input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}">
+      <button class="chip" data-f="all" aria-pressed="true">{{ t.all }}</button>
+      <button class="chip" data-f="journal" aria-pressed="false">{{ t.published }}</button>
+      <button class="chip" data-f="preprint" aria-pressed="false">Preprints</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="pub-list">
+      {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+      {% for g in groups %}<div class="year">
+        <h3>{{ g.name }}</h3>
+        <ul class="pubs">
+          {% for p in g.items %}<li data-type="{% if p.journal == '' %}preprint{% else %}journal{% endif %}">
+            <span class="t">{{ p.title }}</span><span class="a">{{ p.authors }}</span><br>
+            <span class="v">{% if p.journal == '' %}Preprint{% else %}{{ p.journal }}{% endif %}</span>{% if p.journal == '' %}<span class="tag">preprint</span>{% endif %}
+            <span class="links"> · {% if p.link != '' %}<a href="{{ p.link }}">{{ t.journal }}</a>{% endif %}{% if p.arxiv != '' %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+      <p class="empty" id="empty" hidden>{{ t.no_match }}</p>
+    </div>
+    <p class="older"><a href="{{ site.older_publications }}">{{ t.older }}</a></p>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></span><span>{{ t.last_updated }}</span></div></footer>
+
+<script>
+{
+const q=document.getElementById("q"),count=document.getElementById("count"),empty=document.getElementById("empty");
+const items=[...document.querySelectorAll(".pubs li")];
+let filt="all";
+const render=()=>{
+  const s=q.value.trim().toLowerCase();let n=0;
+  items.forEach(li=>{const ok=(filt==="all"||li.dataset.type===filt)&&(!s||li.textContent.toLowerCase().includes(s));li.hidden=!ok;if(ok)n++});
+  document.querySelectorAll(".year").forEach(y=>{y.hidden=![...y.querySelectorAll("li")].some(li=>!li.hidden)});
+  count.textContent=n+" {{ t.of }} "+items.length;empty.hidden=n>0;
+};
+q.addEventListener("input",render);
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{filt=b.dataset.f;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));render()}));
+render();
+}
+</script>
+</body>
+</html>

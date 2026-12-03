@@ -92,3 +92,8 @@ footer a{color:#fff}
 @media(max-width:820px){.research{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){header .wrap{grid-template-columns:minmax(0,1fr)}.card{width:100%}.year{grid-template-columns:minmax(0,1fr);gap:8px}nav .wrap{gap:4px 20px}.topbar img{height:38px}}
 @media(max-width:420px){.card{grid-template-columns:minmax(0,1fr)}.book{grid-template-columns:72px minmax(0,1fr)}.book img{width:72px}}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;font-size:13.5px}
+.lang a,.lang b{padding:3px 11px;line-height:1.5}
+.topbar .links .lang a{color:var(--mute)}
+.lang b{background:var(--red);color:#fff;font-weight:700}
+.topbar .links{align-items:center}

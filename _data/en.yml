@@ -1,0 +1,31 @@
+# English texts. The German versions are in de.yml – keep both in sync.
+position: Professor of Mathematics
+university: University of Tübingen
+department: Department of Mathematics
+group: Mathematical Physics
+group_long: Mathematical Physics group
+city: 72076 Tübingen, Germany
+intro: I work on the mathematics of quantum many-body systems, in particular adiabatic theory and linear response, locality, topological phases of matter, and the foundations of quantum mechanics.
+research:
+  - "My research is in mathematical physics, with a focus on the rigorous analysis of quantum systems with many degrees of freedom. In recent years my group has worked on adiabatic theorems and linear response theory for infinitely extended lattice systems, on locality and Lieb-Robinson bounds, including systems with long-range interactions, on the stability and classification of gapped phases, and on the quantum Hall effect and other topological phenomena in interacting fermion systems. Further topics are the locality of thermal equilibrium states and typicality and thermalization in large quantum systems."
+  - "A second, long-standing line of work concerns the foundations of quantum mechanics and Bohmian mechanics, including Hamiltonians with interior-boundary conditions as a route to quantum field theories without ultraviolet divergence."
+editor: 'Editor of <a href="https://elibm.org/DM">Documenta Mathematica</a>, <a href="https://www.springer.com/journal/11005">Letters in Mathematical Physics</a> and <a href="https://www.worldscientific.com/worldscinet/rmp">Reviews in Mathematical Physics</a>.'
+last_updated: Last updated December 2026
+# Labels
+contact: Contact
+email: Email
+phone: Phone
+office: Office
+nav_research: Research
+nav_teaching: Teaching
+nav_books: Books
+nav_publications: Publications
+projects: Projects and centres
+cover_of: Cover of
+search: Search title, coauthor, journal
+all: All
+published: Published
+journal: Journal
+of: of
+no_match: No publications match this search.
+older: Older publications
