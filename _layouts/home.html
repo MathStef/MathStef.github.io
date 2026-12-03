@@ -60,7 +60,7 @@
     <div class="teach">
       {% for c0 in site.data.teaching %}{% if de and c0.title_de %}{% assign ttl = c0.title_de %}{% else %}{% assign ttl = c0.title %}{% endif %}{% if de and c0.text_de %}{% assign txt = c0.text_de %}{% else %}{% assign txt = c0.text %}{% endif %}<div>
         <h3>{% if c0.url %}<a href="{{ c0.url }}">{{ ttl }}</a>{% else %}{{ ttl }}{% endif %}</h3>
-        <p>{% if c0.items %}{% for c in c0.items %}{% if c.url %}<a href="{{ c.url }}">{% if de and c.name_de %}{{ c.name_de }}{% else %}{{ c.name }}{% endif %}</a>{% else %}{% if de and c.name_de %}{{ c.name_de }}{% else %}{{ c.name }}{% endif %}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %}{% else %}{{ txt }}{% endif %}</p>
+        {% if c0.items %}<ul class="courses">{% for c in c0.items %}<li>{% if c.url %}<a href="{{ c.url }}">{% endif %}{% if de and c.name_de %}{{ c.name_de }}{% else %}{{ c.name }}{% endif %}{% if c.url %}</a>{% endif %}</li>{% endfor %}</ul>{% else %}<p>{{ txt }}</p>{% endif %}
       </div>
       {% endfor %}
     </div>
