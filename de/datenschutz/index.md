@@ -21,8 +21,8 @@ Die Website wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Ke
 
 ### Kontakt per E-Mail
 
-Wenn Sie mir eine E-Mail schreiben, verwende ich Ihre Angaben nur, um Ihre Anfrage zu beantworten.
+E-Mails werden nur zur Beantwortung Ihrer Anfrage verwendet und gelöscht, sobald sie nicht mehr benötigt werden (Art. 6 Abs. 1 lit. f DSGVO).
 
 ### Ihre Rechte
 
-Sie haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten sowie das Recht, der Verarbeitung zu widersprechen. Wenden Sie sich dazu an die oben genannte Adresse. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit sowie auf Beschwerde bei einer Aufsichtsbehörde (z. B. LfDI Baden-Württemberg).

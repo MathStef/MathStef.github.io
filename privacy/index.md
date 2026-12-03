@@ -21,8 +21,8 @@ The website is served by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Stree
 
 ### Contact by email
 
-If you email me, I use your details only to answer your request.
+Emails are used only to answer your request and are deleted when no longer needed (Art. 6(1)(f) GDPR).
 
 ### Your rights
 
-Under the GDPR you have the right to access, rectification, erasure and restriction of processing of your data, and the right to object to processing. Please contact the address above. You also have the right to lodge a complaint with a data protection supervisory authority, for example the State Commissioner for Data Protection and Freedom of Information of Baden-Württemberg.
+You have the right to access, rectification, erasure, restriction of processing, objection and data portability, and to lodge a complaint with a supervisory authority (e.g. the LfDI Baden-Württemberg).
