@@ -9,7 +9,7 @@ de_url: /de/datenschutz/
 
 ### Verantwortlicher
 
-Prof. Dr. Stefan Teufel, Anschrift und Kontakt siehe [Impressum](/de/impressum/).
+Prof. Dr. Stefan Teufel, E-Mail: {% include email.html code="dWUuc2xlZnVldEB0a2F0bm9r" hint="kontakt [at] teufels [dot] eu" %}, Anschrift siehe [Impressum](/de/impressum/).
 
 ### Keine Cookies, kein Tracking
 
@@ -21,7 +21,7 @@ Die Website wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Ke
 
 ### Kontakt per E-Mail
 
-E-Mails werden nur zur Beantwortung Ihrer Anfrage verwendet und gelöscht, sobald sie nicht mehr benötigt werden (Art. 6 Abs. 1 lit. f DSGVO).
+E-Mails werden nur zur Beantwortung Ihrer Anfrage verwendet und gelöscht, sobald sie nicht mehr benötigt werden (Art. 6 Abs. 1 lit. f DSGVO). E-Mails an Adressen @teufels.eu werden über den Dienst ImprovMX (Improv Technologies, siehe deren [Datenschutzerklärung](https://improvmx.com/privacy-policy/)) an mein Postfach an der Universität weitergeleitet.
 
 ### Ihre Rechte
 

@@ -9,7 +9,7 @@ de_url: /de/datenschutz/
 
 ### Controller
 
-Prof. Dr. Stefan Teufel, address and contact details in the [legal notice](/imprint/).
+Prof. Dr. Stefan Teufel, email: {% include email.html code="dWUuc2xlZnVldEB0Y2F0bm9j" hint="contact [at] teufels [dot] eu" %}, postal address in the [legal notice](/imprint/).
 
 ### No cookies, no tracking
 
@@ -21,7 +21,7 @@ The website is served by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Stree
 
 ### Contact by email
 
-Emails are used only to answer your request and are deleted when no longer needed (Art. 6(1)(f) GDPR).
+Emails are used only to answer your request and are deleted when no longer needed (Art. 6(1)(f) GDPR). Mail to addresses @teufels.eu is forwarded to my university mailbox by ImprovMX (Improv Technologies; see their [privacy policy](https://improvmx.com/privacy-policy/)).
 
 ### Your rights
 

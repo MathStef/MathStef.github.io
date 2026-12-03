@@ -1,1 +1,1 @@
-<a class="em" data-e="{{ site.email_code }}" href="#">{{ site.email_hint }}</a>
+<a class="em" data-e="{{ include.code | default: site.email_code }}" href="#">{{ include.hint | default: site.email_hint }}</a>
