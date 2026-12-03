@@ -3,10 +3,12 @@
 projects:
   - name: "CRC TR 352: Mathematics of many-body quantum systems and their collective phenomena"
     name_de: "SFB/TRR 352: Mathematik der Vielteilchen-Quantensysteme und ihrer kollektiven Phänomene"
+    short: "TRR 352"
     url: https://www.trr352.de/
     logo: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/logosfb.jpg
   - name: "DFG Research Unit FOR 5413: Long-range interacting quantum spin systems out of equilibrium"
     name_de: "DFG-Forschungsgruppe FOR 5413: Long-range interacting quantum spin systems out of equilibrium"
+    short: "FOR 5413"
     url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/dfg-research-unit-for-5413/
     logo: https://www.math.uni-tuebingen.de/de/forschung/maphy/personen/stefanteufel/bilder/logo.jpg
   - name: "Center for Quantum Science, Tübingen"
