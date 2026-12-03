@@ -1,8 +1,8 @@
-{% assign n = include.n %}{% if de and n.title_de %}{% assign nt = n.title_de %}{% else %}{% assign nt = n.title %}{% endif %}{% if de and n.link_de %}{% assign nl = n.link_de %}{% else %}{% assign nl = n.link %}{% endif %}{% if de and n.text_de %}{% assign nx = n.text_de %}{% else %}{% assign nx = n.text %}{% endif %}<article class="news-item">
-  <a class="news-img" href="{{ nl }}" style="--c:{{ n.color | default: '#7d1528' }}" tabindex="-1" aria-hidden="true">{% if n.image %}<img src="{{ n.image }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}<span>{{ n.short }}</span></a>
+{% assign n = include.n %}{% if de and n.title_de %}{% assign nt = n.title_de %}{% else %}{% assign nt = n.title %}{% endif %}{% if de and n.link_de %}{% assign nl = n.link_de %}{% else %}{% assign nl = n.link %}{% endif %}{% assign nu = n.url | default: nl %}{% if de and n.text_de %}{% assign nx = n.text_de %}{% else %}{% assign nx = n.text %}{% endif %}<article class="news-item">
+  <a class="news-img" href="{{ nu }}" style="--c:{{ n.color | default: '#7d1528' }}" tabindex="-1" aria-hidden="true">{% if n.image %}<img src="{{ n.image }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}<span>{{ n.short }}</span></a>
   <div>
     <time datetime="{{ n.date }}">{% if de %}{% assign m = n.date | date: "%-m" | minus: 1 %}{{ t.months[m] }} {{ n.date | date: "%Y" }}{% else %}{{ n.date | date: "%B %Y" }}{% endif %}</time>
-    <h3>{% if n.link %}<a href="{{ nl }}">{{ nt }}</a>{% else %}{{ nt }}{% endif %}</h3>
+    <h3>{% if nu %}<a href="{{ nu }}">{{ nt }}</a>{% else %}{{ nt }}{% endif %}</h3>
     <p>{{ nx }}</p>
     {% if n.link_label %}<p class="news-link"><a href="{{ nl }}">{% if de and n.link_label_de %}{{ n.link_label_de }}{% else %}{{ n.link_label }}{% endif %} →</a></p>{% endif %}
   </div>

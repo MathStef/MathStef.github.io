@@ -2,7 +2,8 @@
 # The home page shows the first news_count items (set in _config.yml, currently 4); older ones appear automatically on the "Past news" page.
 # To add news: put a new entry at the TOP. Image (optional) goes in /assets/img/news/.
 # Fields: date (YYYY-MM-DD), title, title_de (optional), text, text_de, image, short (label shown
-# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de and link_de (optional German versions).
+# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de and link_de (optional German versions),
+# url (optional: where title and image point, e.g. a project website; default is link).
 
 - date: 2026-11-26
   title: "CRC TRR 352 funded for another four years"
@@ -20,6 +21,7 @@
   image: /assets/img/logo-trr352.jpg
   short: "TRR 352"
   color: "#7d1528"
+  url: https://www.trr352.de/
   link: https://www.dfg.de/de/aktuelles/neuigkeiten-themen/pressemitteilungen/2026/pressemitteilung-nr-47
   link_label: "DFG press release (in German)"
   link_label_de: "Pressemitteilung der DFG"
@@ -93,6 +95,7 @@
   image: /assets/img/logo-for5413.jpg
   short: "FOR 5413"
   color: "#9a8247"
+  url: https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/forschung/center-for-quantum-science/dfg-research-unit-for-5413/
   link: https://www.dfg.de/en/service/press/press-releases/2026/press-release-no-07
   link_de: https://www.dfg.de/de/aktuelles/neuigkeiten-themen/pressemitteilungen/2026/pressemitteilung-nr-07
   link_label: "DFG press release"
