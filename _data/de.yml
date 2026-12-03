@@ -41,3 +41,7 @@ tag_preprint: Preprint
 tag_chapter: Buchkapitel
 tag_book: Buch
 tag_thesis: Dissertation
+nav_news: Aktuelles
+past_news: Frühere Meldungen
+no_past_news: Ältere Meldungen erscheinen hier.
+months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]

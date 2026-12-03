@@ -41,3 +41,6 @@ tag_preprint: preprint
 tag_chapter: chapter
 tag_book: book
 tag_thesis: thesis
+nav_news: News
+past_news: Past news
+no_past_news: Older news items will appear here.

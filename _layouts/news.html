@@ -1,0 +1,16 @@
+{% include top.html %}
+<nav aria-label="Sections"><div class="wrap">
+  <a href="{% if de %}/de{% endif %}/">← {{ site.name }}</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="news">
+    <h2>{{ t.past_news }}</h2>
+    {% assign past = site.data.news | slice: 3, 1000 %}
+    {% if past.size > 0 %}<div class="news">{% for n in past %}{% include news-item.html n=n %}{% endfor %}</div>
+    {% else %}<p class="muted">{{ t.no_past_news }}</p>{% endif %}
+  </section>
+</main>
+{% include footer.html %}
+</body>
+</html>

@@ -1,0 +1,60 @@
+# News items, newest first.
+# The home page shows the first three; older ones appear automatically on the "Past news" page.
+# To add news: put a new entry at the TOP. Image (optional) goes in /assets/img/news/.
+# Fields: date (YYYY-MM-DD), title, title_de (optional), text, text_de, image, short (label shown
+# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873").
+
+- date: 2026-11-20
+  title: "Quantum Dobrushin comparison and locality of fermionic equilibrium states"
+  text: >-
+    Dobrushin's comparison theorem is a classic workhorse of classical statistical mechanics.
+    With Lennart Becker and Harman Preet Singh we prove its quantum analogue for lattice fermions.
+    For weakly interacting fermions with a gapped quadratic part, the thermal equilibrium state is
+    unique at every temperature, its correlations decay uniformly, and even a strong, extended
+    defect far away changes local expectations only slightly.
+  text_de: >-
+    Dobrushins Vergleichssatz ist ein klassisches Werkzeug der statistischen Mechanik.
+    Mit Lennart Becker und Harman Preet Singh beweisen wir ein Quantenanalogon für Gitterfermionen.
+    Für schwach wechselwirkende Fermionen mit gapped quadratischem Anteil ist der thermische
+    Gleichgewichtszustand bei jeder Temperatur eindeutig, seine Korrelationen fallen gleichmäßig ab,
+    und selbst ein starker, ausgedehnter Defekt in der Ferne ändert lokale Erwartungswerte kaum.
+  image: /assets/img/news/dobrushin.jpg
+  short: "Quantum Dobrushin"
+  color: "#7d1528"
+  link: https://arxiv.org/abs/2611.27873
+  link_label: "arXiv:2611.27873"
+
+- date: 2026-10-15
+  title: "Local determination of low-energy states in gapped fermion systems with weak long-range interactions"
+  text: >-
+    What happens in one region of a gapped many-body system should not depend on what happens far
+    away. This paper shows that low-energy states of gapped fermion systems are determined locally,
+    even when weak long-range interactions are present.
+  text_de: >-
+    Was in einem Bereich eines gapped Vielteilchensystems geschieht, sollte nicht davon abhängen,
+    was weit entfernt passiert. Die Arbeit zeigt, dass Zustände niedriger Energie in gapped
+    Fermionsystemen lokal bestimmt sind, auch bei schwachen langreichweitigen Wechselwirkungen.
+  image: /assets/img/news/local.jpg
+  short: "Local determination"
+  color: "#9a8247"
+  link: https://arxiv.org/abs/2610.40337
+  link_label: "arXiv:2610.40337"
+
+- date: 2026-06-24
+  title: "The colored Hofstadter butterfly as a many-body quantum Hall phase diagram"
+  text: >-
+    The colored Hofstadter butterfly is one of the most beautiful pictures in physics. With Giovanna
+    Marcelli, Tadahiro Miyao, Domenico Monaco and Marius Wesle we show that it is more than a
+    one-particle picture: its colors survive weak interactions and label genuine interacting
+    quantum Hall phases with quantized Hall conductivity, for rational and irrational flux alike.
+  text_de: >-
+    Der farbige Hofstadter-Schmetterling ist eines der schönsten Bilder der Physik. Mit Giovanna
+    Marcelli, Tadahiro Miyao, Domenico Monaco und Marius Wesle zeigen wir, dass er mehr als ein
+    Einteilchenbild ist: Seine Farben überstehen schwache Wechselwirkungen und kennzeichnen echte
+    wechselwirkende Quanten-Hall-Phasen mit quantisierter Hall-Leitfähigkeit, für rationalen wie
+    irrationalen Fluss.
+  image: /assets/img/news/butterfly.jpg
+  short: "Colored butterfly"
+  color: "#2a2421"
+  link: https://arxiv.org/abs/2606.26256
+  link_label: "arXiv:2606.26256"
