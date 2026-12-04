@@ -9,7 +9,7 @@ de_url: /de/datenschutz/
 
 ### Verantwortlicher
 
-Prof. Dr. Stefan Teufel, E-Mail: {% include email.html code="dWUuc2xlZnVldEB0a2F0bm9r" hint="kontakt [at] teufels [dot] eu" %}, Anschrift siehe [Impressum](/de/impressum/).
+Prof. Dr. Stefan Teufel, E-Mail: {% include email.html code="dWUuc2xlZnVldEBuYWZldHM=" hint="stefan [at] teufels [dot] eu" %}, Anschrift siehe [Impressum](/de/impressum/).
 
 ### Keine Cookies, kein Tracking
 

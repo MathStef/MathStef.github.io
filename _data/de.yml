@@ -49,8 +49,8 @@ imprint: Impressum
 imprint_url: /de/impressum/
 privacy: Datenschutz
 privacy_url: /de/datenschutz/
-contact_code: dWUuc2xlZnVldEB0a2F0bm9r   # kontakt [at] teufels.eu, encoded against spam crawlers
-contact_hint: "kontakt [at] teufels [dot] eu"
+contact_code: dWUuc2xlZnVldEBuYWZldHM=   # stefan [at] teufels.eu, encoded against spam crawlers
+contact_hint: "stefan [at] teufels [dot] eu"
 site_title: "Stefan Teufel – Mathematische Physik – Tübingen"
 meta_description: "Stefan Teufel, Professor für Mathematik an der Universität Tübingen. Forschung in mathematischer Physik: Quanten-Vielteilchensysteme, adiabatische Theorie, lineare Antwort, topologische Phasen und Bohmsche Mechanik."
 og_locale: de_DE
