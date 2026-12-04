@@ -50,3 +50,6 @@ privacy: Privacy
 privacy_url: /privacy/
 contact_code: dWUuc2xlZnVldEB0Y2F0bm9j   # contact [at] teufels.eu, encoded against spam crawlers
 contact_hint: "contact [at] teufels [dot] eu"
+site_title: "Stefan Teufel – Mathematical Physics – Tübingen"
+meta_description: "Stefan Teufel, Professor of Mathematics at the University of Tübingen. Research in mathematical physics: quantum many-body systems, adiabatic theory, linear response, topological phases and Bohmian mechanics."
+og_locale: en_US

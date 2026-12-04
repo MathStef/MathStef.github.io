@@ -10,11 +10,39 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="shortcut icon" href="/favicon.ico?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<title>{% if page.title %}{{ t[page.title] }} · {% endif %}{{ site.name }}</title>
+{% if page.title %}{% assign ptitle = t[page.title] | append: " · " | append: site.name %}{% else %}{% assign ptitle = t.site_title %}{% endif %}{% assign pdesc = page.description | default: t.meta_description %}<title>{{ ptitle }}</title>
+<meta name="description" content="{{ pdesc }}">
+<meta name="author" content="{{ site.name }}">
+<link rel="canonical" href="https://teufels.eu{{ page.url }}">
 <link rel="alternate" hreflang="en" href="https://teufels.eu{{ page.en_url }}">
 <link rel="alternate" hreflang="de" href="https://teufels.eu{{ page.de_url }}">
-<meta name="description" content="{{ site.name }}, {{ t.position }}, {{ t.university }}">
-<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="alternate" hreflang="x-default" href="https://teufels.eu{{ page.en_url }}">
+<meta property="og:type" content="{% if page.layout == 'home' %}profile{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ ptitle }}">
+<meta property="og:description" content="{{ pdesc }}">
+<meta property="og:url" content="https://teufels.eu{{ page.url }}">
+<meta property="og:image" content="https://teufels.eu/assets/portrait.jpg">
+<meta property="og:locale" content="{{ t.og_locale }}">
+<meta name="twitter:card" content="summary">
+{% if page.layout == 'home' %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ site.name }}",
+  "honorificPrefix": "Prof. Dr.",
+  "jobTitle": "{{ t.position }}",
+  "url": "https://teufels.eu{{ page.url }}",
+  "image": "https://teufels.eu/assets/portrait.jpg",
+  "description": "{{ t.meta_description }}",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "{{ t.university }}", "url": "{{ t.university_url }}"},
+  "worksFor": {"@type": "CollegeOrUniversity", "name": "{{ t.university }}", "url": "{{ t.university_url }}"},
+  "workLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "streetAddress": "Auf der Morgenstelle 10", "postalCode": "72076", "addressLocality": "Tübingen", "addressCountry": "DE"}},
+  "knowsAbout": ["Mathematical physics", "Quantum many-body systems", "Adiabatic theory", "Linear response theory", "Topological phases of matter", "Bohmian mechanics"],
+  "sameAs": ["{{ t.group_url }}"]
+}
+</script>
+{% endif %}<link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>

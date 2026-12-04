@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% for p in site.pages %}{% if p.lang %}  <url>
+    <loc>https://teufels.eu{{ p.url }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teufels.eu{{ p.en_url }}"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teufels.eu{{ p.de_url }}"/>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+  </url>
+{% endif %}{% endfor %}</urlset>
