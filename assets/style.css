@@ -122,4 +122,4 @@ footer a{color:#fff}
 .legal-text h3{margin:28px 0 8px;font-size:1.1rem}
 .legal-text p,.legal-text li{margin:0 0 10px}
 .legal-text address{font-style:normal;margin:0 0 12px}
-.em-img{height:1.424em;width:auto;vertical-align:-0.4em;display:inline-block;user-select:none}
+.em-img{display:inline-block;height:1.424em;vertical-align:-0.4em;background:no-repeat left center/contain;-webkit-user-select:none;user-select:none;pointer-events:none;-webkit-touch-callout:none}

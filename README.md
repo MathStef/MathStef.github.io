@@ -43,7 +43,8 @@ To protect against spam, email addresses are shown as images (`assets/img/email-
 
 1. Edit `ADDRESSES` at the top of `_tools/make_email_images.py`.
 2. Run `pip install fonttools brotli` (once) and then `python3 _tools/make_email_images.py` in the repository root.
-3. Commit and push the regenerated SVG files.
+3. If the length of an address changed, copy the printed "aspect" number into `_includes/email.html`.
+4. Commit and push the regenerated SVG files.
 
 ## Publishing
 

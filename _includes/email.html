@@ -1,1 +1,1 @@
-{% assign et = site.data[page.lang] %}<img class="em-img" src="/assets/img/email-{{ include.img | default: "site" }}-{{ include.tone | default: "dark" }}.svg" alt="{{ et.email_alt }}">
+{% assign et = site.data[page.lang] %}{% assign ek = include.img | default: "site" %}{% if ek == "uni" %}{% assign ea = 9.362 %}{% else %}{% assign ea = 5.317 %}{% endif %}<span class="em-img" role="img" aria-label="{{ et.email_alt }}" style="width:calc({{ ea }} * 1.424em);background-image:url(/assets/img/email-{{ ek }}-{{ include.tone | default: 'dark' }}.svg)"></span>

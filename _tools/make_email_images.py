@@ -38,4 +38,4 @@ for key, addr in ADDRESSES.items():
                f'role="img"><path fill="{col}" d="{pen.getCommands()}"/></svg>\n')
         out = f"assets/img/email-{key}-{tone}.svg"
         open(out, "w").write(svg)
-        print(out, f"aspect {x/h:.3f}")
+        print(out, f"aspect {x/h:.3f}  (put this number into _includes/email.html)")
