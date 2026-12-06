@@ -9,7 +9,7 @@ de_url: /de/datenschutz/
 
 ### Controller
 
-Prof. Dr. Stefan Teufel, email: {% include email.html code="dWUuc2xlZnVldEBuYWZldHM=" hint="stefan [at] teufels [dot] eu" %}, postal address in the [legal notice](/imprint/).
+Prof. Dr. Stefan Teufel, email: {% include email.html %}, postal address in the [legal notice](/imprint/).
 
 ### No cookies, no tracking
 

@@ -1,9 +1,6 @@
 # Basic information. Texts that differ by language are in _data/en.yml and _data/de.yml.
 name: Stefan Teufel
-# Email address, encoded against spam crawlers (base64 of the reversed address).
-# To change it: python3 -c "import base64;print(base64.b64encode('new@address'[::-1].encode()).decode())"
-email_code: ZWQubmVnbmliZXV0LWludUBsZWZ1ZXQubmFmZXRz
-email_hint: "stefan.teufel [at] uni-tuebingen [dot] de"
+# Email addresses are shown as images (assets/img/email-*.svg); see README to change them.
 phone: +49 7071 29 74315
 office: C4 A39, Auf der Morgenstelle 10
 

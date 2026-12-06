@@ -11,7 +11,8 @@ The site rebuilds within about a minute.
 |---|---|
 | Intro sentence, research text, editorial roles, all labels (English) | `_data/en.yml` |
 | The same in German | `_data/de.yml` |
-| Email, phone, office, links | `_config.yml` |
+| Phone, office | `_config.yml` |
+| Email addresses (shown as images, see below) | `_tools/make_email_images.py` |
 | News (newest at the top; the home page shows the newest four (`news_count` in `_config.yml`), older ones move to "Past news" automatically; images in `assets/img/news/`) | `_data/news.yml` |
 | All papers (one list for both languages; titles are not translated). The home page shows the last `recent_years` years (set in `_config.yml`, currently 5); the "All publications" page (`/publications/`) shows everything | `_data/all_publications.yml` |
 | Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |
@@ -33,6 +34,16 @@ Copy an existing line at the top of `_data/all_publications.yml` and change it:
 
 `type` is one of `article`, `preprint`, `chapter`, `book`. Once published, set `type: article`, fill in `venue`
 (e.g. `"Commun. Math. Phys. 407, 12 (2027)"`) and add `doi: "10.…"`.
+
+### Changing an email address
+
+To protect against spam, email addresses are shown as images (`assets/img/email-*.svg`), not as text or links.
+`email-uni-*` is the university address (contact card on the home page), `email-site-*` is the teufels.eu address
+(footer, legal notice, privacy notice). To change one:
+
+1. Edit `ADDRESSES` at the top of `_tools/make_email_images.py`.
+2. Run `pip install fonttools brotli` (once) and then `python3 _tools/make_email_images.py` in the repository root.
+3. Commit and push the regenerated SVG files.
 
 ## Publishing
 

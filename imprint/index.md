@@ -17,7 +17,7 @@ Auf der Morgenstelle 10<br>
 Germany
 </address>
 
-Email: {% include email.html code="dWUuc2xlZnVldEBuYWZldHM=" hint="stefan [at] teufels [dot] eu" %}<br>
+Email: {% include email.html %}<br>
 Phone: {{ site.phone }}
 
 ### Responsible for content according to § 18 (2) MStV

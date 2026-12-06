@@ -1,1 +1,1 @@
-<a class="em" data-e="{{ include.code | default: site.email_code }}" href="#">{{ include.hint | default: site.email_hint }}</a>
+{% assign et = site.data[page.lang] %}<img class="em-img" src="/assets/img/email-{{ include.img | default: "site" }}-{{ include.tone | default: "dark" }}.svg" alt="{{ et.email_alt }}">
