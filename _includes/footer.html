@@ -1,1 +1,10 @@
 <footer><div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.name }} · {% include email.html tone="light" %}</span><span class="legal"><a href="{{ t.imprint_url }}">{{ t.imprint }}</a> · <a href="{{ t.privacy_url }}">{{ t.privacy }}</a></span><span>{{ t.last_updated }}</span></div></footer>
+<div id="bg" aria-hidden="true"></div>
+<div id="bgctl" class="bgctl" role="group" aria-label="{{ t.bg_label }}" hidden
+  data-next="{{ t.bg_next }}" data-pause="{{ t.bg_pause }}" data-play="{{ t.bg_play }}"
+  data-names='{"edge":"{{ t.bg_edge }}","spectrum":"{{ t.bg_spectrum }}","lightcone":"{{ t.bg_lightcone }}","bohm":"{{ t.bg_bohm }}"}'>
+  <button type="button" class="bg-next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.5v11l9-5.5z"/><rect x="12" y="2.5" width="1.8" height="11" rx=".6"/></svg></button>
+  <button type="button" class="bg-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="p" x="3.5" y="2.5" width="3" height="11" rx=".8"/><rect class="p" x="9.5" y="2.5" width="3" height="11" rx=".8"/><path class="r" d="M4.5 2.5v11l9-5.5z"/></svg></button>
+</div>
+<script src="/assets/bg.js?v={{ site.time | date: '%s' }}" defer></script>
+<script src="/assets/bg-site.js?v={{ site.time | date: '%s' }}" defer></script>
