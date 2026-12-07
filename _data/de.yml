@@ -54,3 +54,12 @@ meta_description: "Stefan Teufel, Professor für Mathematik an der Universität 
 og_locale: de_DE
 recent_publications: Aktuelle Publikationen
 email_alt: "E-Mail-Adresse (bitte abtippen)"
+# Hintergrundanimation (Schalter unten links)
+bg_label: Hintergrundanimation
+bg_next: Nächste Animation
+bg_pause: Animation anhalten
+bg_play: Animation abspielen
+bg_edge: Chirale Randzustände
+bg_spectrum: Adiabatisches Spektrum
+bg_lightcone: Lieb-Robinson-Lichtkegel
+bg_bohm: Bohmsche Trajektorien
