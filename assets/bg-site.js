@@ -6,14 +6,14 @@
   if (!host || !ctl || !window.MathBG || !window.ResizeObserver) { if (ctl) ctl.hidden = true; return; }
   const order = ["edge", "spectrum", "lightcone", "bohm"];
   const names = JSON.parse(ctl.dataset.names);
-  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause"), cap = ctl.querySelector(".bg-name");
+  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause");
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   let i = Math.floor(Math.random() * order.length), paused = store.get("bg-paused") === "1", inst = null;
   function show() {
     if (inst) inst.destroy();
     inst = MathBG.mount(host, order[i], { paused });
-    cap.textContent = names[order[i]];
+    ctl.title = names[order[i]];
     next.setAttribute("aria-label", ctl.dataset.next + ": " + names[order[(i + 1) % order.length]]);
     next.title = next.getAttribute("aria-label");
   }
