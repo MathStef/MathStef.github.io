@@ -1,6 +1,7 @@
 /* Colours: warm paper ground, white panels, Tübingen red and gold */
 :root{color-scheme:light;--bg:#f3eee6;--panel:#ffffff;--sand:#e9e1d3;--ink:#1f1b18;--mute:#625a52;--line:#ddd3c4;--red:#a51e37;--deep:#7d1528;--gold:#9a8247;--night:#2a2421}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
 a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:3px}
