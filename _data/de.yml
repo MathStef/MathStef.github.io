@@ -60,6 +60,7 @@ bg_next: Nächste Animation
 bg_pause: Animation anhalten
 bg_play: Animation abspielen
 bg_edge: Chirale Randzustände
-bg_spectrum: Adiabatisches Spektrum
+bg_gas: Äquilibrierung eines Gases harter Scheiben
+bg_butterfly: Hofstadter-Schmetterling
 bg_lightcone: Lieb-Robinson-Lichtkegel
 bg_bohm: Bohmsche Trajektorien

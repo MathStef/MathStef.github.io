@@ -1,5 +1,5 @@
 /* Research-themed background visualisations for teufels.eu
-   Usage: MathBG.mount(hostElement, "edge" | "spectrum" | "lightcone" | "bohm", {paused})
+   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly", {paused})
    Returns {pause(bool), destroy()}. The site picker is in assets/bg-site.js.
    - draws into a canvas that fills the host (host needs position:relative or fixed)
    - low contrast, ~24 fps, pauses when off screen or in a hidden tab
@@ -86,70 +86,6 @@
           if (w < 0.03) continue;
           c.fillStyle = rgba(RED, 0.1 * w); c.beginPath(); c.arc(p.x, p.y, 6, 0, TAU); c.fill();
           c.fillStyle = rgba(RED, 0.7 * w); c.beginPath(); c.arc(p.x, p.y, 2, 0, TAU); c.fill();
-        }
-      }
-    };
-  }
-
-  /* 2 ─ Adiabatic spectrum: eigenvalues of a slowly varying Hamiltonian H(θ); the red state follows its band */
-  function spectrum(W, H, dpr) {
-    const n = 7, M = Math.max(300, Math.round(W / 3)), R = rng(11);
-    const sym = () => { const A = []; for (let i = 0; i < n; i++) { A.push([]); for (let j = 0; j < n; j++) A[i][j] = 0; }
-      for (let i = 0; i < n; i++) for (let j = i; j < n; j++) { const r = (R() - 0.5) * 2; A[i][j] = r; A[j][i] = r; } return A; };
-    const A = sym(), B = sym(), C = sym(), D = [];
-    for (let i = 0; i < n; i++) D.push((i - (n - 1) / 2) * 1.25);
-    function eig(Mx) { // cyclic Jacobi, eigenvalues only
-      const a = Mx.map(r => r.slice());
-      for (let sweep = 0; sweep < 12; sweep++) {
-        let off = 0; for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++) off += a[p][q] * a[p][q];
-        if (off < 1e-14) break;
-        for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++) {
-          if (Math.abs(a[p][q]) < 1e-12) continue;
-          const th = (a[q][q] - a[p][p]) / (2 * a[p][q]);
-          const t = Math.sign(th || 1) / (Math.abs(th) + Math.sqrt(th * th + 1)), cs = 1 / Math.sqrt(t * t + 1), sn = t * cs;
-          for (let k = 0; k < n; k++) { const akp = a[k][p], akq = a[k][q]; a[k][p] = cs * akp - sn * akq; a[k][q] = sn * akp + cs * akq; }
-          for (let k = 0; k < n; k++) { const apk = a[p][k], aqk = a[q][k]; a[p][k] = cs * apk - sn * aqk; a[q][k] = sn * apk + cs * aqk; }
-        }
-      }
-      return a.map((r, i) => r[i]).sort((x, y) => x - y);
-    }
-    const ev = [];
-    for (let m = 0; m <= M; m++) {
-      const th = m / M * TAU * 1.15, Hm = [];
-      for (let i = 0; i < n; i++) { Hm.push([]); for (let j = 0; j < n; j++) Hm[i][j] = 1.05 * (Math.cos(th) * A[i][j] + Math.sin(th) * B[i][j]) + 0.55 * Math.cos(2 * th + 1) * C[i][j] + (i === j ? D[i] : 0); }
-      ev.push(eig(Hm));
-    }
-    let lo = Infinity, hi = -Infinity; for (const e of ev) { lo = Math.min(lo, e[0]); hi = Math.max(hi, e[n - 1]); }
-    const X = m => m / M * W, Y = e => H * 0.9 - (e - lo) / (hi - lo) * H * 0.8;
-    const base = layer(W, H, dpr, c => {
-      c.lineWidth = 1; c.strokeStyle = rgba(INK, 0.15);
-      for (let k = 0; k < n; k++) { c.beginPath(); for (let m = 0; m <= M; m++) { const x = X(m), y = Y(ev[m][k]); m ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); }
-      c.setLineDash([2, 5]); c.strokeStyle = rgba(INK, 0.07);
-      for (let g = 1; g < 6; g++) { const x = W * g / 6; c.beginPath(); c.moveTo(x, H * 0.06); c.lineTo(x, H * 0.94); c.stroke(); }
-      c.setLineDash([]);
-    });
-    const period = 26, bands = [2, 4, 1, 5, 3];
-    return {
-      still: 18,
-      draw(c, t) {
-        c.drawImage(base, 0, 0, W, H);
-        const cyc = Math.floor(t / period), u = (t % period) / period, k = bands[cyc % bands.length];
-        const mEnd = Math.min(M, Math.floor(u * 1.12 * M)), fade = u > 0.92 ? (1 - u) / 0.08 : 1;
-        // shaded spectral gap around the followed band
-        c.fillStyle = rgba(GOLD, 0.05 * fade); c.beginPath();
-        for (let m = 0; m <= mEnd; m++) c[m ? "lineTo" : "moveTo"](X(m), Y((ev[m][k] + ev[m][k + 1]) / 2));
-        for (let m = mEnd; m >= 0; m--) c.lineTo(X(m), Y((ev[m][k] + ev[m][k - 1]) / 2));
-        c.fill();
-        const tail = Math.round(M * 0.35);
-        for (let m = Math.max(1, mEnd - tail); m <= mEnd; m++) {
-          const w = 1 - (mEnd - m) / tail;
-          c.strokeStyle = rgba(RED, 0.5 * w * fade); c.lineWidth = 1.6;
-          c.beginPath(); c.moveTo(X(m - 1), Y(ev[m - 1][k])); c.lineTo(X(m), Y(ev[m][k])); c.stroke();
-        }
-        if (mEnd > 0 && mEnd < M) {
-          const x = X(mEnd), y = Y(ev[mEnd][k]);
-          c.fillStyle = rgba(RED, 0.12 * fade); c.beginPath(); c.arc(x, y, 8, 0, TAU); c.fill();
-          c.fillStyle = rgba(RED, 0.7 * fade); c.beginPath(); c.arc(x, y, 2.6, 0, TAU); c.fill();
         }
       }
     };
@@ -271,12 +207,131 @@
     };
   }
 
-  const SCENES = { edge, spectrum, lightcone, bohm };
+  /* 5 ─ Equilibration: classical hard-disk gas released from the upper left corner */
+  function gas(W, H) {
+    const r = W < 600 ? 2.6 : 3.2, N = Math.max(70, Math.min(300, Math.round(W * H / 5200)));
+    const x = new Float64Array(N), y = new Float64Array(N), vx = new Float64Array(N), vy = new Float64Array(N), tag = new Uint8Array(N);
+    const period = 80, cell = 2 * r + 0.5;
+    let R, sim = 0, cyc = -1, box = null;
+    function reset(k) {
+      R = rng(31 + k * 101);
+      const sp = 2 * r * 1.15, cols = Math.ceil(Math.sqrt(N * 1.1)), x0 = Math.max(16, W * 0.03), y0 = Math.max(16, H * 0.08);
+      for (let i = 0; i < N; i++) {
+        x[i] = x0 + (i % cols) * sp + r; y[i] = y0 + Math.floor(i / cols) * sp + r;
+        const a = R() * TAU, v = 39 + 39 * R(); vx[i] = v * Math.cos(a); vy[i] = v * Math.sin(a); tag[i] = R() < 0.08 ? 1 : 0;
+      }
+      box = [x0, y0, cols * sp, Math.ceil(N / cols) * sp]; sim = 0;
+    }
+    const gx = Math.ceil(W / cell), gy = Math.ceil(H / cell), head = new Int32Array(gx * gy), next = new Int32Array(N);
+    function step(dt) {
+      for (let i = 0; i < N; i++) {
+        x[i] += vx[i] * dt; y[i] += vy[i] * dt;
+        if (x[i] < r) { x[i] = r; vx[i] = Math.abs(vx[i]); } else if (x[i] > W - r) { x[i] = W - r; vx[i] = -Math.abs(vx[i]); }
+        if (y[i] < r) { y[i] = r; vy[i] = Math.abs(vy[i]); } else if (y[i] > H - r) { y[i] = H - r; vy[i] = -Math.abs(vy[i]); }
+      }
+      head.fill(-1);
+      for (let i = 0; i < N; i++) { const c = Math.min(gx - 1, x[i] / cell | 0) + gx * Math.min(gy - 1, y[i] / cell | 0); next[i] = head[c]; head[c] = i; }
+      for (let i = 0; i < N; i++) {
+        const cx = Math.min(gx - 1, x[i] / cell | 0), cy = Math.min(gy - 1, y[i] / cell | 0);
+        for (let ox = -1; ox <= 1; ox++) for (let oy = -1; oy <= 1; oy++) {
+          const X = cx + ox, Y = cy + oy; if (X < 0 || Y < 0 || X >= gx || Y >= gy) continue;
+          for (let j = head[X + gx * Y]; j >= 0; j = next[j]) {
+            if (j <= i) continue;
+            const dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy;
+            if (d2 >= 4 * r * r || d2 === 0) continue;
+            const d = Math.sqrt(d2), nx = dx / d, ny = dy / d, vn = (vx[j] - vx[i]) * nx + (vy[j] - vy[i]) * ny;
+            if (vn < 0) { vx[i] += vn * nx; vy[i] += vn * ny; vx[j] -= vn * nx; vy[j] -= vn * ny; } // elastic, equal masses
+            const o = (2 * r - d) / 2; x[i] -= o * nx; y[i] -= o * ny; x[j] += o * nx; y[j] += o * ny;
+          }
+        }
+      }
+    }
+    let last = null;
+    return {
+      still: 7,
+      draw(c, t) {
+        const k = Math.floor(t / period);
+        if (k !== cyc) { cyc = k; reset(k); last = k * period; }
+        let dt = Math.min(t - last, last === cyc * period ? 30 : 0.1); last = t;
+        while (dt > 1e-9) { const h = Math.min(dt, 1 / 90); step(h); dt -= h; }
+        const u = t - cyc * period, fade = Math.min(1, u / 1.2, (period - u) / 1.5);
+        c.strokeStyle = rgba(GOLD, 0.35 * Math.max(0, 1 - u / 8)); c.setLineDash([3, 4]); c.lineWidth = 1;
+        c.strokeRect(box[0] - 3, box[1] - 3, box[2] + 6, box[3] + 6); c.setLineDash([]);
+        c.fillStyle = rgba(INK, 0.3 * fade); c.beginPath();
+        for (let i = 0; i < N; i++) if (!tag[i]) { c.moveTo(x[i] + r, y[i]); c.arc(x[i], y[i], r, 0, TAU); }
+        c.fill();
+        c.fillStyle = rgba(RED, 0.65 * fade); c.beginPath();
+        for (let i = 0; i < N; i++) if (tag[i]) { c.moveTo(x[i] + r, y[i]); c.arc(x[i], y[i], r, 0, TAU); }
+        c.fill();
+      }
+    };
+  }
+
+  /* 6 ─ Hofstadter butterfly: spectrum of the Harper operator against magnetic flux α = p/q;
+     a red line sweeps through the flux and lights up the bands at that α */
+  function butterfly(W, H, dpr, repaint) {
+    const px = 0.75, cols = Math.ceil(W / px), rows = Math.ceil(H * 0.84 / px), top = H * 0.08;
+    let spec = null, base = null, ready = null, worker = null;
+    function done(buf) {
+      spec = buf; worker = null;
+      base = layer(W, H, dpr, c => {
+        c.fillStyle = rgba(INK, 0.13);
+        for (let ci = 0; ci < cols; ci++) for (let ri = 0; ri < rows; ri++) if (spec[ci * rows + ri]) c.fillRect(ci * px, top + ri * px, px, px);
+      });
+      repaint();
+    }
+    // the spectrum takes a few hundred ms: compute it in a worker so the page stays responsive
+    try {
+      const src = "onmessage=function(e){var r=(" + harper.toString() + ").apply(null,e.data);postMessage(r,[r.buffer]);}";
+      const url = URL.createObjectURL(new Blob([src], { type: "text/javascript" }));
+      worker = new Worker(url); URL.revokeObjectURL(url);
+      worker.onmessage = e => done(e.data);
+      worker.onerror = () => { worker = null; done(harper(cols, rows, 2, 64)); };
+      worker.postMessage([cols, rows, 2, 64]);
+    } catch (e) { setTimeout(() => done(harper(cols, rows, 2, 64)), 0); }
+    const dur = 48;
+    return {
+      still: 20,
+      destroy() { if (worker) worker.terminate(); },
+      draw(c, t) {
+        if (!base) return;
+        if (ready === null) ready = t;
+        const fade = reduce.matches ? 1 : Math.min(1, (t - ready) / 1.2);
+        c.globalAlpha = fade; c.drawImage(base, 0, 0, W, H);
+        const u = (t / dur) % 1, ci = Math.min(cols - 1, Math.floor((0.5 - 0.5 * Math.cos(Math.PI * 2 * u)) * cols)), x = ci * px + px / 2;
+        c.strokeStyle = rgba(RED, 0.18); c.lineWidth = 1; c.beginPath(); c.moveTo(x, top - 6); c.lineTo(x, top + rows * px + 6); c.stroke();
+        c.fillStyle = rgba(RED, 0.7);
+        for (let k = -1; k <= 1; k++) { const cc = ci + k; if (cc < 0 || cc >= cols) continue; for (let ri = 0; ri < rows; ri++) if (spec[cc * rows + ri]) c.fillRect(x - 1.5 + k * px, top + ri * px - 0.25, 3, px + 0.5); }
+        c.globalAlpha = 1;
+      }
+    };
+  }
+  /* Harper spectrum on a cols × rows grid (α across, E from 4.2 down to −4.2); self-contained so it can run in a worker.
+     For α ≈ p/q (q ≤ Q) and phase ν = π/(2q), E is in the spectrum iff |tr ∏ [[E − 2cos(2πpn/q + ν), −1], [1, 0]]| ≤ 4. */
+  function harper(cols, rows, sub, Q) {
+    var out = new Uint8Array(cols * rows), TAU = Math.PI * 2;
+    for (var ci = 0; ci < cols; ci++) {
+      var a = 0.03 + 0.94 * (ci + 0.5) / cols, p = 0, q = 1, be = 1;
+      for (var qq = 1; qq <= Q; qq++) { var pp = Math.round(a * qq), e = Math.abs(a - pp / qq); if (e < be - 1e-12) { be = e; p = pp; q = qq; } }
+      var nu = Math.PI / (2 * q), cs = new Float64Array(q);
+      for (var n = 0; n < q; n++) cs[n] = 2 * Math.cos(TAU * p * (n + 1) / q + nu);
+      var f = function (E) { var A = 1, B = 0, C = 0, D = 1; for (var k = 0; k < q; k++) { var m = E - cs[k], A2 = m * A - C, B2 = m * B - D; C = A; D = B; A = A2; B = B2; } return A + D; };
+      var prev = f(4.2), pin = Math.abs(prev) <= 4;
+      for (var s = 1; s <= rows * sub; s++) {
+        var v = f(4.2 - 8.4 * s / (rows * sub)), inn = Math.abs(v) <= 4;
+        if (inn || pin || (v > 0) !== (prev > 0)) out[ci * rows + Math.min(rows - 1, Math.floor((s - 0.5) / sub))] = 1;
+        prev = v; pin = inn;
+      }
+    }
+    return out;
+  }
+
+  const SCENES = { edge, lightcone, bohm, gas, butterfly };
   const reduce = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
   function mount(host, name, opts) {
     opts = opts || {};
-    if (!SCENES[name]) return { pause(b) { paused = !!b; kick(); }, destroy() {} };
+    if (!SCENES[name]) return { pause() {}, destroy() {} };
     const cv = document.createElement("canvas");
     cv.className = "mathbg"; cv.setAttribute("aria-hidden", "true");
     host.prepend(cv);
@@ -290,7 +345,8 @@
       W = w; H = h; dpr = Math.min(window.devicePixelRatio || 1, 2);
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      scene = SCENES[name](W, H, dpr);
+      if (scene && scene.destroy) scene.destroy();
+      scene = SCENES[name](W, H, dpr, () => { if (!dead) paint(); });
       if (reduce.matches) t = scene.still;
       paint();
     }
@@ -307,7 +363,7 @@
     const io = new IntersectionObserver(es => { onScreen = es[0].isIntersecting; kick(); }); io.observe(cv);
     const vis = () => kick(); document.addEventListener("visibilitychange", vis);
     build(); kick();
-    return { pause(b) { paused = !!b; kick(); }, destroy() { dead = true; cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
+    return { pause(b) { paused = !!b; kick(); }, destroy() { dead = true; if (scene && scene.destroy) scene.destroy(); cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
   }
   window.MathBG = { mount, scenes: Object.keys(SCENES) };
 })();

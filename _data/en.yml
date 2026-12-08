@@ -59,6 +59,7 @@ bg_next: Next animation
 bg_pause: Pause animation
 bg_play: Play animation
 bg_edge: Chiral edge states
-bg_spectrum: Adiabatic spectrum
+bg_gas: Equilibration of a hard-disk gas
+bg_butterfly: Hofstadter butterfly
 bg_lightcone: Lieb–Robinson light cones
 bg_bohm: Bohmian trajectories
