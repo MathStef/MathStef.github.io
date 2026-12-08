@@ -282,7 +282,7 @@
       const sp = 2 * r * 1.15, cols = Math.ceil(Math.sqrt(N * 1.1)), x0 = Math.max(16, W * 0.03), y0 = Math.max(16, H * 0.08);
       for (let i = 0; i < N; i++) {
         x[i] = x0 + (i % cols) * sp + r; y[i] = y0 + Math.floor(i / cols) * sp + r;
-        const a = R() * TAU, v = 26 + 26 * R(); vx[i] = v * Math.cos(a); vy[i] = v * Math.sin(a); tag[i] = R() < 0.08 ? 1 : 0;
+        const a = R() * TAU, v = 39 + 39 * R(); vx[i] = v * Math.cos(a); vy[i] = v * Math.sin(a); tag[i] = R() < 0.08 ? 1 : 0;
       }
       box = [x0, y0, cols * sp, Math.ceil(N / cols) * sp]; sim = 0;
     }
@@ -334,7 +334,7 @@
   /* 6 ─ Hofstadter butterfly: spectrum of the Harper operator against magnetic flux α = p/q;
      a red line sweeps through the flux and lights up the bands at that α */
   function butterfly(W, H, dpr) {
-    const px = 1.5, cols = Math.ceil(W / px), rows = Math.ceil(H * 0.84 / px), sub = 3, Q = 40, top = H * 0.08;
+    const px = 0.75, cols = Math.ceil(W / px), rows = Math.ceil(H * 0.84 / px), sub = 2, Q = 64, top = H * 0.08;
     const best = a => { let bp = 0, bq = 1, be = 1; for (let q = 1; q <= Q; q++) { const p = Math.round(a * q), e = Math.abs(a - p / q); if (e < be - 1e-12) { be = e; bp = p; bq = q; } } return [bp, bq]; };
     const spec = [];
     for (let ci = 0; ci < cols; ci++) {
@@ -362,7 +362,7 @@
         const u = (t / dur) % 1, ci = Math.min(cols - 1, Math.floor((0.5 - 0.5 * Math.cos(Math.PI * 2 * u)) * cols)), x = ci * px + px / 2;
         c.strokeStyle = rgba(RED, 0.18); c.lineWidth = 1; c.beginPath(); c.moveTo(x, top - 6); c.lineTo(x, top + rows * px + 6); c.stroke();
         c.fillStyle = rgba(RED, 0.7);
-        for (let k = -1; k <= 1; k++) { const cc = spec[ci + k]; if (!cc) continue; for (let ri = 0; ri < rows; ri++) if (cc[ri]) c.fillRect(x - 1.5 + k * px, top + ri * px - 0.5, 3, px + 1); }
+        for (let k = -1; k <= 1; k++) { const cc = spec[ci + k]; if (!cc) continue; for (let ri = 0; ri < rows; ri++) if (cc[ri]) c.fillRect(x - 1.5 + k * px, top + ri * px - 0.25, 3, px + 0.5); }
       }
     };
   }
