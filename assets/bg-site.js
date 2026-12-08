@@ -4,7 +4,7 @@
   "use strict";
   const host = document.getElementById("bg"), ctl = document.getElementById("bgctl");
   if (!host || !ctl || !window.MathBG || !window.ResizeObserver) { if (ctl) ctl.hidden = true; return; }
-  const order = ["edge", "spectrum", "lightcone", "bohm"];
+  const order = ["edge", "gas", "lightcone", "butterfly", "bohm"];
   const names = JSON.parse(ctl.dataset.names);
   const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause");
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
