@@ -34,6 +34,8 @@ Copy an existing line at the top of `_data/all_publications.yml` and change it:
 
 `type` is one of `article`, `preprint`, `chapter`, `book`. Once published, set `type: article`, fill in `venue`
 (e.g. `"Commun. Math. Phys. 407, 12 (2027)"`) and add `doi: "10.…"`.
+Further links after arXiv/DOI can be added with
+`links: [{label: "Lean certificate (Google DeepMind)", url: "https://…"}]`.
 
 ### Changing an email address
 
