@@ -81,7 +81,7 @@
           {% for p in g.items %}<li data-type="{% if p.type == 'preprint' %}preprint{% else %}journal{% endif %}">
             <span class="t">{{ p.title }}</span><span class="a">{{ p.authors }}</span><br>
             <span class="v">{% if p.venue and p.venue != "" %}{{ p.venue }}{% else %}Preprint{% endif %}</span>{% if p.type != "article" %}<span class="tag">{{ t["tag_" | append: p.type] }}</span>{% endif %}
-            <span class="links">{% if p.doi or p.arxiv %} · {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span>
+            <span class="links">{% if p.doi or p.arxiv or p.links %} · {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
           </li>
           {% endfor %}
         </ul>
