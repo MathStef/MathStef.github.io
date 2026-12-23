@@ -20,7 +20,7 @@
     Energie unterhalb der Lücke sehen im Inneren wie der Grundzustand aus. Die Lücke ist zudem
     stabil unter schwachen Störungen der gesamten Kette. Die Ergebnisse gelten insbesondere für den
     Heisenberg-Antiferromagneten mit Spin 1.
-  image: /assets/img/news/spinchain.jpg
+  image: /assets/img/news/spinchain-tile.png
   short: "Quantum spin chains"
   color: "#9a8247"
   link: https://arxiv.org/abs/2612.37712
@@ -61,7 +61,7 @@
     Für schwach wechselwirkende Fermionen mit gapped quadratischem Anteil ist der thermische
     Gleichgewichtszustand bei jeder Temperatur eindeutig, seine Korrelationen fallen gleichmäßig ab,
     und selbst ein starker, ausgedehnter Defekt in der Ferne ändert lokale Erwartungswerte kaum.
-  image: /assets/img/news/dobrushin.jpg
+  image: /assets/img/news/dobrushin-tile.png
   short: "Quantum Dobrushin"
   color: "#7d1528"
   link: https://arxiv.org/abs/2611.27873

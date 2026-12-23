@@ -83,6 +83,7 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);
 .pubs .a{color:var(--mute);font-size:15.5px}
 .pubs .v{font-size:15.5px;font-style:italic}
 .tag{font-size:12.5px;font-weight:700;color:var(--gold);border:1px solid currentColor;border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.pubs br+.tag{margin-left:0}
 .links a{font-size:14.5px;font-weight:600;margin-right:12px;white-space:nowrap}
 .empty{color:var(--mute);padding:20px 0}
 .older{margin:18px 0 0;font-size:16px}
