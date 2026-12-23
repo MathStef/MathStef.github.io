@@ -5,6 +5,27 @@
 # if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de and link_de (optional German versions),
 # url (optional: where title and image point, e.g. a project website; default is link).
 
+- date: 2026-12-22
+  title: "Local determination of low-energy states and gap stability in quantum spin chains"
+  text: >-
+    How much can the ends of a quantum spin chain influence what happens deep inside it? For
+    periodic chains with a unique periodic ground state and a spectral gap, the answer is: exponentially
+    little. Whatever acts at the ends, all states with energy below the bulk gap look like the
+    ground state in the interior. The gap is also stable under weak perturbations of the whole
+    chain. The results apply in particular to the spin-one Heisenberg antiferromagnet.
+  text_de: >-
+    Wie stark können die Enden einer Quantenspinkette beeinflussen, was tief in ihrem Inneren
+    geschieht? Für periodische Ketten mit eindeutigem periodischem Grundzustand und Spektrallücke lautet
+    die Antwort: nur exponentiell wenig. Was auch immer an den Enden wirkt, alle Zustände mit
+    Energie unterhalb der Lücke sehen im Inneren wie der Grundzustand aus. Die Lücke ist zudem
+    stabil unter schwachen Störungen der gesamten Kette. Die Ergebnisse gelten insbesondere für den
+    Heisenberg-Antiferromagneten mit Spin 1.
+  image: /assets/img/news/spinchain.jpg
+  short: "Quantum spin chains"
+  color: "#9a8247"
+  link: https://arxiv.org/abs/2612.37712
+  link_label: "arXiv:2612.37712"
+
 - date: 2026-11-26
   title: "CRC TRR 352 funded for another four years"
   title_de: "SFB TRR 352 für weitere vier Jahre gefördert"

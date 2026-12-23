@@ -2,6 +2,7 @@
 # (or the publication year if that is earlier or there is no arXiv version). Compiled from arXiv and zbMATH (December 2026) – please check.
 # type: article | preprint | chapter | book | thesis
 # Titles are never translated. doi, arxiv and links (extra links: [{label: "…", url: "…"}]) are optional.
+- {year: 2026, type: preprint, authors: "S. Teufel", title: "Local determination of low-energy states and gap stability in quantum spin chains", venue: "", arxiv: "2612.37712"}
 - {year: 2026, type: preprint, authors: "L. Becker, H. P. Singh, S. Teufel", title: "Quantum Dobrushin comparison and locality of fermionic equilibrium states", venue: "", arxiv: "2611.27873"}
 - {year: 2026, type: preprint, authors: "S. Teufel", title: "Lossless propagation bounds for long-range fermionic interactions", venue: "", arxiv: "2611.03441"}
 - {year: 2026, type: preprint, authors: "S. Teufel", title: "Local determination of low-energy states in gapped fermion systems with weak long-range interactions", venue: "", arxiv: "2610.40337"}
