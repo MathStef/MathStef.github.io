@@ -97,6 +97,8 @@ This paper derives the model from the Schrödinger equation for electric and mag
 
 The proof first replaces the full quantum problem by a much simpler one for a single band or a group of bands. At leading order this is the “Peierls substitution”, a rule long used in physics, and the paper shows how to correct it to any order. The method is [space-adiabatic perturbation theory](/publications/space-adiabatic-perturbation-theory-in-quantum-dynamics/), developed by the same authors. The case of a strong magnetic field was treated later by [Freund and Teufel](/publications/peierls-substitution-for-magnetic-bloch-bands/).
 
+The paper treats a single electron, but its approach was later extended to interacting electrons. For interacting fermions on a lattice with a gapped ground state, the almost invariant subspaces are replaced by [non-equilibrium almost-stationary states](/publications/non-equilibrium-almost-stationary-states-and-linear-response-for-gapped-quantum-systems/) (Teufel, 2020). Infinite systems were treated by Henheik and Teufel, first with a [uniform gap](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/) and then with a [gap only in the bulk](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/). Becker, Teufel and Wesle proved a [more general version](/publications/the-generalized-adiabatic-theorem-for-extended-lattice-systems/), which also covers ground states that are not unique.
+
 ## Assumptions and main results
 
 **Setting.** One electron in $$\mathbb{R}^d$$, in any dimension $$d$$, with Hamiltonian
@@ -131,6 +133,6 @@ Here $$V$$ is periodic with respect to a lattice, and $$A$$ and $$\phi$$ are the
 
 - Fields that are constant in all of space are excluded, because the potentials must be bounded. Fields that are constant in a large region are allowed.
 - Strong magnetic fields are not covered. Assumption A2 generically fails for magnetic Bloch bands.
-- The electrons do not interact with each other.
+- Interactions between electrons are not included. The later papers named above treat them for lattice fermions.
 
 Theorem numbers refer to the published version.
