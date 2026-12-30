@@ -125,4 +125,4 @@ $$\omega_\varepsilon$$ denotes the NEASS of $$H_\varepsilon$$. The system reache
 - The gap is expected to stay open for a small voltage step, but this is not known in general. The results do not need it.
 - For non-periodic systems, the response to a uniform electric field will be treated in a forthcoming paper that builds on these results.
 
-Theorem numbers refer to the arXiv version (v2).
+Theorem numbers refer to the accepted manuscript. They are the same in the arXiv version (v2).
