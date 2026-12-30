@@ -90,8 +90,6 @@ math:
     html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_2</annotation></semantics></math>
   - tex: \(\Lambda'\subset\Lambda\)
     html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">Λ</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>⊂</mo><mi mathvariant="normal">Λ</mi></mrow><annotation encoding="application/x-tex">\Lambda&#x27;\subset\Lambda</annotation></semantics></math>
-  - tex: \(X\subset\Lambda'\)
-    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>⊂</mo><msup><mi mathvariant="normal">Λ</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">X\subset\Lambda&#x27;</annotation></semantics></math>
   - tex: \(Y\subset\Lambda'\)
     html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>⊂</mo><msup><mi mathvariant="normal">Λ</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">Y\subset\Lambda&#x27;</annotation></semantics></math>
   - tex: \(Y\)
