@@ -1,7 +1,8 @@
 // Creates or updates one page per publication: _papers/<page>.md, shown at /publications/<page>/.
 // Source is _data/all_publications.yml; abstracts and full author names come from arXiv.
 // A new entry also gets its permanent address (page: "…") written into the list.
-// Text below the second "---" of a page (the summary) is never touched.
+// Text below the second "---" of a page (the summary) is never touched. Its formulas, written as $$…$$, are
+// converted to MathML and stored in the header (math:), from where the layout inserts them.
 //
 //   node make_paper_pages.mjs            new abstracts only
 //   node make_paper_pages.mjs --refresh  fetch all abstracts again (slow: arXiv asks for 15 s between requests)
@@ -72,6 +73,18 @@ const toHtml = (s, where) => parts(s).map(p => {
   catch (e) { console.warn(`  formula not converted in ${where}: ${p}`); return `<code>${esc(p)}</code>`; }
 }).join("").replace(/(<math(?:(?!<\/math>).)*<\/math>)([.,;:)]+|-\w+)/g, '<span class="nb">$1$2</span>'); // keep punctuation with its formula
 const toText = s => parts(s).map(p => isMath(p) ? p : text(p)).join("");
+
+// Formulas in a summary. Jekyll turns $$…$$ into \\(…\\) within a line and \\[…\\] in a paragraph of its own.
+function summaryMath(body, where) {
+  const out = new Map();
+  for (const m of body.matchAll(/\$\$([\s\S]+?)\$\$/g)) for (const [a, b, displayMode] of [["\\(", "\\)", false], ["\\[", "\\]", true]]) {
+    const src = m[1].trim(), alone = /(^|\n)[ \t]*$/.test(body.slice(0, m.index)) && /^[ \t]*(\n|$)/.test(body.slice(m.index + m[0].length));
+    if (displayMode !== alone) continue;
+    try { out.set(a + esc(src) + b, (s => displayMode ? `<span class="formula">${s}</span>` : s)(letters(katex.renderToString(src, { output: "mathml", displayMode, throwOnError: true, strict: false }).replace(/^<span class="katex">|<\/span>$/g, "")))); }
+    catch (e) { console.warn(`  formula not converted in ${where}: ${src}`); }
+  }
+  return out.size ? [...out].map(([tex, html]) => ({ tex, html })) : undefined;
+}
 
 // ---- Bibliographic details ----
 function venue(p) {
@@ -187,7 +200,7 @@ items.forEach(({ p, d, file, body }, i) => {
     venue: p.venue || undefined, journal: d.journal, volume: d.volume, pages: d.pages, doi: p.doi, arxiv: p.arxiv,
     arxiv_date: d.date, arxiv_authors: d.names, links: p.links, description: desc,
     abstract: d.abstract, abstract_text: plain, abstract_html: d.abstract && toHtml(tidy(d.abstract), p.page),
-    related: rel[i], bibtex: bib.get(p.page),
+    related: rel[i], bibtex: bib.get(p.page), math: summaryMath(body, p.page),
   };
   Object.keys(head).forEach(k => head[k] === undefined && delete head[k]);
   const out = `---\n${NOTE}\n${yaml.dump(head, { lineWidth: -1 })}---\n${body}`;

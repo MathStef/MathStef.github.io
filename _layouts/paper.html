@@ -12,8 +12,9 @@
     <p class="links">{% if page.doi %}<a href="https://doi.org/{{ page.doi }}">DOI: {{ page.doi }}</a>{% endif %}{% if page.arxiv %}<a href="https://arxiv.org/abs/{{ page.arxiv }}">arXiv:{{ page.arxiv }}</a><a href="https://arxiv.org/pdf/{{ page.arxiv }}">PDF (arXiv)</a>{% endif %}{% for l in page.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
     {% if page.abstract_html %}<h2>{{ t.abstract }}</h2>
     <p class="abstract">{{ page.abstract_html }}</p>{% endif %}
-    {% assign body = content | strip %}{% if body != "" %}<h2>{{ t.main_results }}</h2>
-    {{ content }}{% endif %}
+    {% assign body = content | strip %}{% if body != "" %}{% for m in page.math %}{% assign body = body | replace: m.tex, m.html %}{% endfor %}<div class="summary">
+    {{ body | replace: "</math>.", "</math>&#8288;." | replace: "</math>,", "</math>&#8288;," | replace: "</math>:", "</math>&#8288;:" | replace: "</math>)", "</math>&#8288;)" }}
+    </div>{% endif %}
     <h2>{{ t.cite }}</h2>
     <pre class="bib">{{ page.bibtex | escape }}</pre>
     {% if page.related.size > 0 %}<h2>{{ t.related }}</h2>

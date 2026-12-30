@@ -153,3 +153,8 @@ footer a{color:#fff}
 .bib{background:#fbf9f5;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:14px;line-height:1.5;margin:0;max-width:900px;white-space:pre-wrap;overflow-wrap:anywhere}
 .paper math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Source Serif 4",serif}
 .paper .nb{white-space:nowrap}
+.summary ul,.summary ol{max-width:76ch;margin:0 0 16px;padding-left:1.5em}
+.summary li{margin-bottom:8px}
+.summary li p{margin-bottom:6px}
+.summary .formula{display:block;margin:14px 0;overflow-x:auto;overflow-y:hidden}
+.summary .formula math{min-width:max-content}
