@@ -158,4 +158,4 @@ A numerical example with a random band matrix shows how the system passes throug
 - The method gives no realistic time scales for equilibration.
 - If $$M_{\mu\nu}$$ is very small, the error can be larger than $$M_{\mu\nu}$$ itself.
 
-Theorem numbers refer to version 2 on the arXiv.
+Theorem numbers refer to the published version.

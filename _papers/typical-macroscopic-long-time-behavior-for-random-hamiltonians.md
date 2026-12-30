@@ -184,4 +184,4 @@ Section 5 contains versions of results 1 to 3 for general observables $$B$$ inst
 - The lower bound in result 1 is probably far from optimal. If the eigenvectors are delocalized, one expects $$M_{\mu\nu}\approx d_\nu/D$$ also for band matrices, but this is not proved.
 - The random part $$V$$ has non-zero entries everywhere, also far from the diagonal. These entries may be small, but the bounds become weak if the ratio $$\sigma_-/\sigma_+$$ is very small.
 
-Theorem numbers refer to version 2 on the arXiv.
+Theorem numbers refer to the published version.
