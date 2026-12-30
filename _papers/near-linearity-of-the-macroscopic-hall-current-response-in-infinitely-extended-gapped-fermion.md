@@ -136,6 +136,6 @@ It shows that such a material is an insulator in the direction of the field and 
 
 - The gap of the infinite system is an assumption. For fermions it has been proven only without interactions or for weak ones.
 - The results concern the bulk of the material. Edge currents are not treated.
-- Periodicity is needed, so random impurities are not covered.
+- Periodicity is assumed. The non-periodic case will be treated in a forthcoming paper.
 
 Theorem numbers refer to the published version.
