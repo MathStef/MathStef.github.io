@@ -2,7 +2,8 @@
 # The home page shows the first news_count items (set in _config.yml, currently 4); older ones appear automatically on the "Past news" page.
 # To add news: put a new entry at the TOP. Image (optional) goes in /assets/img/news/.
 # Fields: date (YYYY-MM-DD), title, title_de (optional), text, text_de, image, short (label shown
-# if the image is missing), color (fallback tile colour), link, link_label (e.g. "arXiv:2611.27873"), link_label_de and link_de (optional German versions),
+# if the image is missing), color (fallback tile colour), paper (for news about one of my papers: its arXiv number, e.g. "2611.27873"; links to its paper page),
+# or for other news: link, link_label, link_label_de and link_de (optional German versions),
 # url (optional: where title and image point, e.g. a project website; default is link).
 
 - date: 2026-12-22
@@ -23,8 +24,7 @@
   image: /assets/img/news/spinchain-tile.png
   short: "Quantum spin chains"
   color: "#9a8247"
-  link: https://arxiv.org/abs/2612.37712
-  link_label: "arXiv:2612.37712"
+  paper: "2612.37712"
 
 - date: 2026-11-26
   title: "CRC TRR 352 funded for another four years"
@@ -64,8 +64,7 @@
   image: /assets/img/news/dobrushin-tile.png
   short: "Quantum Dobrushin"
   color: "#7d1528"
-  link: https://arxiv.org/abs/2611.27873
-  link_label: "arXiv:2611.27873"
+  paper: "2611.27873"
 
 - date: 2026-10-15
   title: "Local determination of low-energy states in gapped fermion systems with weak long-range interactions"
@@ -84,8 +83,7 @@
   image: /assets/img/news/local.jpg?v=2
   short: "Local determination"
   color: "#9a8247"
-  link: https://arxiv.org/abs/2610.40337
-  link_label: "arXiv:2610.40337"
+  paper: "2610.40337"
 
 - date: 2026-06-24
   title: "The colored Hofstadter butterfly as a many-body quantum Hall phase diagram"
@@ -103,8 +101,7 @@
   image: /assets/img/news/butterfly.jpg
   short: "Colored butterfly"
   color: "#2a2421"
-  link: https://arxiv.org/abs/2606.26256
-  link_label: "arXiv:2606.26256"
+  paper: "2606.26256"
 
 - date: 2026-03-27
   title: "Research Unit FOR 5413 extended for a second funding period"
