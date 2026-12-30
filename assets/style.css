@@ -80,6 +80,8 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);
 .pubs{list-style:none;margin:0;padding:0;display:grid;gap:15px}
 .pubs li{line-height:1.45}
 .pubs .t{font-weight:600;display:block}
+.pubs .t a{color:inherit;text-decoration:none}
+.pubs .t a:hover{color:var(--red);text-decoration:underline}
 .pubs .a{color:var(--mute);font-size:15.5px}
 .pubs .v{font-size:15.5px;font-style:italic}
 .tag{font-size:12.5px;font-weight:700;color:var(--gold);border:1px solid currentColor;border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap}
@@ -139,3 +141,15 @@ footer a{color:#fff}
 .bgctl .bg-pause.is-paused .r{display:inline}
 @media(max-width:720px){.bgctl{left:10px;bottom:10px}}
 @media print{#bg,.bgctl{display:none}}
+/* paper pages */
+.paper h1{font-size:clamp(28px,3.6vw,42px);max-width:900px;text-wrap:balance}
+.paper h2{font-size:23px;margin:36px 0 14px}
+.paper h2::after{margin-top:8px;width:36px}
+.paper p{max-width:76ch;margin:0 0 12px;overflow-wrap:break-word}
+.paper .by{font-size:19px;margin-top:18px}
+.paper .where .v{font-style:italic}
+.paper .where .tag:first-child{margin-left:0}
+.paper .links a{white-space:normal}
+.bib{background:#fbf9f5;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:14px;line-height:1.5;margin:0;max-width:900px;white-space:pre-wrap;overflow-wrap:anywhere}
+.paper math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Source Serif 4",serif}
+.paper .nb{white-space:nowrap}

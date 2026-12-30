@@ -1,0 +1,7 @@
+{
+  "name": "paper-pages",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node make_paper_pages.mjs" },
+  "dependencies": { "js-yaml": "^4.1.0", "katex": "^0.16.0" }
+}

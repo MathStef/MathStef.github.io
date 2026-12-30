@@ -31,6 +31,10 @@ all: All
 published: Published
 journal: Journal
 of: of
+abstract: Abstract
+main_results: Main results
+cite: Cite as (BibTeX)
+related: Related papers
 no_match: No publications match this search.
 older: Older publications
 all_publications: All publications
