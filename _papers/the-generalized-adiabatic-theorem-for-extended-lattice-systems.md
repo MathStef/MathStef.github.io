@@ -39,4 +39,92 @@ bibtex: |-
     eprint = {2510.20914},
     archivePrefix = {arXiv}
   }
+math:
+  - tex: \(\mathbb{Z}^d\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℤ</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{Z}^d</annotation></semantics></math>
+  - tex: \(d\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi></mrow><annotation encoding="application/x-tex">d</annotation></semantics></math>
+  - tex: \[H^{\varepsilon,\eta}_t=\tfrac1\eta\big(H_t+\varepsilon\,(H^1_t+V_t)\big),\qquad \varepsilon\in[0,1],\ \eta\in(0,1]\]
+    html: "<span class=\"formula\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msubsup><mi>H</mi><mi>t</mi><mrow><mi>ε</mi><mo separator=\"true\">,</mo><mi>η</mi></mrow></msubsup><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mi>η</mi></mfrac></mstyle><mo fence=\"false\" stretchy=\"true\" minsize=\"1.2em\" maxsize=\"1.2em\">(</mo><msub><mi>H</mi><mi>t</mi></msub><mo>+</mo><mi>ε</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><msubsup><mi>H</mi><mi>t</mi><mn>1</mn></msubsup><mo>+</mo><msub><mi>V</mi><mi>t</mi></msub><mo stretchy=\"false\">)</mo><mo fence=\"false\" stretchy=\"true\" minsize=\"1.2em\" maxsize=\"1.2em\">)</mo><mo separator=\"true\">,</mo><mspace width=\"2em\"/><mi>ε</mi><mo>∈</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo><mo separator=\"true\">,</mo><mtext>\_</mtext><mi>η</mi><mo>∈</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">H^{\\varepsilon,\\eta}_t=\\tfrac1\\eta\\big(H_t+\\varepsilon\\,(H^1_t+V_t)\\big),\\qquad \\varepsilon\\in[0,1],\\ \\eta\\in(0,1]</annotation></semantics></math></span>"
+  - tex: \(\eta\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+  - tex: \(\varepsilon\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+  - tex: \(H_t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">H_t</annotation></semantics></math>
+  - tex: \(H^1_t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mi>t</mi><mn>1</mn></msubsup></mrow><annotation encoding="application/x-tex">H^1_t</annotation></semantics></math>
+  - tex: \(V_t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">V_t</annotation></semantics></math>
+  - tex: \(\omega_t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\omega_t</annotation></semantics></math>
+  - tex: \(g&gt;0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g&gt;0</annotation></semantics></math>
+  - tex: \(t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math>
+  - tex: \(\omega^{\varepsilon,\eta}_t\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ω</mi><mi>t</mi><mrow><mi>ε</mi><mo separator="true">,</mo><mi>η</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">\omega^{\varepsilon,\eta}_t</annotation></semantics></math>
+  - tex: \(\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi mathvariant="normal">𝔘</mi><mrow><msub><mi>t</mi><mn>0</mn></msub><mo separator="true">,</mo><mi>t</mi></mrow><mrow><mi>ε</mi><mo separator="true">,</mo><mi>η</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}</annotation></semantics></math>
+  - tex: \(A\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>
+  - tex: \(t,t_0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo separator="true">,</mo><msub><mi>t</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">t,t_0</annotation></semantics></math>
+  - tex: \(\alpha&gt;0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha&gt;0</annotation></semantics></math>
+  - tex: \[\sup_{0\le\varepsilon\le\eta^\alpha}\Big\vert\omega^{\varepsilon,\eta}_t(A)-\omega^{\varepsilon,\eta}_{t_0}\big(\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}A\big)\Big\vert=O(\eta^\infty)\]
+    html: <span class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>sup</mi><mo>⁡</mo></mrow><mrow><mn>0</mn><mo>≤</mo><mi>ε</mi><mo>≤</mo><msup><mi>η</mi><mi>α</mi></msup></mrow></munder><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">∣</mo><msubsup><mi>ω</mi><mi>t</mi><mrow><mi>ε</mi><mo separator="true">,</mo><mi>η</mi></mrow></msubsup><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>−</mo><msubsup><mi>ω</mi><msub><mi>t</mi><mn>0</mn></msub><mrow><mi>ε</mi><mo separator="true">,</mo><mi>η</mi></mrow></msubsup><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><msubsup><mi mathvariant="normal">𝔘</mi><mrow><msub><mi>t</mi><mn>0</mn></msub><mo separator="true">,</mo><mi>t</mi></mrow><mrow><mi>ε</mi><mo separator="true">,</mo><mi>η</mi></mrow></msubsup><mi>A</mi><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">∣</mo><mo>=</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>η</mi><mi mathvariant="normal">∞</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\sup_{0\le\varepsilon\le\eta^\alpha}\Big\vert\omega^{\varepsilon,\eta}_t(A)-\omega^{\varepsilon,\eta}_{t_0}\big(\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}A\big)\Big\vert=O(\eta^\infty)</annotation></semantics></math></span>
+  - tex: \(\varepsilon^{n+1}+\eta^{n+1}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ε</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>+</mo><msup><mi>η</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon^{n+1}+\eta^{n+1}</annotation></semantics></math>
+  - tex: \(n\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math>
+  - tex: \(\vert t-t_0\vert/\eta\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mi mathvariant="normal">∣</mi><mi mathvariant="normal">/</mi><mi>η</mi></mrow><annotation encoding="application/x-tex">\vert t-t_0\vert/\eta</annotation></semantics></math>
+  - tex: \(O(\varepsilon^\infty)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>ε</mi><mi mathvariant="normal">∞</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\varepsilon^\infty)</annotation></semantics></math>
+  - tex: \(1/\varepsilon\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mi>ε</mi></mrow><annotation encoding="application/x-tex">1/\varepsilon</annotation></semantics></math>
+  - tex: \(1/\eta\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mi>η</mi></mrow><annotation encoding="application/x-tex">1/\eta</annotation></semantics></math>
 ---
+## In context
+
+If the conditions around a quantum system change slowly, the system can follow without being excited. This is the adiabatic theorem, one of the oldest results of quantum mechanics. It usually needs a spectral gap, that is, a minimum energy for exciting the system. For solids it has two weak points. The usual error bounds become useless for very large systems, and even a weak electric field closes the gap.
+
+Both problems were solved step by step. Bachmann, De Roeck and Fraas ([Commun. Math. Phys. 361, 2018](https://arxiv.org/abs/1705.02838)) proved the first adiabatic theorem with errors that do not grow with the size of the system. [Teufel (2020)](/publications/non-equilibrium-almost-stationary-states-and-linear-response-for-gapped-quantum-systems/) allowed perturbations that close the gap. Such a system follows “non-equilibrium almost-stationary states” (NEASS), which are not ground states but change extremely slowly. Henheik and Teufel carried this over to infinite systems, but they assumed either [a gap for all finite systems](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/) or [a unique ground state](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/).
+
+This paper needs neither. That matters because uniqueness is very hard to prove for interacting electrons, and it can fail even in simple models such as the Ising model. The paper also allows interactions with a longer range, and its proof works directly in the infinite system. An important ingredient is the authors’ earlier result on [gapped phases of fermion systems](/publications/automorphic-equivalence-within-gapped-phases-of-infinitely-extended-fermion-systems/). The main application is the response of insulators to external fields, in particular [Ohm’s law for macroscopic Hall currents](/publications/near-linearity-of-the-macroscopic-hall-current-response-in-infinitely-extended-gapped-fermion/).
+
+## Assumptions and main results
+
+**Setting.** Interacting fermions on the infinite lattice $$\mathbb{Z}^d$$, in any dimension $$d$$. The time evolution of observables is generated by
+
+$$H^{\varepsilon,\eta}_t=\tfrac1\eta\big(H_t+\varepsilon\,(H^1_t+V_t)\big),\qquad \varepsilon\in[0,1],\ \eta\in(0,1]$$
+
+The adiabatic parameter $$\eta$$ is small when the change is slow, and $$\varepsilon$$ is the strength of the perturbation.
+
+**Assumptions**
+
+- $$H_t$$ and $$H^1_t$$ are sums of local terms that conserve the particle number and decay faster than any power of their range. $$V_t$$ is a Lipschitz potential, for example that of a constant electric field. All depend smoothly on time (Assumption I1).
+- The dynamics satisfies a Lieb–Robinson bound, which limits how fast information spreads (Assumption I2). This follows from the first assumption, but better bounds give better error estimates.
+- $$H_t$$ has a ground state $$\omega_t$$ of the infinite system with a gap of at least $$g>0$$ for all times (Assumption G1), and $$\omega_t$$ is differentiable in $$t$$ in a suitable sense (Assumption G2).
+- Neither uniqueness of the ground state nor a gap for finite systems is assumed. The perturbation may close the gap.
+
+**Main results** (1 to 4 are parts of Theorem 3.1)
+
+1. **Generalized adiabatic theorem.** There are states $$\omega^{\varepsilon,\eta}_t$$, obtained from $$\omega_t$$ by a quasi-local transformation, that solve the time-dependent Schrödinger equation up to very small errors. If $$\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}$$ denotes the time evolution, then for all local observables $$A$$, all times $$t,t_0$$ and every $$\alpha>0$$:
+
+   $$\sup_{0\le\varepsilon\le\eta^\alpha}\Big\vert\omega^{\varepsilon,\eta}_t(A)-\omega^{\varepsilon,\eta}_{t_0}\big(\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}A\big)\Big\vert=O(\eta^\infty)$$
+
+   The theorem also gives an explicit bound for all $$\varepsilon$$ and $$\eta$$. It is of order $$\varepsilon^{n+1}+\eta^{n+1}$$ for every $$n$$, times a factor that grows at most polynomially in $$\vert t-t_0\vert/\eta$$.
+2. **Locality.** The transformation at time $$t$$ depends only on the Hamiltonian and its time derivatives at that time. If the changes and perturbations are concentrated near some region, so is the transformation.
+3. **Almost-stationary states.** While the Hamiltonian is constant in time, the state is constant too and does not depend on $$\eta$$. It is then a NEASS, whose expectation values change only by $$O(\varepsilon^\infty)$$, with a factor that grows polynomially in time.
+4. **Return to the ground state.** At times when the perturbation and all time derivatives vanish, the state is exactly the ground state $$\omega_t$$.
+5. **Spin systems.** The results also apply to quantum spin systems.
+
+**Limits and open points**
+
+- The change must be slow, but not slower than every power of $$1/\varepsilon$$, because the bound grows with $$1/\eta$$.
+- The gap of the infinite system and the differentiability of its ground state are assumptions that must be checked for each model.
+
+Theorem numbers refer to the arXiv version.
