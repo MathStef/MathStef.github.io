@@ -73,6 +73,8 @@ math:
     html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>X</mi><mo separator="true">,</mo><mi>Y</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">p(X,Y)</annotation></semantics></math>
   - tex: \(H+V\)
     html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>+</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">H+V</annotation></semantics></math>
+  - tex: \(e^{3\beta\Vert V\Vert}(1+\Vert V\Vert)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mn>3</mn><mi>β</mi><mi mathvariant="normal">∥</mi><mi>V</mi><mi mathvariant="normal">∥</mi></mrow></msup><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi mathvariant="normal">∥</mi><mi>V</mi><mi mathvariant="normal">∥</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">e^{3\beta\Vert V\Vert}(1+\Vert V\Vert)</annotation></semantics></math>
 ---
 ## In context
 
@@ -80,7 +82,9 @@ The Gibbs state describes a quantum system in thermal equilibrium. All interacti
 
 This paper shows that, for systems with sufficiently fast decaying interactions, these three properties are equivalent: each one implies the other two. This is useful because the first property, the decay of correlations, has been studied for decades and is known in many cases. The other two then follow. They tell us, for example, that a defect changes a thermal state only in its neighbourhood, and that a large system can be studied by computing with a small piece of it.
 
-The third property, called local indistinguishability, is also the key assumption in a later proof that [magnetization equals edge current](/publications/equality-of-magnetization-and-edge-current-for-interacting-lattice-fermions-at-positive-temperature/) in interacting systems at positive temperature. For lattice fermions, a [recent paper](/publications/quantum-dobrushin-comparison-and-locality-of-fermionic-equilibrium-states/) proves decay of correlations and a strong form of stability for weakly interacting systems.
+For lattice fermions, a [later paper with Lennart Becker and Harman Preet Singh](/publications/quantum-dobrushin-comparison-and-locality-of-fermionic-equilibrium-states/) goes further in two ways. First, it proves the decay of correlations that is assumed here, for general interactions at high temperature and for weakly interacting systems also at lower temperatures. Second, it improves the conclusions directly: a distant defect has little effect no matter how strong it is, whereas the bounds in this paper grow with the strength of the defect.
+
+The third property, called local indistinguishability, is also the key assumption in a later proof that [magnetization equals edge current](/publications/equality-of-magnetization-and-edge-current-for-interacting-lattice-fermions-at-positive-temperature/) in interacting systems at positive temperature.
 
 ## Assumptions and main results
 
@@ -112,10 +116,20 @@ The third property, called local indistinguishability, is also the key assumptio
 7. **Infinite systems (Remark 5).** Since all bounds are uniform in the system size, they carry over to the infinite-volume limit, and local indistinguishability guarantees that this limit exists.
 8. **Fermions (Remark 27).** The equivalence of the three properties also holds for lattice fermions.
 
+**Later results for lattice fermions**
+
+The paper [Quantum Dobrushin comparison and locality of fermionic equilibrium states](/publications/quantum-dobrushin-comparison-and-locality-of-fermionic-equilibrium-states/) (Becker, Singh, Teufel 2026) supplies the assumptions and strengthens the results. The theorem numbers in this list refer to its arXiv version.
+
+- **The assumption at high temperature (Theorem 3.12).** Decay of correlations holds in any dimension for general interactions with exponential, stretched exponential or sufficiently fast polynomial decay. This includes the fermionic analogue of Conjecture 12 below.
+- **Strong LPPL (Theorems 3.7 and 3.12).** The bound no longer contains the factor $$e^{3\beta\Vert V\Vert}(1+\Vert V\Vert)$$ from result 1. It does not depend on the strength or the extent of the perturbation. The equilibrium state of the unperturbed infinite system is also shown to be unique.
+- **Global perturbations (Theorem 3.13).** The stability in result 4 holds without assuming decay of correlations along the path.
+- **Low temperature.** For weak interactions added to a quadratic Hamiltonian with a gap, these results hold at every positive temperature, with bounds that do not depend on the temperature.
+- **Spin systems.** The strategy also applies to weakly interacting quantum spin systems (Section 5.6).
+
 **Limits and open points**
 
-- The bounds become useless as the temperature goes to zero, so ground states are not covered.
-- In higher dimensions, exponential decay of correlations at high temperature is only conjectured for interactions with exponential tails (Conjecture 12).
+- The bounds in this paper become useless as the temperature goes to zero, so ground states are not covered.
+- For spin systems in higher dimensions, exponential decay of correlations at high temperature is stated as a conjecture for interactions with exponential tails (Conjecture 12).
 - The constants get worse with each implication, so the decay rates of the three properties are not the same.
 
-Theorem numbers refer to the published version.
+Unless stated otherwise, theorem numbers refer to the published version.
