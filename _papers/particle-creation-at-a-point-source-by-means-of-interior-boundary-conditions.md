@@ -157,7 +157,7 @@ Here $$N$$ is the number of particles, and $$\Delta^*$$ is the Laplacian away fr
 
 **Limits and open points**
 
-- The sources are fixed in space.
+- The sources are fixed in space. Moving sources are treated in the follow-up papers by [Lampart and Schmidt](https://arxiv.org/abs/1803.00872) and by [Lampart](https://arxiv.org/abs/1804.08295).
 - For the general conditions in result 5, the domain of self-adjointness is not characterized as explicitly as in result 1.
 
 Theorem numbers refer to the published version.

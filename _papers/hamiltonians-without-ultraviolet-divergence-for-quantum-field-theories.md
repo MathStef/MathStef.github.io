@@ -115,6 +115,6 @@ The paper also discusses a family of further conditions with four real parameter
 
 **Limits and open points**
 
-- The models are nonrelativistic. Whether the approach works for realistic theories such as quantum electrodynamics is open.
+- The models in this paper are nonrelativistic. More realistic models were treated in the follow-up papers: [Lampart and Schmidt](https://arxiv.org/abs/1803.00872) cover the massive Nelson model, in which the created particles are relativistic, and Fröhlich’s polaron. [Lampart](https://arxiv.org/abs/1804.08295) covers moving point sources in three dimensions. Whether the approach works for quantum electrodynamics is open.
 
 Theorem numbers refer to the published version.
