@@ -120,6 +120,5 @@ Such growing terms appear naturally for electrons in a magnetic field. If the fi
 **Limits and open points**
 
 - For fermions whose interaction decays only like a power of the distance, [Lieb–Robinson bounds](/publications/lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions/) with a linear light cone are not known. With the known algebraic light cones, the results hold if the terms grow more slowly, like a power $$\sigma<1$$ of the distance.
-- The existence of the spectral flow for varying magnetic fields is the motivation, but it is not proven in this paper.
 
 Theorem numbers refer to the arXiv version.
