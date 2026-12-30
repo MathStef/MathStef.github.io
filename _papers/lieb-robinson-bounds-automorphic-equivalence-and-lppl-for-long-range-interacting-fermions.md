@@ -143,7 +143,7 @@ For two-body interactions that decay like $$(1+\text{distance})^{-\alpha_{\mathr
 
    Earlier bounds of this type contained a possibly high power of $$\vert X\vert$$.
 2. **Inverse Liouvillian (Proposition 8).** The quasi-local inverse of the Liouvillian, a basic tool for gapped systems, maps interactions with polynomial decay to interactions with the same decay exponent $$\beta$$, if $$\alpha>(n+1)D+1+\beta$$. Only one power of the size of the supports is lost: the norm with index $$n$$ of the result is bounded by the norm with index $$n+1$$.
-3. **Automorphic equivalence (Theorem 9).** Under the same condition on $$\alpha$$, the spectral projections along the path are connected by unitaries,
+3. **Automorphic equivalence (Theorem 9).** Assume the same condition on $$\alpha$$, and that the derivative of the interaction along the path decays with exponent $$\beta$$. Then the spectral projections along the path are connected by unitaries,
 
    $$P(s)=U(s)\,P(0)\,U(s)^*$$
 
@@ -161,4 +161,4 @@ The results also apply to quantum spin systems.
 - The bounds do not give a linear light cone. Whether the linear light cones known for spin systems with long-range interactions also hold for fermions is left open.
 - For two-body interactions, Wang and Hazzard obtained a faster decay in the LPPL principle with a different method.
 
-Theorem numbers refer to the arXiv version (v2).
+Theorem numbers refer to the published version.
