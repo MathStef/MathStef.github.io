@@ -117,4 +117,4 @@ The paper also discusses a family of further conditions with four real parameter
 - The models are nonrelativistic. Whether the approach works for realistic theories such as quantum electrodynamics is open.
 - The Hamiltonian is not the sum of a free part and an interaction that are defined separately. Perturbation theory around the free Hamiltonian is therefore not directly available.
 
-Theorem numbers refer to version 5 on the arXiv.
+Theorem numbers refer to the published version.

@@ -142,22 +142,22 @@ Here $$N$$ is the number of particles, and $$\Delta^*$$ is the Laplacian away fr
 
 **Main results**
 
-1. **Self-adjointness (Theorem 1).** For all real $$g$$ and $$E_0$$, $$H_{\mathrm{IBC}}$$ is essentially self-adjoint on the domain
+1. **Self-adjointness (Theorem 2.1).** For all real $$g$$ and $$E_0$$, $$H_{\mathrm{IBC}}$$ is essentially self-adjoint on the domain
 
    $$D_{\mathrm{IBC}}=\big\{\psi\in\mathcal{F}:\ \psi^{(n)}\in D(\Delta_n^*),\ H_{\mathrm{IBC}}\psi\in\mathcal{F},\ A\psi\in\mathcal{F},\ B\psi=g\psi\big\}$$
 
    For $$E_0>0$$ it is self-adjoint on this domain. For $$E_0\ge0$$ it is bounded from below.
-2. **Agreement with renormalization (Theorem 2).** Let $$E_0>0$$, and let $$H_\infty$$ be the limit of the Hamiltonians with extended sources $$\chi_n\to\delta$$, after subtraction of the constants $$E_n=-g^2\langle\chi_n,(-\Delta+E_0)^{-1}\chi_n\rangle$$. Then $$H_\infty$$ has the domain $$D_{\mathrm{IBC}}$$ and
+2. **Agreement with renormalization (Theorem 3.1).** Let $$E_0>0$$, and let $$H_\infty$$ be the limit of the Hamiltonians with extended sources $$\chi_n\to\delta$$, after subtraction of the constants $$E_n=-g^2\langle\chi_n,(-\Delta+E_0)^{-1}\chi_n\rangle$$. Then $$H_\infty$$ has the domain $$D_{\mathrm{IBC}}$$ and
 
    $$H_{\mathrm{IBC}}=H_\infty+\frac{g^2\sqrt{E_0}}{4\pi}$$
 
-3. **Spectrum (Theorem 2).** For $$E_0>0$$ the ground state energy $$E_{\mathrm{min}}=g^2\sqrt{E_0}/4\pi$$ is a simple eigenvalue. The rest of the spectrum is $$[E_{\mathrm{min}}+E_0,\infty)$$.
-4. **No common states with the free Hamiltonian (Theorem 2).** For $$g\ne0$$ and $$E_0>0$$, zero is the only vector that lies both in $$D_{\mathrm{IBC}}$$ and in the form domain of the free Hamiltonian. The interaction is therefore not a small perturbation.
-5. **General conditions and several sources (Theorems 3 and 4).** For $$E_0>0$$ and finitely many sources at different points, there is a family of conditions with four real parameters for each source. The corresponding Hamiltonians are essentially self-adjoint on a dense domain. Under additional assumptions they can be diagonalized explicitly.
+3. **Spectrum (Theorem 2.1).** For $$E_0>0$$ the ground state energy $$E_{\mathrm{min}}=g^2\sqrt{E_0}/4\pi$$ is a simple eigenvalue. The rest of the spectrum is $$[E_{\mathrm{min}}+E_0,\infty)$$.
+4. **No common states with the free Hamiltonian (Theorem 2.1).** For $$g\ne0$$, zero is the only vector that lies both in $$D_{\mathrm{IBC}}$$ and in the form domain of the free Hamiltonian. The interaction is therefore not a small perturbation.
+5. **General conditions and several sources (Theorems 4.1 and 4.4).** For $$E_0>0$$ and finitely many sources at different points, there is a family of conditions with four real parameters for each source. The corresponding Hamiltonians are essentially self-adjoint on a dense domain. Under additional assumptions they can be diagonalized explicitly.
 
 **Limits and open points**
 
 - The sources are fixed in space.
 - For the general conditions in result 5, the domain of self-adjointness is not characterized as explicitly as in result 1.
 
-Theorem numbers refer to version 2 on the arXiv.
+Theorem numbers refer to the published version.
