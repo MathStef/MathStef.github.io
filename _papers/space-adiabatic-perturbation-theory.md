@@ -165,6 +165,6 @@ on $$L^2(\mathbb{R}^d)\otimes\mathcal{H}_{\mathrm f}$$, where $$\mathcal{H}_{\ma
 **Limits and open points**
 
 - The gap condition excludes energy bands that cross or touch the rest of the spectrum.
-- For Born-Oppenheimer Hamiltonians the kinetic energy grows faster than the gap. Therefore the general theorems apply only after a cutoff at high energies (Section 4.5), and the second-order formula is derived formally.
+- For Born-Oppenheimer Hamiltonians the kinetic energy grows faster than the gap. Therefore the general theorems apply only after a cutoff at high energies (Section 4.5), and the second-order formula is derived formally. A later [paper with Edit Mátyus](/publications/effective-non-adiabatic-hamiltonians-for-the-quantum-nuclear-motion-over-coupled-electronic-states/) gives an elementary derivation and extends the formula to several coupled electronic states.
 
 Theorem numbers refer to the published version.
