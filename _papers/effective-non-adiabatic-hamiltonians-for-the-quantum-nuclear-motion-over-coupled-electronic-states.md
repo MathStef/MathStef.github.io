@@ -92,7 +92,7 @@ Modern experiments measure the energy levels of small molecules so precisely tha
 
 In many molecules, however, several electronic states come close to each other and have to be treated together. For this situation, the paper derives the complete corrections. It turns out that mass corrections also appear here, but in a more general form, as matrices that couple the electronic states. They had been neglected before. They describe the influence of all electronic states that are not included explicitly in the calculation, so that these states need not be computed one by one.
 
-The method comes from mathematical physics, where [space-adiabatic perturbation theory](/publications/space-adiabatic-perturbation-theory/) provides such corrections systematically. An earlier paper explains the mathematical background of the [time-dependent Born-Oppenheimer approximation](/publications/the-time-dependent-born-oppenheimer-approximation/).
+The method has roots in both physics and mathematics. Littlejohn and Flynn developed a systematic way to decouple wave equations with several components in 1991. Weigert and Littlejohn applied such a method to the Born-Oppenheimer approximation in 1993 and computed the corrections for a single electronic state. In mathematics, [space-adiabatic perturbation theory](/publications/space-adiabatic-perturbation-theory/) puts such expansions on a rigorous basis. An earlier paper explains the mathematical background of the [time-dependent Born-Oppenheimer approximation](/publications/the-time-dependent-born-oppenheimer-approximation/).
 
 ## Assumptions and main results
 
@@ -120,7 +120,7 @@ Here $$R$$ denotes the mass-scaled positions of the $$N$$ nuclei, $$H_{\mathrm e
    $$(M_{ij})_{\alpha\beta}=\big\langle\partial_j\psi_\alpha\big\vert\,R_\alpha+R_\beta\,\big\vert\partial_i\psi_\beta\big\rangle$$
 
    where $$R_\alpha=(H_{\mathrm e}-E_\alpha)^{-1}P^\perp$$ is the reduced resolvent and $$P^\perp$$ projects onto the electronic states outside the group. The paper also gives the formula for a general basis.
-4. **Single electronic state (Eqs. 81 and 82).** For $$d=1$$, the known second-order Hamiltonian with its mass correction is recovered.
+4. **Single electronic state (Eqs. 81 and 82).** For $$d=1$$, the known second-order Hamiltonian with its mass correction is recovered. It was derived before by several authors, among them Weigert and Littlejohn.
 5. **Third order (Eq. 67).** The third-order correction is also given explicitly.
 
 **Limits and open points**
