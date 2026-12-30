@@ -94,7 +94,13 @@ The second problem is difficult because the perturbation is weak but acts for a 
 
 The second part presents new results. It extends the NEASS approach from [an earlier paper on finite systems](/publications/non-equilibrium-almost-stationary-states-and-linear-response-for-gapped-quantum-systems/) to infinite systems of interacting electrons, and justifies Kubo's formula there.
 
-The proofs and more general statements appeared in a later paper with Joscha Henheik on [systems with a uniform gap](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/), followed by one on [systems with a gap only in the bulk](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/). For macroscopic Hall currents, a later paper shows that the response is [linear up to errors smaller than any power of the field](/publications/near-linearity-of-the-macroscopic-hall-current-response-in-infinitely-extended-gapped-fermion/).
+## Later results
+
+The proofs and more general statements appeared in a later paper with Joscha Henheik on [systems with a uniform gap](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/). A second paper with Joscha Henheik covers [systems with a gap only in the bulk](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/) and a unique ground state.
+
+The [generalized adiabatic theorem](/publications/the-generalized-adiabatic-theorem-for-extended-lattice-systems/) with Lennart Becker and Marius Wesle goes further. It needs neither a gap for finite systems nor a unique ground state, and it allows interactions with a longer range. It builds on a paper by the same authors on [automorphic equivalence within gapped phases](/publications/automorphic-equivalence-within-gapped-phases-of-infinitely-extended-fermion-systems/).
+
+For macroscopic currents, the paper on [Hall currents near linearity](/publications/near-linearity-of-the-macroscopic-hall-current-response-in-infinitely-extended-gapped-fermion/) with Marius Wesle, Giovanna Marcelli, Tadahiro Miyao and Domenico Monaco proves Ohm's law. The Hall current is linear in the electric field up to errors smaller than any power of the field, and the Hall conductivity is given by a double commutator formula for interacting systems.
 
 ## Assumptions and main results
 
@@ -120,7 +126,7 @@ The proofs and more general statements appeared in a later paper with Joscha Hen
 **Limits and open points**
 
 - The results are stated without proofs. The proofs are given in the later paper on [systems with a uniform gap](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/).
-- The gap is assumed for the finite systems. The extension to systems that have a gap only in the bulk is formulated as a conjecture here and was proven [later](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/).
+- The gap is assumed for the finite systems. The extension to systems that have a gap only in the bulk is formulated as a conjecture here. It was proven later, first for systems with [a unique ground state](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/) and then [without this assumption](/publications/the-generalized-adiabatic-theorem-for-extended-lattice-systems/).
 - Systems with only a mobility gap, where disorder localizes the electrons, are not covered.
 
 Theorem numbers refer to the published version.
