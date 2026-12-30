@@ -134,7 +134,7 @@ $$H=\sum_{x\in\Lambda}h_x+\sum_{x\in\Lambda}\Phi_x$$
    $$\vert\operatorname{tr}((\rho_P-\rho)A)\vert\le e^{c_1\vert Y\vert}\,\Vert A\Vert\,e^{-c_2\operatorname{dist}(Y,X)}$$
 
    The constants $$c_1$$ and $$c_2$$ depend only on $$R$$ and $$g$$ for a given dimension, but not on the size of the system or on $$P$$. The ground state of $$H+P$$ need not be unique, and no gap is assumed for it.
-2. **Locally gapped systems (Corollary 5).** Suppose that $$H$$ has the structure described above only in a region $$\Lambda'\subset\Lambda$$, and that $$P$$ acts in $$X\subset\Lambda'$$. Then for $$Y\subset\Lambda'$$ all ground states of $$H$$ and of $$H+P$$ agree in the same sense, with an error that is exponentially small in the distance of $$Y$$ to $$X$$ and to the outside of $$\Lambda'$$.
+2. **Locally gapped systems (Corollary 5).** Suppose that $$H$$ has the structure described above only in a region $$\Lambda'\subset\Lambda$$, and let $$P$$ act in any region $$X\subset\Lambda$$. Then for $$Y\subset\Lambda'$$ all ground states of $$H$$ and of $$H+P$$ agree in the same sense, with an error that is exponentially small in the distance of $$Y$$ to $$X$$ and to the outside of $$\Lambda'$$.
 3. **Boundary conditions.** If $$X$$ lies at the edge of $$\Lambda$$, then $$P$$ can describe a change of the boundary conditions. In the bulk, the ground state does not depend on them.
 
 **Limits and open points**
