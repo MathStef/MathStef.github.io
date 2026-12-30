@@ -156,5 +156,5 @@ footer a{color:#fff}
 .summary ul,.summary ol{max-width:76ch;margin:0 0 16px;padding-left:1.5em}
 .summary li{margin-bottom:8px}
 .summary li p{margin-bottom:6px}
-.summary .formula{display:block;margin:14px 0;overflow-x:auto;overflow-y:hidden}
+.summary .formula{display:block;max-width:76ch;margin:14px 0;overflow-x:auto;overflow-y:hidden}
 .summary .formula math{min-width:max-content}
