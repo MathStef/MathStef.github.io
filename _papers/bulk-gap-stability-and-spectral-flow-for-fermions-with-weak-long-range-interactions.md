@@ -28,4 +28,90 @@ bibtex: |-
     eprint = {2610.40299},
     archivePrefix = {arXiv}
   }
+math:
+  - tex: \(\Gamma\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\Gamma</annotation></semantics></math>
+  - tex: \(\Phi_\lambda=\Phi_h+\lambda\mathcal V\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>λ</mi></msub><mo>=</mo><msub><mi mathvariant="normal">Φ</mi><mi>h</mi></msub><mo>+</mo><mi>λ</mi><mi mathvariant="normal">𝒱</mi></mrow><annotation encoding="application/x-tex">\Phi_\lambda=\Phi_h+\lambda\mathcal V</annotation></semantics></math>
+  - tex: \(\Phi_h\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>h</mi></msub></mrow><annotation encoding="application/x-tex">\Phi_h</annotation></semantics></math>
+  - tex: \(\mathcal V\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">𝒱</mi></mrow><annotation encoding="application/x-tex">\mathcal V</annotation></semantics></math>
+  - tex: \(\omega_0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\omega_0</annotation></semantics></math>
+  - tex: \(h\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi></mrow><annotation encoding="application/x-tex">h</annotation></semantics></math>
+  - tex: \((-g,g)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mo>−</mo><mi>g</mi><mo separator="true">,</mo><mi>g</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-g,g)</annotation></semantics></math>
+  - tex: \(g&gt;0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g&gt;0</annotation></semantics></math>
+  - tex: \(\mathbb{Z}^d\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℤ</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{Z}^d</annotation></semantics></math>
+  - tex: \(2d\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">2d</annotation></semantics></math>
+  - tex: \(\vert\lambda\vert\le\lambda_*=g/(4C_*\Vert\mathcal V\Vert_*)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>λ</mi><mi mathvariant="normal">∣</mi><mo>≤</mo><msub><mi>λ</mi><mo>∗</mo></msub><mo>=</mo><mi>g</mi><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>4</mn><msub><mi>C</mi><mo>∗</mo></msub><mi mathvariant="normal">∥</mi><mi mathvariant="normal">𝒱</mi><msub><mi mathvariant="normal">∥</mi><mo>∗</mo></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\vert\lambda\vert\le\lambda_*=g/(4C_*\Vert\mathcal V\Vert_*)</annotation></semantics></math>
+  - tex: \(\Vert\mathcal V\Vert_*\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><mi mathvariant="normal">𝒱</mi><msub><mi mathvariant="normal">∥</mi><mo>∗</mo></msub></mrow><annotation encoding="application/x-tex">\Vert\mathcal V\Vert_*</annotation></semantics></math>
+  - tex: \(C_*\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mo>∗</mo></msub></mrow><annotation encoding="application/x-tex">C_*</annotation></semantics></math>
+  - tex: \(\lambda\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+  - tex: \(\omega_\lambda\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>λ</mi></msub></mrow><annotation encoding="application/x-tex">\omega_\lambda</annotation></semantics></math>
+  - tex: \(\Phi_\lambda\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>λ</mi></msub></mrow><annotation encoding="application/x-tex">\Phi_\lambda</annotation></semantics></math>
+  - tex: \[g-C_*\,\vert\lambda\vert\,\Vert\mathcal V\Vert_*\;\ge\;\tfrac34\,g\]
+    html: <span class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>g</mi><mo>−</mo><msub><mi>C</mi><mo>∗</mo></msub><mtext> </mtext><mi mathvariant="normal">∣</mi><mi>λ</mi><mi mathvariant="normal">∣</mi><mtext> </mtext><mi mathvariant="normal">∥</mi><mi mathvariant="normal">𝒱</mi><msub><mi mathvariant="normal">∥</mi><mo>∗</mo></msub><mtext>  </mtext><mo>≥</mo><mtext>  </mtext><mstyle scriptlevel="0" displaystyle="false"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mtext> </mtext><mi>g</mi></mrow><annotation encoding="application/x-tex">g-C_*\,\vert\lambda\vert\,\Vert\mathcal V\Vert_*\;\ge\;\tfrac34\,g</annotation></semantics></math></span>
+  - tex: \(\beta_{0,\lambda}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mrow><mn>0</mn><mo separator="true">,</mo><mi>λ</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\beta_{0,\lambda}</annotation></semantics></math>
+  - tex: \(\omega_\lambda=\omega_0\circ\beta_{0,\lambda}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>λ</mi></msub><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>∘</mo><msub><mi>β</mi><mrow><mn>0</mn><mo separator="true">,</mo><mi>λ</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\omega_\lambda=\omega_0\circ\beta_{0,\lambda}</annotation></semantics></math>
+  - tex: \(\theta_{\mathrm{in}}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>θ</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\theta_{\mathrm{in}}</annotation></semantics></math>
+  - tex: \(\theta&lt;\theta_{\mathrm{in}}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>&lt;</mo><msub><mi>θ</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\theta&lt;\theta_{\mathrm{in}}</annotation></semantics></math>
+  - tex: \(\omega_\lambda(A)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>λ</mi></msub><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\omega_\lambda(A)</annotation></semantics></math>
 ---
+## In context
+
+In a band insulator, electrons need a minimal amount of energy to be excited. This energy gap is easy to understand if the electrons do not interact with each other. Real electrons do interact, and the total interaction energy grows with the size of the system. It is therefore not obvious that even a very weak interaction leaves the gap open.
+
+This paper proves that it does. It works directly with an infinitely extended system and only needs a gap in the bulk. This matters for topological insulators, where a finite piece of material with a boundary can have edge states inside the gap. It also matters for quasicrystals and for magnetic fields with irrational flux, where suitable finite systems with a gap may not be available. For quasicrystals, a gap of the free system can be established with the [method of local patches](/publications/computing-the-spectrum-and-pseudospectrum-of-infinite-volume-operators-from-local-patches/).
+
+The second result is a precise connection between the free and the interacting ground state. As the interaction is switched on, one is transformed into the other by a smooth and essentially local change. Properties that are stable under such transformations, for example the quantized Hall conductance, therefore keep the values they have without interaction.
+
+Gap stability for weakly interacting fermions was proven before by Hastings, by De Roeck and Salmhofer, and by Koma, for finite systems with a uniform gap. New here are the direct treatment of the infinite system and the control of the ground states along the way, also for interactions that decay only like a power of the distance.
+
+The results are the starting point for a companion paper on the [local determination of low-energy states](/publications/local-determination-of-low-energy-states-in-gapped-fermion-systems-with-weak-long-range-interactions/), which also shows that the interacting ground state is unique. The estimates for slowly decaying interactions come from a second companion paper on [lossless propagation bounds](/publications/lossless-propagation-bounds-for-long-range-fermionic-interactions/).
+
+## Assumptions and main results
+
+**Setting.** Fermions on an infinite lattice or a more general discrete set $$\Gamma$$ with polynomial volume growth, in any dimension. The interaction is $$\Phi_\lambda=\Phi_h+\lambda\mathcal V$$, with a quadratic part $$\Phi_h$$, which may contain pairing, and an even many-body interaction $$\mathcal V$$. The ground state of $$\Phi_h$$ is denoted by $$\omega_0$$.
+
+**Assumptions**
+
+- The free system has a bulk gap: the one-particle operator $$h$$ has no spectrum in the interval $$(-g,g)$$ for some $$g>0$$.
+- $$h$$ and $$\mathcal V$$ decay like a stretched exponential or polynomially. For two-site interactions on $$\mathbb{Z}^d$$, every power larger than $$2d$$ is allowed. Translation invariance is not needed.
+- The coupling is small: $$\vert\lambda\vert\le\lambda_*=g/(4C_*\Vert\mathcal V\Vert_*)$$. Here $$\Vert\mathcal V\Vert_*$$ is a norm that measures the strength and the decay of the interaction per site, and $$C_*$$ does not depend on $$\mathcal V$$.
+
+**Main results**
+
+1. **Stability of the bulk gap (Theorems 3.1 and 3.3).** For all these $$\lambda$$ there is a pure ground state $$\omega_\lambda$$ of $$\Phi_\lambda$$ in the infinite system, and the gap above it is at least
+
+   $$g-C_*\,\vert\lambda\vert\,\Vert\mathcal V\Vert_*\;\ge\;\tfrac34\,g$$
+
+   The gap thus shrinks at most linearly in the coupling.
+2. **Spectral flow (Theorems 3.1 and 3.3).** There are quasi-local automorphisms $$\beta_{0,\lambda}$$ with $$\omega_\lambda=\omega_0\circ\beta_{0,\lambda}$$. They are generated by an interaction that is given by an explicit formula.
+3. **Locality without loss.** In the polynomial case, the generator and the automorphisms have the same spatial decay exponent as the one assumed for $$h$$ and $$\mathcal V$$. In the stretched-exponential case of order $$\theta_{\mathrm{in}}$$, they have stretched-exponential locality of every order $$\theta<\theta_{\mathrm{in}}$$.
+4. **Smooth dependence on the coupling.** Expectation values $$\omega_\lambda(A)$$ of local observables are continuously differentiable in $$\lambda$$. They are infinitely differentiable in the polynomial case, and also for finite-body interactions with stretched-exponential decay (Remark 3.4).
+5. **Topological invariants and symmetries (Remarks 3.7 and 3.8).** In the stretched-exponential case, the spectral flow has the locality required by known results on Hall conductance and topological indices. Under the remaining assumptions of those results, the interacting values equal the free ones. The flow can be chosen to respect on-site symmetries such as particle number conservation.
+6. **Strongly interacting systems with product ground states (Theorem 3.9).** The same conclusions hold for weak perturbations of interacting systems whose ground state is a product state, if every excited site costs at least a fixed energy. The unperturbed interaction may be strong. The results also apply to spin systems, for example to Heisenberg ferromagnets in a magnetic field and to arrays of antiferromagnetic dimers.
+
+**Limits and open points**
+
+- The theorems construct one ground state for each $$\lambda$$. Its uniqueness does not follow from the gap and the spectral flow alone. It is proven in the [companion paper](/publications/local-determination-of-low-energy-states-in-gapped-fermion-systems-with-weak-long-range-interactions/), possibly for a smaller range of couplings.
+- For two-site interactions that decay with a power of at most $$2d$$, the question is open here. The [propagation bounds](/publications/lossless-propagation-bounds-for-long-range-fermionic-interactions/) used in the proof are not available in general for slower decay (Remark 3.5).
+
+Theorem numbers refer to version 2 on the arXiv.
