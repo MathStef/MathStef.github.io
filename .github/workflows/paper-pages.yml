@@ -1,0 +1,33 @@
+# When the publication list changes, create or update the paper pages and republish the site.
+name: Paper pages
+on:
+  push:
+    branches: [main]
+    paths: ["_data/all_publications.yml", "_tools/papers/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: paper-pages
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci --prefix _tools/papers
+      - run: node _tools/papers/make_paper_pages.mjs
+      - name: Save changes and republish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add _papers _data/all_publications.yml
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update paper pages"
+          git pull --rebase origin main
+          git push
+          # Commits made by a workflow do not start a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

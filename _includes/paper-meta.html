@@ -1,0 +1,32 @@
+<meta name="citation_title" content="{{ page.title | escape }}">
+{% for a in page.authors %}<meta name="{% if page.editors %}citation_editor{% else %}citation_author{% endif %}" content="{{ a.family }}, {{ a.given }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ page.pub_year }}">
+{% if page.arxiv_date %}<meta name="citation_online_date" content="{{ page.arxiv_date | replace: '-', '/' }}">
+{% endif %}{% if page.journal %}<meta name="citation_journal_title" content="{{ page.journal | escape }}">
+{% endif %}{% if page.volume %}<meta name="citation_volume" content="{{ page.volume }}">
+{% endif %}{% if page.pages %}{% assign pp = page.pages | split: "–" %}<meta name="citation_firstpage" content="{{ pp[0] }}">
+{% if pp[1] %}<meta name="citation_lastpage" content="{{ pp[1] }}">
+{% endif %}{% endif %}{% if page.doi %}<meta name="citation_doi" content="{{ page.doi }}">
+{% endif %}{% if page.arxiv %}<meta name="citation_arxiv_id" content="{{ page.arxiv }}">
+{% endif %}<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://teufels.eu{{ page.url }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "{% if page.type == 'book' %}Book{% elsif page.type == 'chapter' %}Chapter{% elsif page.type == 'thesis' %}Thesis{% else %}ScholarlyArticle{% endif %}",
+  "@id": "https://teufels.eu{{ page.url }}",
+  "url": "https://teufels.eu{{ page.url }}",
+  "name": {{ page.title | jsonify }},
+  "headline": {{ page.title | jsonify }},
+  "{% if page.editors %}editor{% else %}author{% endif %}": [{% for a in page.authors %}{"@type": "Person", "name": {{ a.given | append: " " | append: a.family | jsonify }}, "givenName": {{ a.given | jsonify }}, "familyName": {{ a.family | jsonify }}{% if a.family == "Teufel" %}, "url": "https://teufels.eu/"{% endif %}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "datePublished": "{{ page.pub_year }}",
+  {% if page.arxiv_date %}"dateCreated": "{{ page.arxiv_date }}",
+  {% endif %}{% if page.type == "preprint" %}"creativeWorkStatus": "Preprint",
+  {% endif %}{% if page.abstract_text %}"abstract": {{ page.abstract_text | jsonify }},
+  {% endif %}{% if page.journal %}"isPartOf": {% if page.volume %}{"@type": "PublicationVolume", "volumeNumber": {{ page.volume | jsonify }}, "isPartOf": {"@type": "Periodical", "name": {{ page.journal | jsonify }}}}{% else %}{"@type": "Periodical", "name": {{ page.journal | jsonify }}}{% endif %},
+  {% endif %}{% if page.pages %}"pagination": {{ page.pages | jsonify }},
+  {% endif %}{% if page.doi %}"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
+  {% endif %}{% if page.doi or page.arxiv %}"sameAs": [{% if page.doi %}{{ page.doi | prepend: "https://doi.org/" | jsonify }}{% if page.arxiv %}, {% endif %}{% endif %}{% if page.arxiv %}{{ page.arxiv | prepend: "https://arxiv.org/abs/" | jsonify }}{% endif %}],
+  {% endif %}"inLanguage": "en"
+}
+</script>

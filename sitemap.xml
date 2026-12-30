@@ -10,4 +10,7 @@ permalink: /sitemap.xml
     <xhtml:link rel="alternate" hreflang="de" href="https://teufels.eu{{ p.de_url }}"/>
     <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
   </url>
-{% endif %}{% endfor %}</urlset>
+{% endif %}{% endfor %}{% for p in site.papers %}  <url>
+    <loc>https://teufels.eu{{ p.url }}</loc>
+  </url>
+{% endfor %}</urlset>

@@ -1,0 +1,29 @@
+{% include top.html %}
+<nav aria-label="Sections"><div class="wrap">
+  <a href="/">← {{ site.name }}</a><a href="/publications/">{{ t.all_publications }}</a>
+</div></nav>
+
+<main class="wrap">
+  <article>
+  <section class="paper">
+    <h1>{{ page.title }}</h1>
+    <p class="by">{% for a in page.authors %}{{ a.given }} {{ a.family }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if page.editors %} (eds.){% endif %}</p>
+    <p class="where">{% if page.venue %}<span class="v">{{ page.venue }}</span>{% endif %}{% if page.type != "article" %}{% assign tagkey = "tag_" | append: page.type %}<span class="tag">{{ t[tagkey] }}</span>{% endif %}{% if page.venue == nil %} {{ page.year }}{% endif %}</p>
+    <p class="links">{% if page.doi %}<a href="https://doi.org/{{ page.doi }}">DOI: {{ page.doi }}</a>{% endif %}{% if page.arxiv %}<a href="https://arxiv.org/abs/{{ page.arxiv }}">arXiv:{{ page.arxiv }}</a><a href="https://arxiv.org/pdf/{{ page.arxiv }}">PDF (arXiv)</a>{% endif %}{% for l in page.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    {% if page.abstract_html %}<h2>{{ t.abstract }}</h2>
+    <p class="abstract">{{ page.abstract_html }}</p>{% endif %}
+    {% assign body = content | strip %}{% if body != "" %}<h2>{{ t.main_results }}</h2>
+    {{ content }}{% endif %}
+    <h2>{{ t.cite }}</h2>
+    <pre class="bib">{{ page.bibtex | escape }}</pre>
+    {% if page.related.size > 0 %}<h2>{{ t.related }}</h2>
+    <ul class="pubs">
+      {% for r in page.related %}{% assign q = site.data.all_publications | where: "page", r | first %}{% if q %}<li><span class="t"><a href="/publications/{{ q.page }}/">{{ q.title }}</a></span><span class="a">{{ q.authors }}{% if q.venue and q.venue != "" %} · {{ q.venue }}{% else %} · {{ q.year }}{% endif %}</span></li>
+      {% endif %}{% endfor %}
+    </ul>{% endif %}
+  </section>
+  </article>
+</main>
+{% include footer.html %}
+</body>
+</html>

@@ -1,0 +1,45 @@
+---
+# Generated from _data/all_publications.yml – do not edit this block. A summary can be written below it.
+title: Time evolution of typical pure states from a macroscopic Hilbert subspace
+type: article
+authors:
+  - given: Stefan
+    family: Teufel
+  - given: Roderich
+    family: Tumulka
+  - given: Cornelia
+    family: Vogel
+year: 2022
+pub_year: 2023
+venue: J. Stat. Phys. 190, 69 (2023)
+journal: J. Stat. Phys.
+volume: '190'
+pages: '69'
+doi: 10.1007/s10955-023-03074-x
+arxiv: '2210.10018'
+arxiv_date: '2022-10-18'
+arxiv_authors:
+  - Teufel, Stefan
+  - Tumulka, Roderich
+  - Vogel, Cornelia
+description: Abstract, links and BibTeX for "Time evolution of typical pure states from a macroscopic Hilbert subspace" by Stefan Teufel, Roderich Tumulka, Cornelia Vogel.
+abstract: 'We consider a macroscopic quantum system with unitarily evolving pure state $\psi_t\in \mathcal{H}$ and take it for granted that different macro states correspond to mutually orthogonal, high-dimensional subspaces $\mathcal{H}_\nu$ (macro spaces) of $\mathcal{H}$. Let $P_\nu$ denote the projection to $\mathcal{H}_\nu$. We prove two facts about the evolution of the superposition weights $\|P_\nu\psi_t\|^2$: First, given any $T>0$, for most initial states $\psi_0$ from any particular macro space $\mathcal{H}_\mu$ (possibly far from thermal equilibrium), the curve $t\mapsto \|P_\nu \psi_t\|^2$ is approximately the same (i.e., nearly independent of $\psi_0$) on the time interval $[0,T]$. And second, for most $\psi_0$ from $\mathcal{H}_\mu$ and most $t\in[0,\infty)$, $\|P_\nu \psi_t\|^2$ is close to a value $M_{\mu\nu}$ that is independent of both $t$ and $\psi_0$. The first is an instance of the phenomenon of dynamical typicality observed by Bartsch, Gemmer, and Reimann, and the second modifies, extends, and in a way simplifies the concept, introduced by von Neumann, now known as normal typicality.'
+abstract_text: 'We consider a macroscopic quantum system with unitarily evolving pure state $\psi_t\in \mathcal{H}$ and take it for granted that different macro states correspond to mutually orthogonal, high-dimensional subspaces $\mathcal{H}_\nu$ (macro spaces) of $\mathcal{H}$. Let $P_\nu$ denote the projection to $\mathcal{H}_\nu$. We prove two facts about the evolution of the superposition weights $\|P_\nu\psi_t\|^2$: First, given any $T>0$, for most initial states $\psi_0$ from any particular macro space $\mathcal{H}_\mu$ (possibly far from thermal equilibrium), the curve $t\mapsto \|P_\nu \psi_t\|^2$ is approximately the same (i.e., nearly independent of $\psi_0$) on the time interval $[0,T]$. And second, for most $\psi_0$ from $\mathcal{H}_\mu$ and most $t\in[0,\infty)$, $\|P_\nu \psi_t\|^2$ is close to a value $M_{\mu\nu}$ that is independent of both $t$ and $\psi_0$. The first is an instance of the phenomenon of dynamical typicality observed by Bartsch, Gemmer, and Reimann, and the second modifies, extends, and in a way simplifies the concept, introduced by von Neumann, now known as normal typicality.'
+abstract_html: We consider a macroscopic quantum system with unitarily evolving pure state <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mi>t</mi></msub><mo>∈</mo><mi mathvariant="normal">ℋ</mi></mrow><annotation encoding="application/x-tex">\psi_t\in \mathcal{H}</annotation></semantics></math> and take it for granted that different macro states correspond to mutually orthogonal, high-dimensional subspaces <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">ℋ</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{H}_\nu</annotation></semantics></math> (macro spaces) of <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">ℋ</mi></mrow><annotation encoding="application/x-tex">\mathcal{H}</annotation></semantics></math>.</span> Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">P_\nu</annotation></semantics></math> denote the projection to <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">ℋ</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{H}_\nu</annotation></semantics></math>.</span> We prove two facts about the evolution of the superposition weights <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>P</mi><mi>ν</mi></msub><msub><mi>ψ</mi><mi>t</mi></msub><msup><mi mathvariant="normal">∥</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\|P_\nu\psi_t\|^2</annotation></semantics></math>:</span> First, given any <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T&gt;0</annotation></semantics></math>,</span> for most initial states <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\psi_0</annotation></semantics></math> from any particular macro space <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">ℋ</mi><mi>μ</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{H}_\mu</annotation></semantics></math> (possibly far from thermal equilibrium), the curve <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>↦</mo><mi mathvariant="normal">∥</mi><msub><mi>P</mi><mi>ν</mi></msub><msub><mi>ψ</mi><mi>t</mi></msub><msup><mi mathvariant="normal">∥</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t\mapsto \|P_\nu \psi_t\|^2</annotation></semantics></math> is approximately the same (i.e., nearly independent of <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\psi_0</annotation></semantics></math>)</span> on the time interval <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>T</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,T]</annotation></semantics></math>.</span> And second, for most <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\psi_0</annotation></semantics></math> from <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">ℋ</mi><mi>μ</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{H}_\mu</annotation></semantics></math> and most <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>∈</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">t\in[0,\infty)</annotation></semantics></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>P</mi><mi>ν</mi></msub><msub><mi>ψ</mi><mi>t</mi></msub><msup><mi mathvariant="normal">∥</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\|P_\nu \psi_t\|^2</annotation></semantics></math> is close to a value <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mrow><mi>μ</mi><mi>ν</mi></mrow></msub></mrow><annotation encoding="application/x-tex">M_{\mu\nu}</annotation></semantics></math> that is independent of both <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math> and <span class="nb"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ψ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\psi_0</annotation></semantics></math>.</span> The first is an instance of the phenomenon of dynamical typicality observed by Bartsch, Gemmer, and Reimann, and the second modifies, extends, and in a way simplifies the concept, introduced by von Neumann, now known as normal typicality.
+related:
+  - typical-macroscopic-long-time-behavior-for-random-hamiltonians
+  - canonical-typicality-for-other-ensembles-than-micro-canonical
+  - macroscopic-thermalization-for-highly-degenerate-hamiltonians-after-slight-perturbation
+bibtex: |-
+  @article{teufel2023time,
+    author = {Teufel, Stefan and Tumulka, Roderich and Vogel, Cornelia},
+    title = {{Time evolution of typical pure states from a macroscopic Hilbert subspace}},
+    journal = {J. Stat. Phys.},
+    volume = {190},
+    pages = {69},
+    year = {2023},
+    doi = {10.1007/s10955-023-03074-x},
+    eprint = {2210.10018},
+    archivePrefix = {arXiv}
+  }
+---

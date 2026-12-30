@@ -37,6 +37,19 @@ Copy an existing line at the top of `_data/all_publications.yml` and change it:
 Further links after arXiv/DOI can be added with
 `links: [{label: "Lean certificate (Google DeepMind)", url: "https://…"}]`.
 
+### Paper pages
+
+Every publication has its own page, `/publications/<name>/`, linked from its title. You only edit the list:
+after each change to `_data/all_publications.yml` on `main`, the "Paper pages" workflow (Actions tab) fetches the abstract
+and full author names from arXiv, writes the page to `_papers/<name>.md`, and adds its permanent address (`page: "…"`) to the entry.
+This takes a minute or two; until then the new title is simply not a link. Do not change `page` afterwards, or links to it break.
+
+- **Summary of the main results:** write it in `_papers/<name>.md` below the second `---` (Markdown). It appears under
+  the abstract and is never overwritten. Do not edit the part above it.
+- **Entries without an arXiv number** get a page without an abstract.
+- **Changed abstract on arXiv:** run `npm ci --prefix _tools/papers` once, then
+  `node _tools/papers/make_paper_pages.mjs --refresh` (about 20 minutes, because arXiv asks for pauses between requests).
+
 ### Changing an email address
 
 To protect against spam, email addresses are shown as images (`assets/img/email-*.svg`), not as text or links.
