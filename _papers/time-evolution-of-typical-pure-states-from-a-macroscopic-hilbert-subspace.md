@@ -155,7 +155,7 @@ A numerical example with a random band matrix shows how the system passes throug
 **Limits and open points**
 
 - The system settles in the sense that the weights become nearly constant. This is not necessarily thermal equilibrium. For that, one has to show in addition that $$M_{\mu\nu}$$ is close to 1 for the equilibrium macro state.
-- For finite time intervals, the long-time bound is useful only if the interval is extremely long, exponential in the number of particles.
+- The method gives no realistic time scales for equilibration.
 - If $$M_{\mu\nu}$$ is very small, the error can be larger than $$M_{\mu\nu}$$ itself.
 
 Theorem numbers refer to version 2 on the arXiv.
