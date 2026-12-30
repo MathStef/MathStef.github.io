@@ -44,8 +44,11 @@ after each change to `_data/all_publications.yml` on `main`, the "Paper pages" w
 and full author names from arXiv, writes the page to `_papers/<name>.md`, and adds its permanent address (`page: "…"`) to the entry.
 This takes a minute or two; until then the new title is simply not a link. Do not change `page` afterwards, or links to it break.
 
-- **Summary of the main results:** write it in `_papers/<name>.md` below the second `---` (Markdown). It appears under
-  the abstract and is never overwritten. Do not edit the part above it.
+- **Summary:** write it in `_papers/<name>.md` below the second `---` (Markdown). It appears under the abstract and is
+  never overwritten. Use the headings `## In context` (nontechnical) and `## Assumptions and main results` (technical list).
+  Do not edit the part above it.
+- **Formulas in a summary:** write LaTeX between `$$` and `$$`, also within a line. A formula in a paragraph of its own is
+  centred. For absolute values within a line write `\vert x \vert`, because Markdown reads `|` as a table. The workflow converts new or changed formulas; until then the page shows their LaTeX code for a minute or two.
 - **Entries without an arXiv number** get a page without an abstract.
 - **Changed abstract on arXiv:** run `npm ci --prefix _tools/papers` once, then
   `node _tools/papers/make_paper_pages.mjs --refresh` (about 20 minutes, because arXiv asks for pauses between requests).

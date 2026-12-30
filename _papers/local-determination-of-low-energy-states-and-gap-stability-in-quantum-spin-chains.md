@@ -28,4 +28,73 @@ bibtex: |-
     eprint = {2612.37712},
     archivePrefix = {arXiv}
   }
+math:
+  - tex: \(m\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math>
+  - tex: \([0,E_*]\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><msub><mi>E</mi><mo>∗</mo></msub><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,E_*]</annotation></semantics></math>
+  - tex: \(E_*&lt;\gamma\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mo>∗</mo></msub><mo>&lt;</mo><mi>γ</mi></mrow><annotation encoding="application/x-tex">E_*&lt;\gamma</annotation></semantics></math>
+  - tex: \(\omega_0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\omega_0</annotation></semantics></math>
+  - tex: \(\gamma&gt;0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma&gt;0</annotation></semantics></math>
+  - tex: \(H\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math>
+  - tex: \(U\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math>
+  - tex: \(P\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math>
+  - tex: \(A\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>
+  - tex: \(Y\subseteq U\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>⊆</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">Y\subseteq U</annotation></semantics></math>
+  - tex: \[\|P\,(A-\omega_0(A))\,P\| \;\le\; C\,\|A\| \sum_{y\in Y} e^{-c\,\mathrm{dist}(y,U^c)}\]
+    html: <span class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>P</mi><mtext> </mtext><mo stretchy="false">(</mo><mi>A</mi><mo>−</mo><msub><mi>ω</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mtext> </mtext><mi>P</mi><mi mathvariant="normal">∥</mi><mtext>  </mtext><mo>≤</mo><mtext>  </mtext><mi>C</mi><mtext> </mtext><mi mathvariant="normal">∥</mi><mi>A</mi><mi mathvariant="normal">∥</mi><munder><mo>∑</mo><mrow><mi>y</mi><mo>∈</mo><mi>Y</mi></mrow></munder><msup><mi>e</mi><mrow><mo>−</mo><mi>c</mi><mtext> </mtext><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo stretchy="false">(</mo><mi>y</mi><mo separator="true">,</mo><msup><mi>U</mi><mi>c</mi></msup><mo stretchy="false">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">\|P\,(A-\omega_0(A))\,P\| \;\le\; C\,\|A\| \sum_{y\in Y} e^{-c\,\mathrm{dist}(y,U^c)}</annotation></semantics></math></span>
+  - tex: \(c\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math>
+  - tex: \(C\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math>
+  - tex: \(\lambda V\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">\lambda V</annotation></semantics></math>
+  - tex: \(\vert\lambda\vert\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>λ</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">\vert\lambda\vert</annotation></semantics></math>
+  - tex: \(E_*\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mo>∗</mo></msub></mrow><annotation encoding="application/x-tex">E_*</annotation></semantics></math>
 ---
+## In context
+
+A quantum spin chain is a row of interacting quantum spins, a basic model of magnetic materials. For some chains, exciting the infinite system costs at least a fixed amount of energy, the spectral gap. Real and simulated chains are finite, however, and their ends can carry extra low-energy states. How much can those ends influence the interior?
+
+This paper shows that for a large class of chains the influence is exponentially small. It assumes only that the infinite periodic chain has one periodic ground state and a gap above it. Then every state with energy below the gap looks like that ground state deep inside the chain, whatever happens at the ends.
+
+Earlier results of this type mostly concerned weakly interacting systems or special “frustration-free” models. The new theorem also covers the spin-one Heisenberg antiferromagnet. Haldane predicted a gap for this chain in the 1980s, but a proof was found only recently, by OpenAI (“The periodic spin-one Haldane gap”, 2026). Building on it, Tasaki ([arXiv:2610.34330](https://arxiv.org/abs/2610.34330)) showed that the infinite chain has a single periodic ground state with a gap above it. For this chain the present paper rules out any further ground states. It also shows that the gap survives small perturbations of the whole chain, even irregular ones.
+
+## Assumptions and main results
+
+**Setting.** Spins on ℤ with a finite-range interaction Φ₀ of period $$m$$. Low-energy states are those in a window $$[0,E_*]$$ above the ground energy, for any fixed $$E_*<\gamma$$.
+
+**Assumptions**
+
+- Φ₀ has exactly one $$m$$-periodic ground state $$\omega_0$$.
+- The Hamiltonian of the infinite chain in this state (the GNS Hamiltonian) has a simple eigenvalue at zero and a gap $$\gamma>0$$ above it.
+- Neither frustration freeness nor a gap for finite chains is assumed.
+
+**Main results**
+
+1. **Local determination (Theorem 2.2, Corollary 2.3).** Let $$H$$ be the Hamiltonian of a finite chain with arbitrary extra terms outside an interior region $$U$$. Let $$P$$ be the projection onto its low-energy states. For every observable $$A$$ supported in $$Y\subseteq U$$:
+
+   $$\|P\,(A-\omega_0(A))\,P\| \;\le\; C\,\|A\| \sum_{y\in Y} e^{-c\,\mathrm{dist}(y,U^c)}$$
+
+   The constants $$c$$ and $$C$$ do not depend on the chain length or on the terms outside $$U$$.
+2. **Uniqueness (Theorem 2.2).** $$\omega_0$$ is the only ground state of the infinite chain, also among nonperiodic states.
+3. **Stability (Theorem 2.2).** Under a weak, exponentially decaying perturbation $$\lambda V$$, periodic or not, the ground state stays unique and the gap changes by at most a constant times $$\vert\lambda\vert$$. Local determination persists with stretched-exponential decay.
+4. **Finite chains (Corollaries 2.5 and 2.7).** With free ends, pure low-energy states obey an area law, and the number of low-energy states is bounded independently of the length. Excitation energies below the cutoff $$E_*$$ converge exponentially fast as the chain grows, with the endpoints fixed modulo $$m$$.
+5. **Spin-one Heisenberg antiferromagnet (Corollary 2.4).** The ground state is unique and the gap is at least 0.0729. With free ends, the lowest singlet and triplet energies differ by an exponentially small amount.
+
+**Limits and open points**
+
+- Periodicity matters: a known nonperiodic chain has a unique ground state and a gap, but local determination fails.
+- For the open Heisenberg chain, at least four levels approach the ground energy. Whether there are exactly four is open.
+
+Theorem numbers refer to the arXiv version.
