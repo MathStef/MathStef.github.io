@@ -112,7 +112,7 @@ The paper builds on recent results on [propagation bounds for long-range interac
 
    $$\vert\rho(A)-\omega_{\beta,\lambda}(A)\vert\le C\,\Vert A\Vert\sum_{y\in Y}G(d(y,\Sigma))$$
 
-   The function $$G$$ decays like the interaction, with the same exponent in the polynomial case. The bound does not depend on the strength or the size of the defect. In the gapped case it does not depend on the temperature either.
+   The function $$G$$ decays like a stretched exponential or, for polynomially decaying interactions, polynomially with the same exponent as the interaction. The bound does not depend on the strength or the size of the defect. In the gapped case it does not depend on the temperature either.
 4. **Decay of correlations (Corollary 3.9, Theorem 3.12).** Correlations between two observables decay in the same way, with a prefactor that is linear in the size of the smaller support.
 5. **Finite systems (Theorem 3.10).** Gibbs states of finite systems agree with $$\omega_{\beta,\lambda}$$ far from the boundary, for arbitrary boundary terms. This is a form of local indistinguishability.
 6. **Weak perturbations everywhere (Theorem 3.13).** If the interaction is changed throughout the system, local expectation values change at most in proportion to the strength of the change per site.
@@ -122,6 +122,5 @@ The paper builds on recent results on [propagation bounds for long-range interac
 
 - Beyond high temperature, the interactions must be weak. Systems with several equilibrium states, for example at phase transitions, are outside the range of the uniqueness results.
 - Without a gap, the allowed interaction strength shrinks to zero as the temperature goes to zero.
-- In the gapped case with exponentially decaying interactions, the bounds that are uniform in the temperature decay only like a stretched exponential, with any exponent below one.
 
 Theorem numbers refer to the arXiv version.
