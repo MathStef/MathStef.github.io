@@ -127,6 +127,5 @@ For macroscopic currents, the paper on [Hall currents near linearity](/publicati
 
 - The results are stated without proofs. The proofs are given in the later paper on [systems with a uniform gap](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap/).
 - The gap is assumed for the finite systems. The extension to systems that have a gap only in the bulk is formulated as a conjecture here. It was proven later, first for systems with [a unique ground state](/publications/adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk/) and then [without this assumption](/publications/the-generalized-adiabatic-theorem-for-extended-lattice-systems/).
-- Systems with only a mobility gap, where disorder localizes the electrons, are not covered.
 
 Theorem numbers refer to the published version.
