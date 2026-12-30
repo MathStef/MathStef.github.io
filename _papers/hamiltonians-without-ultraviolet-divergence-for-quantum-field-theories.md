@@ -103,10 +103,11 @@ The paper explains the idea for simple models with particles that move slowly co
 
    The wave function thus diverges like $$1/r$$ at the source.
 2. **The infinite terms cancel (Section 3.1).** The Laplacian of $$1/r$$ produces a delta function. The condition is chosen such that it cancels the delta function in the creation term. In the annihilation term, the value of the wave function at the source is replaced by the finite part that remains after the $$1/r$$ term is removed.
-3. **Well-defined Hamiltonian (Theorem 1, proved in the [related paper](/publications/particle-creation-at-a-point-source-by-means-of-interior-boundary-conditions/)).** On a dense set of states that satisfy the condition, the resulting Hamiltonian $$H_{\mathrm{IBC}}$$ is self-adjoint. It is bounded from below if $$E_0\ge0$$. No cutoff and no renormalization are needed.
-4. **Agreement with renormalization (Theorem 2, proved in the same paper).** If $$E_0>0$$, then $$H_{\mathrm{IBC}}$$ agrees with the Hamiltonian obtained by renormalization, up to a finite constant.
-5. **Moving sources (Section 3.4).** The corresponding condition and Hamiltonian for Model 1 are given. Here the wave function also contains a logarithmic term near the points where the particles meet.
-6. **Ground state and effective force (Section 3.5).** For $$E_0>0$$ the ground state of Model 2 is given explicitly: the source is surrounded by a cloud of $$y$$-particles whose number has a Poisson distribution. Several fixed sources attract each other through a Yukawa potential,
+3. **Only the sum is well defined (Sections 1 and 3.1).** It is usually taken for granted that the Hamiltonian is the sum of a free Hamiltonian and an interaction, each defined separately. Here only the sum of the two is an operator, and the Hamiltonian is not a perturbation of the free one. This is a central feature of the approach: each part alone gives infinite terms, and they cancel in the sum.
+4. **Well-defined Hamiltonian (Theorem 1, proved in the [related paper](/publications/particle-creation-at-a-point-source-by-means-of-interior-boundary-conditions/)).** On a dense set of states that satisfy the condition, the resulting Hamiltonian $$H_{\mathrm{IBC}}$$ is self-adjoint. It is bounded from below if $$E_0\ge0$$. No cutoff and no renormalization are needed.
+5. **Agreement with renormalization (Theorem 2, proved in the same paper).** If $$E_0>0$$, then $$H_{\mathrm{IBC}}$$ agrees with the Hamiltonian obtained by renormalization, up to a finite constant.
+6. **Moving sources (Section 3.4).** The corresponding condition and Hamiltonian for Model 1 are given. Here the wave function also contains a logarithmic term near the points where the particles meet.
+7. **Ground state and effective force (Section 3.5).** For $$E_0>0$$ the ground state of Model 2 is given explicitly: the source is surrounded by a cloud of $$y$$-particles whose number has a Poisson distribution. Several fixed sources attract each other through a Yukawa potential,
 
    $$V(R)=\text{const.}-c\,\frac{e^{-\lambda R}}{R},\qquad\lambda=\frac{\sqrt{2mE_0}}{\hbar},\quad c>0$$
 
@@ -115,6 +116,5 @@ The paper also discusses a family of further conditions with four real parameter
 **Limits and open points**
 
 - The models are nonrelativistic. Whether the approach works for realistic theories such as quantum electrodynamics is open.
-- The Hamiltonian is not the sum of a free part and an interaction that are defined separately. Perturbation theory around the free Hamiltonian is therefore not directly available.
 
 Theorem numbers refer to the published version.
