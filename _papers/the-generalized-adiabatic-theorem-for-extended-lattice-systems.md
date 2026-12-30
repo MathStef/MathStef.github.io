@@ -110,7 +110,7 @@ The adiabatic parameter $$\eta$$ is small when the change is slow, and $$\vareps
 - $$H_t$$ has a ground state $$\omega_t$$ of the infinite system with a gap of at least $$g>0$$ for all times (Assumption G1), and $$\omega_t$$ is differentiable in $$t$$ in a suitable sense (Assumption G2).
 - Neither uniqueness of the ground state nor a gap for finite systems is assumed. The perturbation may close the gap.
 
-**Main results** (all parts of Theorem 3.1)
+**Main results** (1 to 4 are parts of Theorem 3.1)
 
 1. **Generalized adiabatic theorem.** There are states $$\omega^{\varepsilon,\eta}_t$$, obtained from $$\omega_t$$ by a quasi-local transformation, that solve the time-dependent Schrödinger equation up to very small errors. If $$\mathfrak{U}^{\varepsilon,\eta}_{t_0,t}$$ denotes the time evolution, then for all local observables $$A$$, all times $$t,t_0$$ and every $$\alpha>0$$:
 
@@ -120,11 +120,11 @@ The adiabatic parameter $$\eta$$ is small when the change is slow, and $$\vareps
 2. **Locality.** The transformation at time $$t$$ depends only on the Hamiltonian and its time derivatives at that time. If the changes and perturbations are concentrated near some region, so is the transformation.
 3. **Almost-stationary states.** While the Hamiltonian is constant in time, the state is constant too and does not depend on $$\eta$$. It is then a NEASS, whose expectation values change only by $$O(\varepsilon^\infty)$$, with a factor that grows polynomially in time.
 4. **Return to the ground state.** At times when the perturbation and all time derivatives vanish, the state is exactly the ground state $$\omega_t$$.
+5. **Spin systems.** The results also apply to quantum spin systems.
 
 **Limits and open points**
 
 - The change must be slow, but not slower than every power of $$1/\varepsilon$$, because the bound grows with $$1/\eta$$.
 - The gap of the infinite system and the differentiability of its ground state are assumptions that must be checked for each model.
-- The paper states the result for fermions. According to the authors it also applies directly to quantum spin systems.
 
 Theorem numbers refer to the arXiv version.
