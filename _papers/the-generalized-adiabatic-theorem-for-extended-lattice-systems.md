@@ -123,7 +123,6 @@ The adiabatic parameter $$\eta$$ is small when the change is slow, and $$\vareps
 
 **Limits and open points**
 
-- The approximation holds for local observables, not for the state of the infinite system as a whole.
 - The change must be slow, but not slower than every power of $$1/\varepsilon$$, because the bound grows with $$1/\eta$$.
 - The gap of the infinite system and the differentiability of its ground state are assumptions that must be checked for each model.
 - The paper states the result for fermions. According to the authors it also applies directly to quantum spin systems.
