@@ -37,4 +37,89 @@ bibtex: |-
     eprint = {2511.02941},
     archivePrefix = {arXiv}
   }
+math:
+  - tex: \(\Gamma\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\Gamma</annotation></semantics></math>
+  - tex: \(D\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math>
+  - tex: \(\mathbb{Z}^D\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℤ</mi><mi>D</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{Z}^D</annotation></semantics></math>
+  - tex: \(\Phi_x(t)\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>x</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\Phi_x(t)</annotation></semantics></math>
+  - tex: \(x\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>
+  - tex: \(\Vert\cdot\Vert_{G,x}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><mo>⋅</mo><msub><mi mathvariant="normal">∥</mi><mrow><mi>G</mi><mo separator="true">,</mo><mi>x</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\Vert\cdot\Vert_{G,x}</annotation></semantics></math>
+  - tex: \(G\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>
+  - tex: \(x_0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">x_0</annotation></semantics></math>
+  - tex: \(C_\Phi\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi mathvariant="normal">Φ</mi></msub></mrow><annotation encoding="application/x-tex">C_\Phi</annotation></semantics></math>
+  - tex: \[\sup_t\Vert\Phi_x(t)\Vert_{G,x}\le C_\Phi\,\big(1+d(x,x_0)\big)\]
+    html: <span class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>sup</mi><mo>⁡</mo></mrow><mi>t</mi></munder><mi mathvariant="normal">∥</mi><msub><mi mathvariant="normal">Φ</mi><mi>x</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∥</mi><mrow><mi>G</mi><mo separator="true">,</mo><mi>x</mi></mrow></msub><mo>≤</mo><msub><mi>C</mi><mi mathvariant="normal">Φ</mi></msub><mtext> </mtext><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mn>1</mn><mo>+</mo><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="false">)</mo><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\sup_t\Vert\Phi_x(t)\Vert_{G,x}\le C_\Phi\,\big(1+d(x,x_0)\big)</annotation></semantics></math></span>
+  - tex: \(D+2\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">D+2</annotation></semantics></math>
+  - tex: \(2D+2\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>D</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2D+2</annotation></semantics></math>
+  - tex: \(\Phi_x\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>x</mi></msub></mrow><annotation encoding="application/x-tex">\Phi_x</annotation></semantics></math>
+  - tex: \(\alpha_{s,t}\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\alpha_{s,t}</annotation></semantics></math>
+  - tex: \(\nu&gt;0\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\nu&gt;0</annotation></semantics></math>
+  - tex: \(A\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>
+  - tex: \(\Vert A\Vert_{\nu,x_0}&lt;\infty\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>A</mi><msub><mi mathvariant="normal">∥</mi><mrow><mi>ν</mi><mo separator="true">,</mo><msub><mi>x</mi><mn>0</mn></msub></mrow></msub><mo>&lt;</mo><mi mathvariant="normal">∞</mi></mrow><annotation encoding="application/x-tex">\Vert A\Vert_{\nu,x_0}&lt;\infty</annotation></semantics></math>
+  - tex: \[\Vert\alpha_{s,t}A\Vert_{\nu,x_0}\le C_\nu\,e^{\gamma_\nu C_\Phi\vert t-s\vert}\,\Vert A\Vert_{\nu,x_0}\]
+    html: <span class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∥</mi><msub><mi>α</mi><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi></mrow></msub><mi>A</mi><msub><mi mathvariant="normal">∥</mi><mrow><mi>ν</mi><mo separator="true">,</mo><msub><mi>x</mi><mn>0</mn></msub></mrow></msub><mo>≤</mo><msub><mi>C</mi><mi>ν</mi></msub><mtext> </mtext><msup><mi>e</mi><mrow><msub><mi>γ</mi><mi>ν</mi></msub><msub><mi>C</mi><mi mathvariant="normal">Φ</mi></msub><mi mathvariant="normal">∣</mi><mi>t</mi><mo>−</mo><mi>s</mi><mi mathvariant="normal">∣</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">∥</mi><mi>A</mi><msub><mi mathvariant="normal">∥</mi><mrow><mi>ν</mi><mo separator="true">,</mo><msub><mi>x</mi><mn>0</mn></msub></mrow></msub></mrow><annotation encoding="application/x-tex">\Vert\alpha_{s,t}A\Vert_{\nu,x_0}\le C_\nu\,e^{\gamma_\nu C_\Phi\vert t-s\vert}\,\Vert A\Vert_{\nu,x_0}</annotation></semantics></math></span>
+  - tex: \(C_\nu\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">C_\nu</annotation></semantics></math>
+  - tex: \(\gamma_\nu\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">\gamma_\nu</annotation></semantics></math>
+  - tex: \(\Phi\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Φ</mi></mrow><annotation encoding="application/x-tex">\Phi</annotation></semantics></math>
+  - tex: \(\nu\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi></mrow><annotation encoding="application/x-tex">\nu</annotation></semantics></math>
+  - tex: \(\sigma&lt;1\)
+    html: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma&lt;1</annotation></semantics></math>
 ---
+## In context
+
+How do infinitely many interacting particles on a lattice move? For infinite systems it is not even obvious that the equations of motion have a solution. The standard proofs use that information spreads through the lattice at a finite speed, as expressed by Lieb–Robinson bounds. This speed is proportional to the strength of the interaction. The proofs therefore assume that the interaction is about equally strong everywhere.
+
+This paper shows that the dynamics also exists, and is unique, if the strength of the interaction grows with the distance from some point, as long as the growth is at most linear. The same condition is familiar from ordinary differential equations. A particle whose velocity grows linearly with its position moves away exponentially fast, but it never reaches infinity in finite time. In the same way, information in the lattice system can now spread exponentially fast, but not infinitely fast.
+
+Such growing terms appear naturally for electrons in a magnetic field. If the field is changed a little, the Hamiltonian changes by an amount that grows linearly in space. To compare the ground states at different magnetic fields, one needs the dynamics generated by such terms. The paper provides the basis for this. It would extend the results on [automorphic equivalence within gapped phases](/publications/automorphic-equivalence-within-gapped-phases-of-infinitely-extended-fermion-systems/) to varying magnetic fields. The paper on the [colored Hofstadter butterfly](/publications/the-colored-hofstadter-butterfly-as-a-many-body-quantum-hall-phase-diagram/) discusses why this is needed for quantum Hall systems.
+
+## Assumptions and main results
+
+**Setting.** Lattice fermions on a discrete set $$\Gamma$$ of dimension $$D$$, for example $$\mathbb{Z}^D$$. The dynamics is generated by a sum of terms $$\Phi_x(t)$$, where $$\Phi_x(t)$$ is localized near the point $$x$$ and may depend on time. The norm $$\Vert\cdot\Vert_{G,x}$$ measures how well an observable is localized near $$x$$, with tails that decay like a given function $$G$$.
+
+**Assumptions**
+
+- The terms grow at most linearly (Assumption 1): there are a point $$x_0$$ and a constant $$C_\Phi$$ such that
+
+  $$\sup_t\Vert\Phi_x(t)\Vert_{G,x}\le C_\Phi\,\big(1+d(x,x_0)\big)$$
+
+- $$G$$ decays faster than the power $$D+2$$ of the distance.
+- Uniformly bounded generators with the same decay satisfy a Lieb–Robinson bound with a linear light cone, that is, with a finite speed proportional to their strength. The error function in this bound decays faster than the power $$2D+2$$ (Assumption 2). This is known for terms with finite range or exponential decay.
+
+**Main results**
+
+1. **Existence and uniqueness (Theorem 8).** The terms $$\Phi_x$$ generate a unique dynamics $$\alpha_{s,t}$$ of the infinite system for all times. It is the limit of the dynamics of finite systems.
+2. **Locality (Theorem 8).** Localized observables stay localized, with tails that decay with the same power. For all sufficiently small powers $$\nu>0$$ and all observables $$A$$ with $$\Vert A\Vert_{\nu,x_0}<\infty$$:
+
+   $$\Vert\alpha_{s,t}A\Vert_{\nu,x_0}\le C_\nu\,e^{\gamma_\nu C_\Phi\vert t-s\vert}\,\Vert A\Vert_{\nu,x_0}$$
+
+   The constants $$C_\nu$$ and $$\gamma_\nu$$ do not depend on $$\Phi$$. If $$G$$ decays exponentially, every power $$\nu$$ is allowed.
+3. **Exponential light cone (Section 3).** This bound implies a Lieb–Robinson bound for commutators. The region that an observable can influence grows at most exponentially in time.
+4. **Spin systems.** The results also apply to quantum spin systems.
+
+**Limits and open points**
+
+- For fermions whose interaction decays only like a power of the distance, [Lieb–Robinson bounds](/publications/lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions/) with a linear light cone are not known. With the known algebraic light cones, the results hold if the terms grow more slowly, like a power $$\sigma<1$$ of the distance.
+- The existence of the spectral flow for varying magnetic fields is the motivation, but it is not proven in this paper.
+
+Theorem numbers refer to the arXiv version.
