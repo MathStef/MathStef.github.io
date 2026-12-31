@@ -1,6 +1,6 @@
 # Explanations of the background animations. They appear in a white box when a visitor hides the page content
 # with the eye button. The titles are the bg_... labels in en.yml and de.yml.
-# paper: the "page" name of a publication in all_publications.yml; authors, title and journal are taken from there.
+# papers: the "page" names of one or more publications in all_publications.yml; authors, title and journal are taken from there.
 # place: where the box stands, "middle" or "bottom", so that it covers as little of the animation as possible.
 
 - key: edge
@@ -15,7 +15,9 @@
     kein Strom, aber entlang der Ränder bewegen sich Elektronen (rot), oben in die eine und unten in die
     entgegengesetzte Richtung. Der gesamte Randstrom ist durch eine Eigenschaft des Inneren festgelegt, die
     Magnetisierung, und hängt nicht von den Details des Randes ab.
-  paper: from-orbital-magnetism-to-bulk-edge-correspondence
+  papers:
+    - from-orbital-magnetism-to-bulk-edge-correspondence
+    - equality-of-magnetization-and-edge-current-for-interacting-lattice-fermions-at-positive-temperature
 
 - key: gas
   place: bottom
@@ -30,7 +32,8 @@
     aus und füllt die Seite schließlich gleichmäßig: Es erreicht das Gleichgewicht. Einige Scheiben sind rot,
     damit man sie verfolgen kann. Die Simulation ist klassisch. Die unten genannte Arbeit untersucht dieselbe
     Frage für Quantensysteme.
-  paper: macroscopic-thermalization-for-highly-degenerate-hamiltonians-after-slight-perturbation
+  papers:
+    - macroscopic-thermalization-for-highly-degenerate-hamiltonians-after-slight-perturbation
 
 - key: butterfly
   place: bottom
@@ -45,7 +48,8 @@
     jeweils die erlaubten Energien hervor. In jeder Lücke dazwischen ist die Hall-Leitfähigkeit ein ganzzahliges
     Vielfaches von e²/h. Die unten genannte Arbeit zeigt, dass dies auch für schwach
     wechselwirkende Elektronen gilt.
-  paper: the-colored-hofstadter-butterfly-as-a-many-body-quantum-hall-phase-diagram
+  papers:
+    - the-colored-hofstadter-butterfly-as-a-many-body-quantum-hall-phase-diagram
 
 - key: lightcone
   place: bottom
@@ -60,7 +64,8 @@
     daher in einem Kegel, ähnlich dem Lichtkegel der Relativitätstheorie. Außerhalb des Kegels ist ihre Wirkung
     nicht null, aber exponentiell klein. Lieb-Robinson-Schranken machen dies präzise. Die Darstellung ist
     schematisch.
-  paper: lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions
+  papers:
+    - lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions
 
 - key: bohm
   place: bottom
@@ -75,7 +80,8 @@
     Teilchen (rot) kommen einzeln, jedes von einem zufälligen Startpunkt in den Spalten. Jedes Teilchen geht
     durch nur einen Spalt, und doch entsteht aus den Punkten auf dem Schirm rechts nach und nach das
     Interferenzmuster.
-  paper: bohmian-mechanics-the-physics-and-mathematics-of-quantum-theory
+  papers:
+    - bohmian-mechanics-the-physics-and-mathematics-of-quantum-theory
 
 - key: spins
   place: middle
@@ -89,4 +95,5 @@
     Inneren sind die Spins gepaart und zeigen keine Richtung, aber jedes Ende verhält sich wie ein freier
     Spin 1/2. Ein schwaches Magnetfeld (gold) wirkt nur auf den ersten Spin. Im Grundzustand folgt das andere Ende:
     bei ungerader Länge in Richtung des Feldes, bei gerader Länge entgegengesetzt.
-  paper: edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains
+  papers:
+    - edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains

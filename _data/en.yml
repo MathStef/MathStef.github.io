@@ -65,6 +65,7 @@ bg_play: Play animation
 bg_hide: Hide page content
 bg_show: Show page content
 bg_reference: Reference
+bg_references: References
 bg_edge: Chiral edge states
 bg_gas: Equilibration of a hard-disk gas
 bg_butterfly: Hofstadter butterfly

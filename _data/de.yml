@@ -63,6 +63,7 @@ bg_play: Animation abspielen
 bg_hide: Seiteninhalt ausblenden
 bg_show: Seiteninhalt einblenden
 bg_reference: Literatur
+bg_references: Literatur
 bg_edge: Chirale Randzustände
 bg_gas: Äquilibrierung eines Gases harter Scheiben
 bg_butterfly: Hofstadter-Schmetterling
