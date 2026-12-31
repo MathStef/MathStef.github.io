@@ -433,7 +433,7 @@
   function bands(W, H, dpr) {
     const small = W < 600, th = 0.3, M = 6, gap = 2 * (1 - th), drop = 1.8 * gap; // largest voltage drop: 1.8 times the gap
     const de = document.documentElement.lang === "de";
-    const label = de ? ["bei langsam verändertem Feld", "Grundzustand im selben Feld"] : ["slowly changing field", "ground state in the same field"];
+    const label = de ? ["NEASS bei langsam verändertem Feld", "Grundzustand im selben Feld"] : ["NEASS in a slowly changing field", "ground state in the same field"];
     const dx = small ? 11 : 14, C = Math.floor(W / dx), x0 = (W - (C - 1) * dx) / 2, u = Math.min(H * 0.34, 360) / (2 * (1 + th) + drop);
     const lev = []; for (let m = 0; m < M; m++) lev.push(Math.sqrt(1 + th * th + 2 * th * Math.cos((m + 0.5) / M * Math.PI)));
     const rows = [H * 0.235, H * 0.765], r = small ? 1.9 : 2.4, pol = small ? 2.5 : 3.5;
