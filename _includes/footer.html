@@ -11,7 +11,7 @@
 </div>
 <div id="bginfo" class="bginfo" aria-live="polite" data-nosnippet hidden>
   <button type="button" class="grip" aria-label="{{ t.bg_move }}" title="{{ t.bg_move }}"></button>
-  <button type="button" class="mini" aria-label="{{ t.bg_mini }}" title="{{ t.bg_mini }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></button>
+  <button type="button" class="mini" aria-label="{{ t.bg_mini }}" title="{{ t.bg_mini }}"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8"/><path d="M5.5 5.5l5 5M10.5 5.5l-5 5"/></svg></button>
   {% for a in site.data.animations %}{% assign k = "bg_" | append: a.key %}<div data-key="{{ a.key }}" data-place="{{ a.place }}" hidden>
     <h2>{{ t[k] }}</h2>
     <p>{% if de %}{{ a.text_de }}{% else %}{{ a.text }}{% endif %}</p>
