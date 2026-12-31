@@ -332,7 +332,8 @@
      (arXiv:2612.48330, Theorem 5.4 and Corollary 4.4),
        <S_j> = ½ (c_j f_left + c_{L+1−j} f_right) ĥ ,
        odd L:  f_left = f_right = 1 ;   even L:  f_left = −f_right = x/√(1+x²),  x = c_1 h/δ_L.
-     The bulk is drawn as in the AKLT picture: each spin 1 is two spins ½, paired into singlets with the neighbours. */
+     The bulk is drawn as in the AKLT picture (not the exact Heisenberg ground state): each spin 1 is two spins ½,
+     paired into singlets with the neighbours. */
   // ½ c_j from the DMRG data in Figure 3 of the paper
   const PROFILE = [0.532038, -0.320905, 0.373251, -0.265161, 0.262433, -0.199942, 0.185465, -0.146906, 0.131691, -0.106796,
     0.093834, -0.077232, 0.067019, -0.055692, 0.047944, -0.040092, 0.034335, -0.028832, 0.024606, -0.020721, 0.017642,
