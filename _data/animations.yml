@@ -75,12 +75,16 @@
     lines are possible paths behind a double slit, computed from the Schrödinger equation. Particles (red) arrive
     one at a time, each from a random starting point within the slits. Every particle passes through only one
     slit, and yet the dots on the screen at the right gradually build up the interference pattern.
+    Applied to the particle and the detector together, the theory also explains why the pattern vanishes when one
+    "measures" which slit the particle passes through. This resolves the mysteries of the double-slit experiment.
   text_de: >-
     In der Bohmschen Mechanik haben Teilchen stets einen Ort und werden von der Wellenfunktion geführt. Die
     grauen Linien sind mögliche Bahnen hinter einem Doppelspalt, berechnet aus der Schrödingergleichung. Die
     Teilchen (rot) kommen einzeln, jedes von einem zufälligen Startpunkt in den Spalten. Jedes Teilchen geht
     durch nur einen Spalt, und doch entsteht aus den Punkten auf dem Schirm rechts nach und nach das
-    Interferenzmuster.
+    Interferenzmuster. Wendet man die Theorie auf Teilchen und Detektor zusammen an, so erklärt sie auch, warum das
+    Muster verschwindet, wenn man „misst“, durch welchen Spalt das Teilchen geht. Damit lösen sich die Rätsel des
+    Doppelspaltexperiments auf.
   papers:
     - bohmian-mechanics-the-physics-and-mathematics-of-quantum-theory
 
