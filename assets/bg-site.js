@@ -6,7 +6,7 @@
   if (!host || !ctl || !window.MathBG || !window.ResizeObserver) { if (ctl) ctl.hidden = true; return; }
   const order = ["edge", "gas", "lightcone", "butterfly", "bohm", "spins"];
   const names = JSON.parse(ctl.dataset.names);
-  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause"), hd = ctl.querySelector(".bg-hide");
+  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause"), hd = ctl.querySelector(".bg-hide"), nf = ctl.querySelector(".bg-info");
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const info = document.getElementById("bginfo");
@@ -52,7 +52,25 @@
       const d = { ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, -24], ArrowDown: [0, 24] }[e.key];
       if (d) { e.preventDefault(); move(d[0], d[1]); }
     });
-    const fit = () => { info.classList.toggle("scrolls", info.scrollHeight > info.clientHeight + 1); if (moved) move(0, 0); };
+    // minimize: the box shrinks into the "i" button of the control, which opens it again
+    const mini = info.querySelector(".mini");
+    function shrink(back) {
+      if (reduce || !info.animate) return null;
+      const r = nf.getBoundingClientRect(); // the "scale" property uses an origin measured from the box without its offsets
+      info.style.transformOrigin = (r.left + r.width / 2 - info.offsetLeft - ox) + "px " + (r.top + r.height / 2 - info.offsetTop - oy) + "px";
+      const a = info.animate({ scale: ["1", "0.05"], opacity: [1, 0] }, { duration: 220, easing: "ease-in", direction: back ? "reverse" : "normal", fill: back ? "none" : "forwards" });
+      return a;
+    }
+    mini.addEventListener("click", () => {
+      nf.hidden = false; nf.focus({ preventScroll: true });
+      const a = shrink(false), end = () => { if (!nf.hidden) info.hidden = true; if (a) a.cancel(); };
+      if (a) a.finished.then(end, () => {}); else end();
+    });
+    nf.addEventListener("click", () => {
+      info.hidden = false; if (moved) move(0, 0);
+      shrink(true); nf.hidden = true; mini.focus({ preventScroll: true });
+    });
+    const fit = () => { if (info.hidden) return; info.classList.toggle("scrolls", info.scrollHeight > info.clientHeight + 1); if (moved) move(0, 0); };
     new ResizeObserver(fit).observe(info); addEventListener("resize", fit);
   }
   function setPause() {
@@ -62,7 +80,7 @@
   }
   function setBare(b) { // hide the page content and explain the animation instead; not remembered between pages
     document.documentElement.classList.toggle("bg-only", b);
-    if (info) { info.hidden = !b; if (!b) home(); } // the box with the explanation takes the place of the content
+    if (info) { info.hidden = !b; nf.hidden = true; if (!b) home(); } // the box with the explanation takes the place of the content
     hd.setAttribute("aria-label", b ? ctl.dataset.show : ctl.dataset.hide); hd.title = hd.getAttribute("aria-label");
   }
   const bare = () => document.documentElement.classList.contains("bg-only");
