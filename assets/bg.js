@@ -1,5 +1,5 @@
 /* Research-themed background visualisations for teufels.eu
-   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly", {paused})
+   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly" | "spins", {paused})
    Returns {pause(bool), destroy()}. The site picker is in assets/bg-site.js.
    - draws into a canvas that fills the host (host needs position:relative or fixed)
    - low contrast, ~24 fps, pauses when off screen or in a hidden tab
@@ -326,7 +326,64 @@
     return out;
   }
 
-  const SCENES = { edge, lightcone, bohm, gas, butterfly };
+  /* 7 ─ Edge spins of the open spin-one Heisenberg chain, odd length above even length.
+     A weak field h(t) (gold) acts on the first spin only and turns slowly; the far end follows, along h for
+     odd and against h for even length. Red arrows: magnetization in the instantaneous ground state
+     (arXiv:2612.48330, Theorem 5.4 and Corollary 4.4),
+       <S_j> = ½ (c_j f_left + c_{L+1−j} f_right) ĥ ,
+       odd L:  f_left = f_right = 1 ;   even L:  f_left = −f_right = x/√(1+x²),  x = c_1 h/δ_L.
+     The bulk is drawn as in the AKLT picture: each spin 1 is two spins ½, paired into singlets with the neighbours. */
+  // ½ c_j from the DMRG data in Figure 3 of the paper
+  const PROFILE = [0.532038, -0.320905, 0.373251, -0.265161, 0.262433, -0.199942, 0.185465, -0.146906, 0.131691, -0.106796,
+    0.093834, -0.077232, 0.067019, -0.055692, 0.047944, -0.040092, 0.034335, -0.028832, 0.024606, -0.020721, 0.017642,
+    -0.014885, 0.012653, -0.010689, 0.009077, -0.007674, 0.006511, -0.005508, 0.004671, -0.003952];
+  function spins(W, H, dpr) {
+    const small = W < 600, inset = small ? 20 : 34, gap = small ? 22 : 34, g = small ? 13 : 17;
+    const label = document.documentElement.lang === "de" ? ["ungerade", "gerade"] : ["odd", "even"];
+    let odd = Math.round((W - 2 * inset) / gap) + 1; if (odd % 2 === 0) odd++;
+    const rows = [[odd, 0.3], [odd - 1, 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
+    const prof = j => j < PROFILE.length ? PROFILE[j] : 0;
+    const base = layer(W, H, dpr, c => {
+      for (const { L, d, y } of rows) for (let j = 0; j < L; j++) {
+        const x = inset + j * d, q = d * 0.2;
+        c.strokeStyle = rgba(INK, 0.13); c.lineWidth = 0.8; c.beginPath(); c.arc(x, y, d * 0.36, 0, TAU); c.stroke();
+        if (j < L - 1) { c.strokeStyle = rgba(INK, 0.3); c.lineWidth = 1.6; c.beginPath(); c.moveTo(x + q, y); c.lineTo(x + d - q, y); c.stroke(); }
+        c.fillStyle = rgba(INK, 0.38); // the outermost spin ½ at each end has no partner
+        for (const s of [-1, 1]) if (!(j === 0 && s < 0) && !(j === L - 1 && s > 0)) { c.beginPath(); c.arc(x + s * q, y, 1.9, 0, TAU); c.fill(); }
+      }
+    });
+    // arrow centred at (x, y) with half-length r along the unit vector (ux, uy)
+    function arrow(c, x, y, ux, uy, r, col, a, w) {
+      const h = Math.min(r * 0.9, 3.2 + w * 1.4), tx = x + ux * r, ty = y + uy * r;
+      c.strokeStyle = c.fillStyle = rgba(col, a); c.lineWidth = w;
+      c.beginPath(); c.moveTo(x - ux * r, y - uy * r); c.lineTo(tx - ux * h * 0.8, ty - uy * h * 0.8); c.stroke();
+      c.beginPath(); c.moveTo(tx, ty); c.lineTo(tx - ux * h - uy * h * 0.5, ty - uy * h + ux * h * 0.5); c.lineTo(tx - ux * h + uy * h * 0.5, ty - uy * h - ux * h * 0.5); c.closePath(); c.fill();
+    }
+    return {
+      still: 3,
+      draw(c, t) {
+        // the field strength varies between about 0.3 and 4 times the splitting and never vanishes
+        const th = 2.2 * Math.sin(0.13 * t) + 0.8 * Math.sin(0.31 * t), x = Math.exp(0.1 + 1.3 * Math.cos(0.17 * t));
+        const hx = Math.sin(th), hy = -Math.cos(th), fe = x / Math.sqrt(1 + x * x);
+        c.drawImage(base, 0, 0, W, H);
+        c.font = "italic " + (small ? 15 : 18) + 'px "Source Serif 4", Georgia, serif'; c.textAlign = "center";
+        rows.forEach(({ L, d, y, R }, r) => {
+          const fl = r ? fe : 1, fr = r ? -fe : 1;
+          c.fillStyle = rgba(INK, 0.42); c.fillText(label[r], W / 2, y - d * 0.36 - 10);
+          for (let a = -2; a <= 3; a++) for (let b = -4; b <= 4; b++) { // field patch around the first site
+            const w = Math.exp(-(a * a + (Math.abs(b) - 1.5) ** 2 * 0.9) / 5);
+            if (Math.abs(b) > 1 && w > 0.1) arrow(c, inset + a * g, y + b * g * 0.95, hx, hy, 1.8 + 1.5 * x, GOLD, Math.min(1, 1.15 * w), 1.6);
+          }
+          for (let j = 0; j < L; j++) {
+            const m = prof(j) * fl + prof(L - 1 - j) * fr, w = Math.min(1, Math.abs(m) / 0.5), s = Math.sign(m);
+            if (Math.abs(m) > 0.012) arrow(c, inset + j * d, y, s * hx, s * hy, R * w, RED, 0.35 + 0.4 * w, 0.9 + 0.8 * w);
+          }
+        });
+      }
+    };
+  }
+
+  const SCENES = { edge, lightcone, bohm, gas, butterfly, spins };
   const reduce = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
   function mount(host, name, opts) {
