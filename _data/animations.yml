@@ -92,15 +92,15 @@
   place: middle
   text: >-
     Two open chains of spins of size one, in which neighbours prefer to point in opposite directions. Deep in
-    the chain the spins show no preferred direction, but each end behaves like a free spin 1/2. A weak magnetic field (gold)
-    acts on the first spin only. In the ground state, the far end follows: along the field for odd length,
-    against it for even length. The bonds between the spins are a simplified picture of the bulk (the AKLT picture),
-    not its exact state.
+    the chain the spins show no preferred direction, but each end behaves like a free spin 1/2. A weak magnetic
+    field (gold) acts on the first spin only. In the ground state, the far end follows: along the field for odd
+    length, against it for even length. Surprisingly, the influence of the field reaches the opposite end although
+    the bulk in between remains practically unchanged.
   text_de: >-
-    Zwei offene Ketten aus Spins der Größe eins, in denen Nachbarn bevorzugt in entgegengesetzte Richtungen zeigen. Tief im
-    Inneren zeigen die Spins keine bevorzugte Richtung, aber jedes Ende verhält sich wie ein freier
+    Zwei offene Ketten aus Spins der Größe eins, in denen Nachbarn bevorzugt in entgegengesetzte Richtungen zeigen. Tief
+    im Inneren zeigen die Spins keine bevorzugte Richtung, aber jedes Ende verhält sich wie ein freier
     Spin 1/2. Ein schwaches Magnetfeld (gold) wirkt nur auf den ersten Spin. Im Grundzustand folgt das andere Ende:
-    bei ungerader Länge in Richtung des Feldes, bei gerader Länge entgegengesetzt. Die
-    Bindungen zwischen den Spins sind ein vereinfachtes Bild des Inneren (das AKLT-Bild), nicht der exakte Zustand.
+    bei ungerader Länge in Richtung des Feldes, bei gerader Länge entgegengesetzt. Überraschenderweise reicht
+    der Einfluss des Feldes bis zum anderen Ende, obwohl das Innere dazwischen praktisch unverändert bleibt.
   papers:
     - edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains
