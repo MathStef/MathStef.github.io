@@ -152,6 +152,20 @@ footer a{color:#fff}
 .bginfo .ref{margin-top:10px;font-size:15px;color:var(--mute)}
 @media(max-width:1000px){.bginfo{width:calc(100vw - 20px);bottom:62px;padding:14px 18px;font-size:15px;line-height:1.4;max-height:calc(100vh - 76px)}.bginfo .ref{font-size:14px}.bginfo h2{font-size:19px}}
 @media(max-width:720px){.bgctl{left:10px;bottom:10px}}
+.bgabout{width:min(600px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,4vw,32px);box-shadow:0 12px 40px rgba(60,40,20,.25)}
+.bgabout::backdrop{background:rgba(42,36,33,.45)}
+.bgabout h2{font-size:26px;margin-bottom:18px}
+.bgabout p{margin:0}
+.bgabout ul{list-style:none;margin:16px 0 24px;padding:0;display:grid;gap:12px}
+.bgabout li{position:relative;padding-left:50px;min-height:34px;padding-top:4px}
+.bgabout li svg{position:absolute;left:0;top:0;width:34px;height:34px;padding:9px;fill:currentColor;color:var(--mute);border:1px solid var(--line);border-radius:50%}
+.bgabout li .r{display:none}
+.bgabout li .e,.bgabout li .s{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+.bgabout .act{display:flex;flex-wrap:wrap;gap:10px}
+.bgabout button{font:inherit;font-weight:600;min-height:42px;padding:6px 18px;border:1px solid var(--line);border-radius:8px;background:#fbf9f5;color:var(--ink);cursor:pointer}
+.bgabout button:hover{border-color:var(--red)}
+.bgabout button.go{background:var(--deep);border-color:var(--deep);color:#fff}
+.bgabout button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 @media print{#bg,.bgctl,.bginfo{display:none}}
 /* paper pages */
 .paper h1{font-size:clamp(28px,3.6vw,42px);max-width:900px;text-wrap:balance}

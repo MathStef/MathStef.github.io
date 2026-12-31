@@ -17,6 +17,16 @@
 <nav aria-label="Sections"><div class="wrap">
   <a href="#news">{{ t.nav_news }}</a><a href="#research">{{ t.nav_research }}</a><a href="#teaching">{{ t.nav_teaching }}</a><a href="#books">{{ t.nav_books }}</a><a href="#publications">{{ t.recent_publications }}</a><a href="{% if de %}/de{% endif %}/publications/">{{ t.all_publications }}</a><button type="button" class="bg-open" hidden>{{ t.nav_animations }}</button>
 </div></nav>
+<dialog id="bgabout" class="bgabout" aria-labelledby="bgabout-title">
+  <h2 id="bgabout-title">{{ t.nav_animations }}</h2>
+  <p>{{ t.bg_about }}</p>
+  <ul>
+    <li data-icon="bg-next">{{ t.bg_about_next }}</li>
+    <li data-icon="bg-pause">{{ t.bg_about_pause }}</li>
+    <li data-icon="bg-hide">{{ t.bg_about_hide }}</li>
+  </ul>
+  <div class="act"><button type="button" class="go">{{ t.bg_about_show }}</button><button type="button" class="x">{{ t.close }}</button></div>
+</dialog>
 
 <main class="wrap">
   <section id="news">

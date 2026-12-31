@@ -57,6 +57,13 @@ recent_publications: Aktuelle Publikationen
 email_alt: "E-Mail-Adresse (bitte abtippen)"
 # Hintergrundanimation (Schalter unten links)
 nav_animations: Hintergrundanimationen
+# Fenster hinter "Hintergrundanimationen" in der roten Leiste
+bg_about: "Die Animationen im Hintergrund dieser Website sind einfache Visualisierungen physikalischer Phänomene, die mit meiner Forschung zusammenhängen. Bei jedem Laden einer Seite wird eine davon zufällig ausgewählt. Gesteuert werden sie mit den drei Knöpfen in der linken unteren Ecke:"
+bg_about_next: "zeigt die nächste Animation."
+bg_about_pause: "hält die Animation an oder lässt sie weiterlaufen."
+bg_about_hide: "blendet den Inhalt der Seite aus, sodass die ganze Animation mit einer kurzen Erklärung und Literaturangaben zu sehen ist. Ein weiterer Klick bringt den Inhalt zurück."
+bg_about_show: "Animation zeigen"
+close: "Schließen"
 bg_label: Hintergrundanimation
 bg_next: Nächste Animation
 bg_pause: Animation anhalten

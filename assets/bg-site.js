@@ -31,8 +31,15 @@
   }
   const bare = () => document.documentElement.classList.contains("bg-only");
   hd.addEventListener("click", () => setBare(!bare()));
-  // "Background animations" in the red bar of the home page does the same as the eye button
-  for (const b of document.querySelectorAll(".bg-open")) { b.hidden = false; b.addEventListener("click", () => { setBare(true); hd.focus({ preventScroll: true }); }); }
+  // "Background animations" in the red bar of the home page opens a window that explains the three buttons
+  const about = document.getElementById("bgabout"), open = document.querySelector(".bg-open");
+  if (about && open && about.showModal) {
+    for (const li of about.querySelectorAll("li")) li.prepend(ctl.querySelector("." + li.dataset.icon + " svg").cloneNode(true));
+    open.hidden = false;
+    open.addEventListener("click", () => about.showModal());
+    about.addEventListener("click", e => { if (e.target === about || e.target.closest(".x")) about.close(); }); // Close, or a click beside the window
+    about.querySelector(".go").addEventListener("click", () => { about.close(); setBare(true); hd.focus({ preventScroll: true }); });
+  }
   document.addEventListener("keydown", e => { if (e.key === "Escape" && bare()) setBare(false); });
   next.addEventListener("click", () => { i = (i + 1) % order.length; show(); });
   pz.addEventListener("click", () => { paused = !paused; store.set("bg-paused", paused ? "1" : "0"); setPause(); if (inst) inst.pause(paused); });
