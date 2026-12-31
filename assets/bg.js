@@ -1,8 +1,8 @@
 /* Research-themed background visualisations for teufels.eu
-   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly" | "spins", {paused})
-   Returns {pause(bool), destroy()}. The site picker is in assets/bg-site.js.
+   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly" | "spins", {paused, strong})
+   Returns {pause(bool), strong(bool), destroy()}. The site picker is in assets/bg-site.js.
    - draws into a canvas that fills the host (host needs position:relative or fixed)
-   - low contrast, ~24 fps, pauses when off screen or in a hidden tab
+   - low contrast (more with strong, used while the page content is hidden), ~24 fps, pauses when off screen or in a hidden tab
    - prefers-reduced-motion: draws one still frame and stops */
 (function () {
   "use strict";
@@ -390,6 +390,8 @@
   }
 
   const SCENES = { edge, lightcone, bohm, gas, butterfly, spins };
+  // how often a scene is laid over itself for more contrast when the page content is hidden (the faintest ones twice)
+  const STRONG = { edge: 1, lightcone: 2, bohm: 2, gas: 1, butterfly: 2, spins: 1 };
   const reduce = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
   function mount(host, name, opts) {
@@ -399,7 +401,7 @@
     cv.className = "mathbg"; cv.setAttribute("aria-hidden", "true");
     host.prepend(cv);
     const ctx = cv.getContext("2d");
-    let W = 0, H = 0, dpr = 1, scene = null, raf = 0, onScreen = true, last = 0, t = 0, dead = false, paused = !!opts.paused;
+    let W = 0, H = 0, dpr = 1, scene = null, raf = 0, onScreen = true, last = 0, t = 0, dead = false, paused = !!opts.paused, strong = !!opts.strong;
     const frameMs = 1000 / (opts.fps || 24);
     function build() {
       const r = cv.getBoundingClientRect();
@@ -413,7 +415,11 @@
       if (reduce.matches) t = scene.still;
       paint();
     }
-    function paint() { ctx.clearRect(0, 0, W, H); scene.draw(ctx, t); }
+    function paint() {
+      ctx.clearRect(0, 0, W, H); scene.draw(ctx, t);
+      // more contrast: lay the picture over itself, so every opacity a becomes 1 − (1 − a)² (twice: 1 − (1 − a)⁴) in the same colour
+      if (strong) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); for (let k = 0; k < STRONG[name]; k++) ctx.drawImage(cv, 0, 0); ctx.restore(); }
+    }
     function loop(now) {
       raf = 0; if (dead || !running()) return;
       raf = requestAnimationFrame(loop);
@@ -426,7 +432,7 @@
     const io = new IntersectionObserver(es => { onScreen = es[0].isIntersecting; kick(); }); io.observe(cv);
     const vis = () => kick(); document.addEventListener("visibilitychange", vis);
     build(); kick();
-    return { pause(b) { paused = !!b; kick(); }, destroy() { dead = true; if (scene && scene.destroy) scene.destroy(); cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
+    return { pause(b) { paused = !!b; kick(); }, strong(b) { strong = !!b; if (scene) paint(); }, destroy() { dead = true; if (scene && scene.destroy) scene.destroy(); cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
   }
   window.MathBG = { mount, scenes: Object.keys(SCENES) };
 })();

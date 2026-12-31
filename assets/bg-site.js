@@ -13,7 +13,7 @@
   let i = Math.floor(Math.random() * order.length), paused = store.get("bg-paused") === "1", inst = null;
   function show() {
     if (inst) inst.destroy();
-    inst = MathBG.mount(host, order[i], { paused });
+    inst = MathBG.mount(host, order[i], { paused, strong: bare() });
     ctl.title = names[order[i]];
     if (info) {
       const at = moved && !info.hidden ? info.getBoundingClientRect() : null;
@@ -80,6 +80,7 @@
   }
   function setBare(b) { // hide the page content and explain the animation instead; not remembered between pages
     document.documentElement.classList.toggle("bg-only", b);
+    if (inst) inst.strong(b); // more contrast while nothing has to be read on top of the animation
     if (info) { info.hidden = !b; nf.hidden = true; if (!b) home(); } // the box with the explanation takes the place of the content
     hd.setAttribute("aria-label", b ? ctl.dataset.show : ctl.dataset.hide); hd.title = hd.getAttribute("aria-label");
   }
