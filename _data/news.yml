@@ -9,15 +9,15 @@
 - date: 2026-12-30
   title: "Edge spins and the low-energy spectrum of open quantum spin chains"
   text: >-
-    Cut a chain of spin-one magnets, and each end is predicted to behave like a single spin 1/2,
-    although no such spin was there before. This paper proves it for the spin-one Heisenberg
-    antiferromagnet. In a long chain, the two edge spins form exactly four low-lying states, a singlet
+    In the spin-one Heisenberg antiferromagnet, each end of an open chain is predicted to behave like
+    a single spin 1/2, although the chain consists only of spins of size one. This paper proves the
+    prediction. In a long chain, the two edge spins form exactly four low-lying states, a singlet
     and a triplet. Their energies are exponentially close, and a gap separates them from all other
     states. The image shows how the magnetization of an edge spin alternates and fades into the chain.
   text_de: >-
-    Schneidet man eine Kette aus Spin-1-Magneten auf, so sollte sich jedes Ende wie ein einzelner
-    Spin 1/2 verhalten, obwohl es einen solchen Spin vorher nicht gab. Diese Arbeit beweist das für den
-    Heisenberg-Antiferromagneten mit Spin 1. In einer langen Kette bilden die beiden Randspins genau
+    Im Heisenberg-Antiferromagneten mit Spin 1 sollte sich jedes Ende einer offenen Kette wie ein
+    einzelner Spin 1/2 verhalten, obwohl die Kette nur aus Spins der Größe eins besteht. Diese Arbeit
+    beweist diese Vorhersage. In einer langen Kette bilden die beiden Randspins genau
     vier Zustände niedriger Energie, ein Singulett und ein Triplett. Deren Energien liegen exponentiell
     nah beieinander, und eine Lücke trennt sie von allen anderen Zuständen. Das Bild zeigt, wie die
     Magnetisierung eines Randspins alterniert und ins Innere der Kette abklingt.
