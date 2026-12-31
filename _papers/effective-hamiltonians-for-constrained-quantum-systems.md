@@ -24,7 +24,6 @@ related:
   - constrained-quantum-systems-as-an-adiabatic-problem
   - space-adiabatic-perturbation-theory-in-quantum-dynamics
   - effective-hamiltonians-for-thin-dirichlet-tubes-with-varying-cross-section
-  - generalised-quantum-waveguides
 bibtex: |-
   @book{wachsmuth2014effective,
     author = {Wachsmuth, Jakob and Teufel, Stefan},

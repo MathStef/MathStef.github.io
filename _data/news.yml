@@ -2,9 +2,32 @@
 # The home page shows the first news_count items (set in _config.yml, currently 4); older ones appear automatically on the "Past news" page.
 # To add news: put a new entry at the TOP. Image (optional) goes in /assets/img/news/.
 # Fields: date (YYYY-MM-DD), title, title_de (optional), text, text_de, image, short (label shown
-# if the image is missing), color (fallback tile colour), paper (for news about one of my papers: its arXiv number, e.g. "2611.27873"; links to its paper page),
+# if the image is missing), image_ratio (optional: width/height of a tall image, e.g. 4/5; default 4/3), color (fallback tile colour), paper (for news about one of my papers: its arXiv number, e.g. "2611.27873"; links to its paper page),
 # or for other news: link, link_label, link_label_de and link_de (optional German versions),
 # url (optional: where title and image point, e.g. a project website; default is link).
+
+- date: 2026-12-30
+  title: "Edge spins and the low-energy spectrum of open quantum spin chains"
+  text: >-
+    In the spin-one Heisenberg antiferromagnet, each end of an open chain is predicted to behave like
+    a single spin 1/2, although the chain consists only of spins of size one. This paper proves the
+    prediction. In a long chain, the two edge spins form exactly four low-lying states, a singlet
+    and a triplet. Their energies are exponentially close, and a gap separates them from all other
+    states. The image shows how the magnetization of an edge spin alternates and fades into the chain (top),
+    while its sum over the first sites converges to 1/2 (bottom).
+  text_de: >-
+    Im Heisenberg-Antiferromagneten mit Spin 1 sollte sich jedes Ende einer offenen Kette wie ein
+    einzelner Spin 1/2 verhalten, obwohl die Kette nur aus Spins der Größe eins besteht. Diese Arbeit
+    beweist diese Vorhersage. In einer langen Kette bilden die beiden Randspins genau
+    vier Zustände niedriger Energie, ein Singulett und ein Triplett. Deren Energien liegen exponentiell
+    nah beieinander, und eine Lücke trennt sie von allen anderen Zuständen. Das Bild zeigt, wie die
+    Magnetisierung eines Randspins alterniert und ins Innere der Kette abklingt (oben), während ihre
+    Summe über die ersten Plätze gegen 1/2 konvergiert (unten).
+  image: /assets/img/news/edgespins-tile.png
+  image_ratio: 4/5
+  short: "Edge spins"
+  color: "#00784f"
+  paper: "2612.48330"
 
 - date: 2026-12-22
   title: "Local determination of low-energy states and gap stability in quantum spin chains"

@@ -29,8 +29,8 @@ abstract_html: By extending the gauge covariant magnetic perturbation theory to 
 related:
   - equality-of-magnetization-and-edge-current-for-interacting-lattice-fermions-at-positive-temperature
   - a-note-on-hall-conductance-and-hall-conductivity-in-interacting-fermion-systems
-  - adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-gap-in-the-bulk
   - orbital-polarization-and-magnetization-for-independent-particles-in-disordered-media
+  - edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains
 bibtex: |-
   @article{cornean2025orbital,
     author = {Cornean, Horia D. and Moscolari, Massimo and Teufel, Stefan},
