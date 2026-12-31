@@ -377,8 +377,12 @@
             if (Math.abs(b) > 1 && w > 0.1) arrow(c, inset + a * g, y + b * g * 0.95, hx, hy, 1.8 + 1.5 * x, GOLD, Math.min(1, 1.15 * w), 1.6);
           }
           for (let j = 0; j < L; j++) {
+            // arrows only near the ends (about 15 sites), however strong the field is: further inside the magnetization is
+            // exponentially small, uniformly in the field strength. The cutoff depends on the site alone.
+            const near = Math.min(1, (Math.max(Math.abs(prof(j)), Math.abs(prof(L - 1 - j))) - 0.04) / 0.06);
+            if (near <= 0) continue;
             const m = prof(j) * fl + prof(L - 1 - j) * fr, w = Math.min(1, Math.abs(m) / 0.5), s = Math.sign(m);
-            if (Math.abs(m) > 0.012) arrow(c, inset + j * d, y, s * hx, s * hy, R * w, RED, 0.35 + 0.4 * w, 0.9 + 0.8 * w);
+            arrow(c, inset + j * d, y, s * hx, s * hy, R * w, RED, near * (0.35 + 0.4 * w), 0.9 + 0.8 * w);
           }
         });
       }
