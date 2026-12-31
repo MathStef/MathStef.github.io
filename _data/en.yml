@@ -62,6 +62,8 @@ bg_label: Background animation
 bg_next: Next animation
 bg_pause: Pause animation
 bg_play: Play animation
+bg_hide: Hide page content
+bg_show: Show page content
 bg_edge: Chiral edge states
 bg_gas: Equilibration of a hard-disk gas
 bg_butterfly: Hofstadter butterfly

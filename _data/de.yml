@@ -60,6 +60,8 @@ bg_label: Hintergrundanimation
 bg_next: Nächste Animation
 bg_pause: Animation anhalten
 bg_play: Animation abspielen
+bg_hide: Seiteninhalt ausblenden
+bg_show: Seiteninhalt einblenden
 bg_edge: Chirale Randzustände
 bg_gas: Äquilibrierung eines Gases harter Scheiben
 bg_butterfly: Hofstadter-Schmetterling
