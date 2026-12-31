@@ -66,6 +66,7 @@
     schematisch.
   papers:
     - lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions
+    - lossless-propagation-bounds-for-long-range-fermionic-interactions
 
 - key: bohm
   place: bottom
