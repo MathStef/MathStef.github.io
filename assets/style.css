@@ -146,6 +146,13 @@ footer a{color:#fff}
 @media screen{.bg-only body>:not(#bg):not(.bgctl):not(.bginfo){visibility:hidden}}
 .bginfo{position:fixed;z-index:4;left:50%;bottom:14px;transform:translateX(-50%);width:min(720px,calc(100vw - 300px));max-height:calc(100vh - 28px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 28px;box-shadow:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.06);font-size:16px;line-height:1.5}
 .bginfo[data-place=middle]{top:51%;bottom:auto;transform:translate(-50%,-50%)}
+.bginfo:not(.scrolls){touch-action:none}
+.bginfo.drag{-webkit-user-select:none;user-select:none}
+.bginfo .grip,.bginfo h2{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
+.bginfo.drag,.bginfo.drag .grip,.bginfo.drag h2{cursor:grabbing}
+.bginfo .grip{display:block;width:100%;height:20px;margin:-14px 0 4px;padding:0;border:0;background:none}
+.bginfo .grip::before{content:"";display:block;width:44px;height:5px;margin:auto;border-radius:99px;background:var(--line)}
+.bginfo .grip:focus-visible{outline:2px solid var(--red);border-radius:6px}
 .bginfo h2{font-size:22px;margin-bottom:12px}
 .bginfo h2::after{margin-top:8px}
 .bginfo p{margin:0}
