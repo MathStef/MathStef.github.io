@@ -269,7 +269,7 @@
 
   /* 6 ─ Hofstadter butterfly: spectrum of the Harper operator against magnetic flux α = p/q;
      a red line sweeps through the flux and lights up the bands at that α */
-  function butterfly(W, H, dpr, repaint) {
+  function butterfly(W, H, dpr, repaint, frozen) {
     const px = 0.75, cols = Math.ceil(W / px), rows = Math.ceil(H * 0.84 / px), top = H * 0.08;
     let spec = null, base = null, ready = null, worker = null;
     function done(buf) {
@@ -295,8 +295,8 @@
       destroy() { if (worker) worker.terminate(); },
       draw(c, t) {
         if (!base) return;
-        if (ready === null) ready = t;
-        const fade = reduce.matches ? 1 : Math.min(1, (t - ready) / 1.2);
+        if (frozen()) ready = t - 1.2; else if (ready === null) ready = t; // no fade-in while time stands still
+        const fade = Math.min(1, (t - ready) / 1.2);
         c.globalAlpha = fade; c.drawImage(base, 0, 0, W, H);
         const u = (t / dur) % 1, ci = Math.min(cols - 1, Math.floor((0.5 - 0.5 * Math.cos(Math.PI * 2 * u)) * cols)), x = ci * px + px / 2;
         c.strokeStyle = rgba(RED, 0.18); c.lineWidth = 1; c.beginPath(); c.moveTo(x, top - 6); c.lineTo(x, top + rows * px + 6); c.stroke();
@@ -411,8 +411,8 @@
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (scene && scene.destroy) scene.destroy();
-      scene = SCENES[name](W, H, dpr, () => { if (!dead) paint(); });
-      if (reduce.matches) t = scene.still;
+      scene = SCENES[name](W, H, dpr, () => { if (!dead) paint(); }, () => paused || reduce.matches);
+      if (reduce.matches || (paused && !t)) t = scene.still; // a still frame that shows something
       paint();
     }
     function paint() {
@@ -432,7 +432,7 @@
     const io = new IntersectionObserver(es => { onScreen = es[0].isIntersecting; kick(); }); io.observe(cv);
     const vis = () => kick(); document.addEventListener("visibilitychange", vis);
     build(); kick();
-    return { pause(b) { paused = !!b; kick(); }, strong(b) { strong = !!b; if (scene) paint(); }, destroy() { dead = true; if (scene && scene.destroy) scene.destroy(); cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
+    return { pause(b) { paused = !!b; if (paused && scene) paint(); kick(); }, strong(b) { strong = !!b; if (scene) paint(); }, destroy() { dead = true; if (scene && scene.destroy) scene.destroy(); cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); cv.remove(); } };
   }
   window.MathBG = { mount, scenes: Object.keys(SCENES) };
 })();
