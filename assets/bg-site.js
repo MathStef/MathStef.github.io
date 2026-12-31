@@ -15,9 +15,45 @@
     if (inst) inst.destroy();
     inst = MathBG.mount(host, order[i], { paused });
     ctl.title = names[order[i]];
-    if (info) for (const d of info.children) { d.hidden = d.dataset.key !== order[i]; if (!d.hidden) info.dataset.place = d.dataset.place; }
+    if (info) {
+      const at = moved && !info.hidden ? info.getBoundingClientRect() : null;
+      for (const d of info.querySelectorAll("[data-key]")) { d.hidden = d.dataset.key !== order[i]; if (!d.hidden) info.dataset.place = d.dataset.place; }
+      if (at) { const r = info.getBoundingClientRect(); move(at.left - r.left, at.top - r.top); } // a box that was moved stays where it is
+    }
     next.setAttribute("aria-label", ctl.dataset.next + ": " + names[order[(i + 1) % order.length]]);
     next.title = next.getAttribute("aria-label");
+  }
+  // the explanation box can be moved: offset from its usual place, limited so that its title stays on the screen
+  let ox = 0, oy = 0, moved = false;
+  function move(dx, dy) {
+    const r = info.getBoundingClientRect(), low = innerWidth <= 1000 ? 118 : 64;
+    const x = Math.max(120 - r.width, Math.min(innerWidth - 120, r.left + dx)), y = Math.max(8, Math.min(innerHeight - low, r.top + dy));
+    ox += x - r.left; oy += y - r.top; moved = true; info.style.translate = ox + "px " + oy + "px";
+  }
+  function home() { ox = oy = 0; moved = false; info.style.translate = ""; }
+  if (info) {
+    let from = null, dragged = false;
+    info.addEventListener("pointerdown", e => {
+      dragged = false;
+      if (!e.isPrimary || e.button) return;
+      // mouse: drag at the top of the box, so that the text can still be selected; finger: anywhere, unless the text has to scroll
+      const top = e.target.closest(".grip, h2"), scrolls = info.scrollHeight > info.clientHeight + 1;
+      if (top || (e.pointerType !== "mouse" && !scrolls)) from = [e.clientX, e.clientY];
+    });
+    info.addEventListener("pointermove", e => {
+      if (!from || !e.isPrimary) return;
+      const dx = e.clientX - from[0], dy = e.clientY - from[1];
+      if (!dragged) { if (Math.hypot(dx, dy) < 5) return; dragged = true; info.setPointerCapture(e.pointerId); info.classList.add("drag"); }
+      from = [e.clientX, e.clientY]; move(dx, dy);
+    });
+    for (const n of ["pointerup", "pointercancel"]) info.addEventListener(n, () => { from = null; info.classList.remove("drag"); });
+    info.addEventListener("click", e => { if (dragged) { e.preventDefault(); dragged = false; } }, true); // no link opens after a drag
+    info.querySelector(".grip").addEventListener("keydown", e => {
+      const d = { ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, -24], ArrowDown: [0, 24] }[e.key];
+      if (d) { e.preventDefault(); move(d[0], d[1]); }
+    });
+    const fit = () => { info.classList.toggle("scrolls", info.scrollHeight > info.clientHeight + 1); if (moved) move(0, 0); };
+    new ResizeObserver(fit).observe(info); addEventListener("resize", fit);
   }
   function setPause() {
     pz.setAttribute("aria-pressed", paused);
@@ -26,7 +62,7 @@
   }
   function setBare(b) { // hide the page content and explain the animation instead; not remembered between pages
     document.documentElement.classList.toggle("bg-only", b);
-    if (info) info.hidden = !b; // the box with the explanation takes the place of the content
+    if (info) { info.hidden = !b; if (!b) home(); } // the box with the explanation takes the place of the content
     hd.setAttribute("aria-label", b ? ctl.dataset.show : ctl.dataset.hide); hd.title = hd.getAttribute("aria-label");
   }
   const bare = () => document.documentElement.classList.contains("bg-only");
