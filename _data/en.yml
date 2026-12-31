@@ -63,7 +63,7 @@ nav_animations: Background animations
 bg_about: "The animations in the background of this website are simple visualizations of physics related to my research. One of them is chosen at random each time a page loads. You control them with the three buttons in the lower left corner:"
 bg_about_next: "shows the next animation."
 bg_about_pause: "pauses the animation or lets it continue."
-bg_about_hide: "hides the content of the page, so that you see the whole animation with a short explanation and references. You can drag the explanation aside. Click the button again to bring the content back."
+bg_about_hide: "hides the content of the page, so that you see the whole animation with a short explanation and references. You can drag the explanation aside or minimize it. Click the button again to bring the content back."
 bg_about_show: "Show the animation"
 close: "Close"
 bg_label: Background animation
@@ -73,6 +73,8 @@ bg_play: Play animation
 bg_hide: Hide page content
 bg_show: Show page content
 bg_move: Move this box (drag it, or use the arrow keys)
+bg_mini: Minimize the explanation
+bg_info: Show the explanation
 bg_reference: Reference
 bg_references: References
 bg_edge: Chiral edge states
