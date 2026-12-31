@@ -39,15 +39,17 @@
   place: bottom
   text: >-
     The allowed energies (vertical) of electrons on a square lattice, plotted against the strength of a
-    magnetic field (horizontal). The picture is a fractal. The red line sweeps through the field strengths and
-    lights up the allowed energies at each of them. In every gap between them the Hall conductivity is an integer
-    multiple of e²/h. The paper below shows that this remains true for weakly interacting electrons.
+    magnetic field (horizontal). The picture is a fractal. In every gap between
+    the allowed energies the Hall conductivity is an integer multiple of e²/h. The colors show these integers: red for
+    positive and blue for negative ones, paler for larger ones. The line sweeps through the field strengths and shows the
+    integers of the larger gaps. The paper below shows that they stay the same for weakly interacting electrons.
   text_de: >-
     Die erlaubten Energien (vertikal) von Elektronen auf einem Quadratgitter, aufgetragen gegen die Stärke eines
-    Magnetfelds (horizontal). Das Bild ist ein Fraktal. Die rote Linie durchläuft die Feldstärken und hebt
-    jeweils die erlaubten Energien hervor. In jeder Lücke dazwischen ist die Hall-Leitfähigkeit ein ganzzahliges
-    Vielfaches von e²/h. Die unten genannte Arbeit zeigt, dass dies auch für schwach
-    wechselwirkende Elektronen gilt.
+    Magnetfelds (horizontal). Das Bild ist ein Fraktal. In jeder Lücke zwischen den
+    erlaubten Energien ist die Hall-Leitfähigkeit ein ganzzahliges Vielfaches von e²/h. Die Farben zeigen diese ganzen
+    Zahlen: rot für positive und blau für negative, blasser für größere. Die Linie durchläuft die Feldstärken und zeigt
+    die Zahlen der größeren Lücken. Die unten genannte Arbeit zeigt, dass sie für schwach wechselwirkende Elektronen
+    gleich bleiben.
   papers:
     - the-colored-hofstadter-butterfly-as-a-many-body-quantum-hall-phase-diagram
 
@@ -104,3 +106,24 @@
     der Einfluss des Feldes bis zum anderen Ende, obwohl das Innere dazwischen praktisch unverändert bleibt.
   papers:
     - edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains
+
+- key: bands
+  place: middle
+  text: >-
+    The energies available to electrons at each place in an insulator; red dots are occupied. An electric field tilts the
+    two bands. In a large sample even a weak field closes the energy gap: occupied states at one end lie higher than empty
+    ones at the other. Top: if the field changes slowly, the electrons still stay in the lower band and only shift
+    slightly (exaggerated). To leave it, they would have to cross the gap or tunnel over a long distance (gold arrows).
+    This is a non-equilibrium almost-stationary state (NEASS). Bottom: in the ground state, many electrons would be at
+    the other end. The drawing shows a model without interactions. The papers below include interactions.
+  text_de: >-
+    Die Energien, die Elektronen an jedem Ort eines Isolators zur Verfügung stehen; rote Punkte sind besetzt. Ein
+    elektrisches Feld kippt die beiden Bänder. In einer großen Probe schließt schon ein schwaches Feld die Energielücke:
+    Besetzte Zustände an einem Ende liegen höher als leere am anderen. Oben: Ändert sich das Feld langsam, so bleiben die
+    Elektronen trotzdem im unteren Band und verschieben sich nur leicht (übertrieben gezeichnet). Um es zu verlassen,
+    müssten sie die Lücke überwinden oder über eine große Entfernung tunneln (goldene Pfeile). Das ist ein fast
+    stationärer Nichtgleichgewichtszustand (NEASS). Unten: Im Grundzustand wären viele Elektronen am anderen Ende. Die
+    Zeichnung zeigt ein Modell ohne Wechselwirkung. Die unten genannten Arbeiten berücksichtigen Wechselwirkungen.
+  papers:
+    - non-equilibrium-almost-stationary-states-and-linear-response-for-gapped-quantum-systems
+    - the-generalized-adiabatic-theorem-for-extended-lattice-systems

@@ -1,12 +1,12 @@
 /* Research-themed background visualisations for teufels.eu
-   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly" | "spins", {paused, strong})
+   Usage: MathBG.mount(hostElement, "edge" | "lightcone" | "bohm" | "gas" | "butterfly" | "spins" | "bands", {paused, strong})
    Returns {pause(bool), strong(bool), destroy()}. The site picker is in assets/bg-site.js.
    - draws into a canvas that fills the host (host needs position:relative or fixed)
    - low contrast (more with strong, used while the page content is hidden), ~24 fps, pauses when off screen or in a hidden tab
    - prefers-reduced-motion: draws one still frame and stops */
 (function () {
   "use strict";
-  const INK = [31, 27, 24], RED = [165, 30, 55], GOLD = [154, 130, 71];
+  const INK = [31, 27, 24], RED = [165, 30, 55], GOLD = [154, 130, 71], BLUE = [36, 92, 138];
   const rgba = (c, a) => "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a.toFixed(3) + ")";
   const TAU = Math.PI * 2;
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let q = Math.imul(seed ^ seed >>> 15, 1 | seed); q = q + Math.imul(q ^ q >>> 7, 61 | q) ^ q; return ((q ^ q >>> 14) >>> 0) / 4294967296; }; }
@@ -268,27 +268,33 @@
   }
 
   /* 6 ─ Hofstadter butterfly: spectrum of the Harper operator against magnetic flux α = p/q;
-     a red line sweeps through the flux and lights up the bands at that α */
+     every gap is colored by its Hall integer t (red t > 0, blue t < 0, paler for larger |t|). A line sweeps through
+     the flux, lights up the bands at that α and shows the integers of the larger gaps */
   function butterfly(W, H, dpr, repaint, frozen) {
     const px = 0.75, cols = Math.ceil(W / px), rows = Math.ceil(H * 0.84 / px), top = H * 0.08;
+    const SPEC = 127, small = W < 600; // value of a grid point: SPEC in the spectrum, otherwise the Hall integer of the gap (0 outside)
+    const tint = v => rgba(v > 0 ? RED : BLUE, 0.025 + 0.105 / Math.pow(Math.abs(v), 0.8));
     let spec = null, base = null, ready = null, worker = null;
     function done(buf) {
       spec = buf; worker = null;
       base = layer(W, H, dpr, c => {
-        c.fillStyle = rgba(INK, 0.13);
-        for (let ci = 0; ci < cols; ci++) for (let ri = 0; ri < rows; ri++) if (spec[ci * rows + ri]) c.fillRect(ci * px, top + ri * px, px, px);
+        for (let ci = 0; ci < cols; ci++) for (let ri = 0; ri < rows;) { // runs of equal value, one rectangle each
+          const v = spec[ci * rows + ri], r0 = ri; while (ri < rows && spec[ci * rows + ri] === v) ri++;
+          if (!v) continue;
+          c.fillStyle = v === SPEC ? rgba(INK, 0.12) : tint(v); c.fillRect(ci * px, top + r0 * px, px, (ri - r0) * px);
+        }
       });
       repaint();
     }
-    // the spectrum takes a few hundred ms: compute it in a worker so the page stays responsive
+    // the spectrum takes about a second: compute it in a worker so the page stays responsive
     try {
       const src = "onmessage=function(e){var r=(" + harper.toString() + ").apply(null,e.data);postMessage(r,[r.buffer]);}";
       const url = URL.createObjectURL(new Blob([src], { type: "text/javascript" }));
       worker = new Worker(url); URL.revokeObjectURL(url);
       worker.onmessage = e => done(e.data);
-      worker.onerror = () => { worker = null; done(harper(cols, rows, 2, 64)); };
-      worker.postMessage([cols, rows, 2, 64]);
-    } catch (e) { setTimeout(() => done(harper(cols, rows, 2, 64)), 0); }
+      worker.onerror = () => { worker = null; done(harper(cols, rows, 2, 128)); };
+      worker.postMessage([cols, rows, 2, 128]);
+    } catch (e) { setTimeout(() => done(harper(cols, rows, 2, 128)), 0); }
     const dur = 48;
     return {
       still: 20,
@@ -299,17 +305,27 @@
         const fade = Math.min(1, (t - ready) / 1.2);
         c.globalAlpha = fade; c.drawImage(base, 0, 0, W, H);
         const u = (t / dur) % 1, ci = Math.min(cols - 1, Math.floor((0.5 - 0.5 * Math.cos(Math.PI * 2 * u)) * cols)), x = ci * px + px / 2;
-        c.strokeStyle = rgba(RED, 0.18); c.lineWidth = 1; c.beginPath(); c.moveTo(x, top - 6); c.lineTo(x, top + rows * px + 6); c.stroke();
-        c.fillStyle = rgba(RED, 0.7);
-        for (let k = -1; k <= 1; k++) { const cc = ci + k; if (cc < 0 || cc >= cols) continue; for (let ri = 0; ri < rows; ri++) if (spec[cc * rows + ri]) c.fillRect(x - 1.5 + k * px, top + ri * px - 0.25, 3, px + 0.5); }
+        c.strokeStyle = rgba(INK, 0.15); c.lineWidth = 1; c.beginPath(); c.moveTo(x, top - 6); c.lineTo(x, top + rows * px + 6); c.stroke();
+        c.fillStyle = rgba(INK, 0.6);
+        for (let k = -1; k <= 1; k++) { const cc = ci + k; if (cc < 0 || cc >= cols) continue; for (let ri = 0; ri < rows; ri++) if (spec[cc * rows + ri] === SPEC) c.fillRect(x - 1.5 + k * px, top + ri * px - 0.25, 3, px + 0.5); }
+        // Hall integers of the gaps that are large enough for a number
+        const fs = small ? 13 : 16, side = x > W - 40 ? -1 : 1;
+        c.font = "600 " + fs + 'px "Source Sans 3", system-ui, sans-serif'; c.textAlign = side > 0 ? "left" : "right"; c.textBaseline = "middle";
+        for (let ri = 0; ri < rows;) {
+          const v = spec[ci * rows + ri], r0 = ri; while (ri < rows && spec[ci * rows + ri] === v) ri++;
+          const h = (ri - r0) * px; if (!v || v === SPEC || h < fs * 1.1) continue;
+          c.fillStyle = rgba(v > 0 ? RED : BLUE, 0.45 * Math.min(1, (h / fs - 1.1) / 0.5)); c.fillText((v > 0 ? "+" : "−") + Math.abs(v), x + side * 6, top + (r0 + ri) / 2 * px);
+        }
+        c.textBaseline = "alphabetic";
         c.globalAlpha = 1;
       }
     };
   }
   /* Harper spectrum on a cols × rows grid (α across, E from 4.2 down to −4.2); self-contained so it can run in a worker.
-     For α ≈ p/q (q ≤ Q) and phase ν = π/(2q), E is in the spectrum iff |tr ∏ [[E − 2cos(2πpn/q + ν), −1], [1, 0]]| ≤ 4. */
+     For α ≈ p/q (q ≤ Q) and phase ν = π/(2q), E is in the spectrum iff |tr ∏ [[E − 2cos(2πpn/q + ν), −1], [1, 0]]| ≤ 4.
+     A gap with r of the q bands below it has the Hall integer t with r = p t (mod q), |t| < q/2 (Thouless et al. 1982). */
   function harper(cols, rows, sub, Q) {
-    var out = new Uint8Array(cols * rows), TAU = Math.PI * 2;
+    var out = new Int8Array(cols * rows), TAU = Math.PI * 2;
     for (var ci = 0; ci < cols; ci++) {
       var a = 0.03 + 0.94 * (ci + 0.5) / cols, p = 0, q = 1, be = 1;
       for (var qq = 1; qq <= Q; qq++) { var pp = Math.round(a * qq), e = Math.abs(a - pp / qq); if (e < be - 1e-12) { be = e; p = pp; q = qq; } }
@@ -321,6 +337,25 @@
         var v = f(4.2 - 8.4 * s / (rows * sub)), inn = Math.abs(v) <= 4;
         if (inn || pin || (v > 0) !== (prev > 0)) out[ci * rows + Math.min(rows - 1, Math.floor((s - 0.5) / sub))] = 1;
         prev = v; pin = inn;
+      }
+      // number of bands below the energy of row i: eigenvalues of the open chain with 8 periods (Sturm sequence), divided by 8
+      var below = function (i) {
+        var E = 4.2 - 8.4 * (i + 0.5) / rows, d = 1, cnt = 0;
+        for (var j = 0; j < 8 * q; j++) { d = cs[j % q] - E - (j ? 1 / d : 0); if (d === 0) d = 1e-12; if (d < 0) cnt++; }
+        return Math.round(cnt / 8);
+      };
+      var o = ci * rows, label = function (i0, r0, i1, r1) { // rows i0..i1 without a band found so far
+        if (r0 !== r1) { // bands too thin for the scan lie in between: find them
+          if (i1 - i0 < 2) { out[o + i1] = 127; if (i1 > i0) label(i0, r0, i0, r0); return; }
+          var im = (i0 + i1) >> 1, rm = below(im); label(i0, r0, im, rm); label(im + 1, below(im + 1), i1, r1); if (rm !== below(im + 1)) out[o + im] = 127; return;
+        }
+        if (r0 <= 0 || r0 >= q) return;
+        for (var u = 1; 2 * u < q; u++) { var w = p * u % q; if (w === r0 || q - w === r0) { out.fill(w === r0 ? u : -u, o + i0, o + i1 + 1); return; } }
+      };
+      for (var i = 0; i < rows;) {
+        if (out[o + i]) { out[o + i] = 127; i++; continue; }
+        var i0 = i; while (i < rows && !out[o + i]) i++;
+        label(i0, below(i0), i - 1, below(i - 1));
       }
     }
     return out;
@@ -389,9 +424,70 @@
     };
   }
 
-  const SCENES = { edge, lightcone, bohm, gas, butterfly, spins };
+  /* 8 ─ Tilted bands: an insulator in a constant electric field, after slow switching (NEASS, upper picture) and in the
+     ground state for the same field (lower picture). Model: chain with alternating hoppings 1 and ϑ at half filling.
+     Each column shows the energies E(k) = ±√(1 + ϑ² + 2ϑ cos k) of the two bands, shifted by the local potential; filled red
+     dots are occupied. Upper picture: the lower band stays filled. Lower picture: everything below the Fermi energy is
+     filled (local density approximation). Both were checked against the exact solution of the chain with 30, 60 and 110 cells:
+     the occupation of a cell stays 1 up to 0.002 after slow switching, and the ground state follows the local filling. */
+  function bands(W, H, dpr) {
+    const small = W < 600, th = 0.3, M = 6, gap = 2 * (1 - th), drop = 1.8 * gap; // largest voltage drop: 1.8 times the gap
+    const de = document.documentElement.lang === "de";
+    const label = de ? ["bei langsam verändertem Feld", "Grundzustand im selben Feld"] : ["slowly changing field", "ground state in the same field"];
+    const dx = small ? 11 : 14, C = Math.floor(W / dx), x0 = (W - (C - 1) * dx) / 2, u = Math.min(H * 0.34, 360) / (2 * (1 + th) + drop);
+    const lev = []; for (let m = 0; m < M; m++) lev.push(Math.sqrt(1 + th * th + 2 * th * Math.cos((m + 0.5) / M * Math.PI)));
+    const rows = [H * 0.235, H * 0.765], r = small ? 1.9 : 2.4, pol = small ? 2.5 : 3.5;
+    const ease = s => { s = Math.min(1, Math.max(0, s)); return s * s * s * (10 - 15 * s + 6 * s * s); };
+    const period = 34, field = t => { const s = t % period; return ease((s - 2) / 11) - ease((s - 21) / 11); }; // on, constant, off
+    const Y = (y, E) => y - E * u;
+    function dbl(c, xa, ya, xb, yb) { // line with an arrowhead at both ends
+      const a = Math.atan2(yb - ya, xb - xa), h = 5;
+      c.beginPath(); c.moveTo(xa, ya); c.lineTo(xb, yb);
+      for (const [x, y, s] of [[xa, ya, 1], [xb, yb, -1]]) for (const o of [-0.45, 0.45]) { c.moveTo(x, y); c.lineTo(x + s * h * Math.cos(a + o), y + s * h * Math.sin(a + o)); }
+      c.stroke();
+    }
+    return {
+      still: 17,
+      draw(c, t) {
+        const f = field(t), D = drop * f, pot = x => D * (x / W - 0.5);
+        rows.forEach((y, k) => {
+          c.fillStyle = rgba(INK, 0.045);
+          for (const s of [-1, 1]) { // the two bands
+            c.beginPath(); c.moveTo(0, Y(y, s * (1 - th) - D / 2)); c.lineTo(W, Y(y, s * (1 - th) + D / 2)); c.lineTo(W, Y(y, s * (1 + th) + D / 2)); c.lineTo(0, Y(y, s * (1 + th) - D / 2)); c.fill();
+          }
+          const ink = [], red = [];
+          for (let i = 0; i < C; i++) {
+            const x = x0 + i * dx, V = pot(x);
+            for (const s of [-1, 1]) for (const e of lev) {
+              const E = s * e + V, n = k ? Math.min(1, Math.max(0, 0.5 - E / 0.06)) : s < 0 ? 1 : 0; // occupation
+              if (n < 1) ink.push([x, Y(y, E), 1 - n]);
+              if (n > 0) red.push([x - pol * f, Y(y, E), n]); // the shift to lower potential energy is exaggerated
+            }
+          }
+          c.lineWidth = 0.9;
+          for (const [x, yy, a] of ink) { c.strokeStyle = rgba(INK, 0.3 * a); c.beginPath(); c.arc(x, yy, r - 0.3, 0, TAU); c.stroke(); }
+          for (const [x, yy, a] of red) { c.fillStyle = rgba(RED, 0.5 * a); c.beginPath(); c.arc(x, yy, r, 0, TAU); c.fill(); }
+          c.strokeStyle = rgba(GOLD, 0.85); c.lineWidth = 1.5;
+          if (k) { c.setLineDash([6, 5]); c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); c.setLineDash([]); } // Fermi energy
+          else {
+            // the two ways out of the lower band: across the gap, or by tunnelling over the distance gap / field
+            const xs = W * 0.86, top = Y(y, th - 1 + pot(xs)), len = D > 0 ? gap / D * W : Infinity;
+            dbl(c, xs, top - 3, xs, Y(y, 1 - th + pot(xs)) + 3);
+            const a = Math.min(1, Math.max(0, (xs - len - 6) / (W * 0.08)));
+            if (a > 0) { c.globalAlpha = a; dbl(c, xs - 5, top - 3, xs - len + 4, top - 3); c.globalAlpha = 1; }
+          }
+          // labels in the corners that the tilted bands leave free: top left and bottom right
+          c.font = "italic " + (small ? 15 : 18) + 'px "Source Serif 4", Georgia, serif'; c.textAlign = k ? "right" : "left"; c.fillStyle = rgba(INK, 0.55);
+          const m = small ? 14 : 28, off = (1 + th) * u + drop * u * Math.max(0, (m + c.measureText(label[k]).width) / W - 0.5) + 14;
+          c.fillText(label[k], k ? W - m : m, k ? y + off + 12 : y - off);
+        });
+      }
+    };
+  }
+
+  const SCENES = { edge, lightcone, bohm, gas, butterfly, spins, bands };
   // how often a scene is laid over itself for more contrast when the page content is hidden (the faintest ones twice)
-  const STRONG = { edge: 1, lightcone: 2, bohm: 2, gas: 1, butterfly: 2, spins: 1 };
+  const STRONG = { edge: 1, lightcone: 2, bohm: 2, gas: 1, butterfly: 2, spins: 1, bands: 1 };
   const reduce = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
   function mount(host, name, opts) {
