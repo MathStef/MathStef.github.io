@@ -332,7 +332,8 @@
      (arXiv:2612.48330, Theorem 5.4 and Corollary 4.4),
        <S_j> = ½ (c_j f_left + c_{L+1−j} f_right) ĥ ,
        odd L:  f_left = f_right = 1 ;   even L:  f_left = −f_right = x/√(1+x²),  x = c_1 h/δ_L.
-     The bulk is drawn as in the AKLT picture: each spin 1 is two spins ½, paired into singlets with the neighbours. */
+     The bulk is drawn as in the AKLT picture (not the exact Heisenberg ground state): each spin 1 is two spins ½,
+     paired into singlets with the neighbours. */
   // ½ c_j from the DMRG data in Figure 3 of the paper
   const PROFILE = [0.532038, -0.320905, 0.373251, -0.265161, 0.262433, -0.199942, 0.185465, -0.146906, 0.131691, -0.106796,
     0.093834, -0.077232, 0.067019, -0.055692, 0.047944, -0.040092, 0.034335, -0.028832, 0.024606, -0.020721, 0.017642,
@@ -341,7 +342,8 @@
     const small = W < 600, inset = small ? 20 : 34, gap = small ? 22 : 34, g = small ? 13 : 17;
     const label = document.documentElement.lang === "de" ? ["ungerade", "gerade"] : ["odd", "even"];
     let odd = Math.round((W - 2 * inset) / gap) + 1; if (odd % 2 === 0) odd++;
-    const rows = [[odd, 0.3], [odd - 1, 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
+    const far = small || H < 850; // leave room for the explanation box between the chains
+    const rows = [[odd, far ? 0.2 : 0.3], [odd - 1, far ? 0.8 : 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
     const prof = j => j < PROFILE.length ? PROFILE[j] : 0;
     const base = layer(W, H, dpr, c => {
       for (const { L, d, y } of rows) for (let j = 0; j < L; j++) {
@@ -375,8 +377,12 @@
             if (Math.abs(b) > 1 && w > 0.1) arrow(c, inset + a * g, y + b * g * 0.95, hx, hy, 1.8 + 1.5 * x, GOLD, Math.min(1, 1.15 * w), 1.6);
           }
           for (let j = 0; j < L; j++) {
+            // arrows only near the ends (about 15 sites), however strong the field is: further inside the magnetization is
+            // exponentially small, uniformly in the field strength. The cutoff depends on the site alone.
+            const near = Math.min(1, (Math.max(Math.abs(prof(j)), Math.abs(prof(L - 1 - j))) - 0.04) / 0.06);
+            if (near <= 0) continue;
             const m = prof(j) * fl + prof(L - 1 - j) * fr, w = Math.min(1, Math.abs(m) / 0.5), s = Math.sign(m);
-            if (Math.abs(m) > 0.012) arrow(c, inset + j * d, y, s * hx, s * hy, R * w, RED, 0.35 + 0.4 * w, 0.9 + 0.8 * w);
+            arrow(c, inset + j * d, y, s * hx, s * hy, R * w, RED, near * (0.35 + 0.4 * w), 0.9 + 0.8 * w);
           }
         });
       }

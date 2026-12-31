@@ -16,6 +16,8 @@ The site rebuilds within about a minute.
 | News (newest at the top; the home page shows the newest four (`news_count` in `_config.yml`), older ones move to "Past news" automatically; images in `assets/img/news/`) | `_data/news.yml` |
 | All papers (one list for both languages; titles are not translated). The home page shows the last `recent_years` years (set in `_config.yml`, currently 5); the "All publications" page (`/publications/`) shows everything | `_data/all_publications.yml` |
 | Courses (`title_de`, `text_de` = German) | `_data/teaching.yml` |
+| Text of the "Background animations" window (red bar) | `bg_about…` in `_data/en.yml` and `_data/de.yml` |
+| Explanations of the background animations (shown when the page content is hidden with the eye button), `text_de` = German | `_data/animations.yml` |
 | Projects and logos | `_data/research.yml` |
 | Books | `_data/books.yml` |
 | Portrait | replace `assets/portrait.jpg` |

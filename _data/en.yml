@@ -58,12 +58,22 @@ og_locale: en_US
 recent_publications: Recent publications
 email_alt: "Email address (please type it in)"
 # Background animation (bottom-left control)
+nav_animations: Background animations
+# Window behind "Background animations" in the red bar
+bg_about: "The animations in the background of this website are simple visualizations of physics related to my research. One of them is chosen at random each time a page loads. You control them with the three buttons in the lower left corner:"
+bg_about_next: "shows the next animation."
+bg_about_pause: "pauses the animation or lets it continue."
+bg_about_hide: "hides the content of the page, so that you see the whole animation with a short explanation and references. Click it again to bring the content back."
+bg_about_show: "Show the animation"
+close: "Close"
 bg_label: Background animation
 bg_next: Next animation
 bg_pause: Pause animation
 bg_play: Play animation
 bg_hide: Hide page content
 bg_show: Show page content
+bg_reference: Reference
+bg_references: References
 bg_edge: Chiral edge states
 bg_gas: Equilibration of a hard-disk gas
 bg_butterfly: Hofstadter butterfly
