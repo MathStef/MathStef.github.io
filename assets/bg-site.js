@@ -31,6 +31,8 @@
   }
   const bare = () => document.documentElement.classList.contains("bg-only");
   hd.addEventListener("click", () => setBare(!bare()));
+  // "Background animations" in the red bar of the home page does the same as the eye button
+  for (const b of document.querySelectorAll(".bg-open")) { b.hidden = false; b.addEventListener("click", () => { setBare(true); hd.focus({ preventScroll: true }); }); }
   document.addEventListener("keydown", e => { if (e.key === "Escape" && bare()) setBare(false); });
   next.addEventListener("click", () => { i = (i + 1) % order.length; show(); });
   pz.addEventListener("click", () => { paused = !paused; store.set("bg-paused", paused ? "1" : "0"); setPause(); if (inst) inst.pause(paused); });

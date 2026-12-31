@@ -58,6 +58,7 @@ og_locale: en_US
 recent_publications: Recent publications
 email_alt: "Email address (please type it in)"
 # Background animation (bottom-left control)
+nav_animations: Background animations
 bg_label: Background animation
 bg_next: Next animation
 bg_pause: Pause animation

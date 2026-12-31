@@ -56,6 +56,7 @@ og_locale: de_DE
 recent_publications: Aktuelle Publikationen
 email_alt: "E-Mail-Adresse (bitte abtippen)"
 # Hintergrundanimation (Schalter unten links)
+nav_animations: Hintergrundanimationen
 bg_label: Hintergrundanimation
 bg_next: Nächste Animation
 bg_pause: Animation anhalten
