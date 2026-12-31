@@ -1,0 +1,92 @@
+# Explanations of the background animations. They appear in a white box when a visitor hides the page content
+# with the eye button. The titles are the bg_... labels in en.yml and de.yml.
+# paper: the "page" name of a publication in all_publications.yml; authors, title and journal are taken from there.
+# place: where the box stands, "middle" or "bottom", so that it covers as little of the animation as possible.
+
+- key: edge
+  place: middle
+  text: >-
+    A strip of a two-dimensional topological insulator (a Chern insulator), drawn as a honeycomb lattice. No current flows in the
+    interior, but electrons (red) move along the edges, in one direction at the top and in the opposite
+    direction at the bottom. The total edge current is fixed by a property of the interior, the
+    magnetization, and does not depend on the details of the boundary.
+  text_de: >-
+    Ein Streifen eines zweidimensionalen topologischen Isolators (Chern-Isolator), gezeichnet als Wabengitter. Im Inneren fließt
+    kein Strom, aber entlang der Ränder bewegen sich Elektronen (rot), oben in die eine und unten in die
+    entgegengesetzte Richtung. Der gesamte Randstrom ist durch eine Eigenschaft des Inneren festgelegt, die
+    Magnetisierung, und hängt nicht von den Details des Randes ab.
+  paper: from-orbital-magnetism-to-bulk-edge-correspondence
+
+- key: gas
+  place: bottom
+  text: >-
+    A gas of hard disks starts tightly packed in a corner. The disks move in straight lines and collide
+    elastically. Although these laws make no distinction between past and future, the gas spreads out and then
+    fills the page evenly: it reaches equilibrium. A few disks are red so that you can follow them. The
+    simulation is classical. The paper below studies the same question for quantum systems.
+  text_de: >-
+    Ein Gas harter Scheiben startet dicht gepackt in einer Ecke. Die Scheiben bewegen sich geradlinig und stoßen
+    elastisch. Obwohl diese Gesetze nicht zwischen Vergangenheit und Zukunft unterscheiden, breitet sich das Gas
+    aus und füllt die Seite schließlich gleichmäßig: Es erreicht das Gleichgewicht. Einige Scheiben sind rot,
+    damit man sie verfolgen kann. Die Simulation ist klassisch. Die unten genannte Arbeit untersucht dieselbe
+    Frage für Quantensysteme.
+  paper: macroscopic-thermalization-for-highly-degenerate-hamiltonians-after-slight-perturbation
+
+- key: butterfly
+  place: bottom
+  text: >-
+    The allowed energies (vertical) of electrons on a square lattice, plotted against the strength of a
+    magnetic field (horizontal). The picture is a fractal. The red line sweeps through the field strengths and
+    lights up the allowed energies at each of them. In every gap between them the Hall conductivity is an integer
+    multiple of e²/h. The paper below shows that this remains true for weakly interacting electrons.
+  text_de: >-
+    Die erlaubten Energien (vertikal) von Elektronen auf einem Quadratgitter, aufgetragen gegen die Stärke eines
+    Magnetfelds (horizontal). Das Bild ist ein Fraktal. Die rote Linie durchläuft die Feldstärken und hebt
+    jeweils die erlaubten Energien hervor. In jeder Lücke dazwischen ist die Hall-Leitfähigkeit ein ganzzahliges
+    Vielfaches von e²/h. Die unten genannte Arbeit zeigt, dass dies auch für schwach
+    wechselwirkende Elektronen gilt.
+  paper: the-colored-hofstadter-butterfly-as-a-many-body-quantum-hall-phase-diagram
+
+- key: lightcone
+  place: bottom
+  text: >-
+    Each row of dots is a chain of quantum spins, and time runs downwards. Now and then a spin is disturbed at a
+    random place. The disturbance (red) spreads at a limited speed, so it stays inside a cone, similar to the light
+    cone in relativity. Outside the cone its effect is not zero, but exponentially small. Lieb–Robinson bounds
+    make this precise. The drawing is schematic.
+  text_de: >-
+    Jede Punktreihe ist eine Kette von Quantenspins, und die Zeit läuft nach unten. Ab und zu wird an einer
+    zufälligen Stelle ein Spin gestört. Die Störung (rot) breitet sich mit begrenzter Geschwindigkeit aus und bleibt
+    daher in einem Kegel, ähnlich dem Lichtkegel der Relativitätstheorie. Außerhalb des Kegels ist ihre Wirkung
+    nicht null, aber exponentiell klein. Lieb-Robinson-Schranken machen dies präzise. Die Darstellung ist
+    schematisch.
+  paper: lieb-robinson-bounds-automorphic-equivalence-and-lppl-for-long-range-interacting-fermions
+
+- key: bohm
+  place: bottom
+  text: >-
+    In Bohmian mechanics, particles have definite positions and are guided by the wave function. The grey
+    lines are possible paths behind a double slit, computed from the Schrödinger equation. Particles (red) arrive
+    one at a time, each from a random starting point within the slits. Every particle passes through only one
+    slit, and yet the dots on the screen at the right gradually build up the interference pattern.
+  text_de: >-
+    In der Bohmschen Mechanik haben Teilchen stets einen Ort und werden von der Wellenfunktion geführt. Die
+    grauen Linien sind mögliche Bahnen hinter einem Doppelspalt, berechnet aus der Schrödingergleichung. Die
+    Teilchen (rot) kommen einzeln, jedes von einem zufälligen Startpunkt in den Spalten. Jedes Teilchen geht
+    durch nur einen Spalt, und doch entsteht aus den Punkten auf dem Schirm rechts nach und nach das
+    Interferenzmuster.
+  paper: bohmian-mechanics-the-physics-and-mathematics-of-quantum-theory
+
+- key: spins
+  place: middle
+  text: >-
+    Two open chains of spins of size one, in which neighbours prefer to point in opposite directions. In the bulk the
+    spins are paired and show no direction, but each end behaves like a free spin 1/2. A weak magnetic field (gold)
+    acts on the first spin only. In the ground state, the far end follows: along the field for odd length,
+    against it for even length.
+  text_de: >-
+    Zwei offene Ketten aus Spins der Größe eins, in denen Nachbarn bevorzugt in entgegengesetzte Richtungen zeigen. Im
+    Inneren sind die Spins gepaart und zeigen keine Richtung, aber jedes Ende verhält sich wie ein freier
+    Spin 1/2. Ein schwaches Magnetfeld (gold) wirkt nur auf den ersten Spin. Im Grundzustand folgt das andere Ende:
+    bei ungerader Länge in Richtung des Feldes, bei gerader Länge entgegengesetzt.
+  paper: edge-spins-and-the-low-energy-spectrum-of-open-quantum-spin-chains

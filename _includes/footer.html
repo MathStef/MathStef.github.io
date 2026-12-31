@@ -8,5 +8,13 @@
   <button type="button" class="bg-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="p" x="3.5" y="2.5" width="3" height="11" rx=".8"/><rect class="p" x="9.5" y="2.5" width="3" height="11" rx=".8"/><path class="r" d="M4.5 2.5v11l9-5.5z"/></svg></button>
   <button type="button" class="bg-hide"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="e" d="M1.2 8C2.8 5 5.2 3.5 8 3.5S13.2 5 14.8 8C13.2 11 10.8 12.5 8 12.5S2.8 11 1.2 8z"/><circle cx="8" cy="8" r="2.1"/><path class="s" d="M3 13.5 13 2.5"/></svg></button>
 </div>
+<div id="bginfo" class="bginfo" aria-live="polite" data-nosnippet hidden>
+  {% for a in site.data.animations %}{% assign k = "bg_" | append: a.key %}{% assign q = site.data.all_publications | where: "page", a.paper | first %}<div data-key="{{ a.key }}" data-place="{{ a.place }}" hidden>
+    <h2>{{ t[k] }}</h2>
+    <p>{% if de %}{{ a.text_de }}{% else %}{{ a.text }}{% endif %}</p>
+    {% if q %}<p class="ref">{{ t.bg_reference }}: {{ q.authors }}, <a href="/publications/{{ q.page }}/">{{ q.title }}</a>, {% if q.venue != "" %}{{ q.venue }}{% else %}arXiv:{{ q.arxiv }} ({{ q.year }}){% endif %}</p>{% endif %}
+  </div>
+  {% endfor %}
+</div>
 <script src="/assets/bg.js?v={{ site.time | date: '%s' }}" defer></script>
 <script src="/assets/bg-site.js?v={{ site.time | date: '%s' }}" defer></script>

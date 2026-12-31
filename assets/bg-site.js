@@ -9,11 +9,13 @@
   const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause"), hd = ctl.querySelector(".bg-hide");
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const info = document.getElementById("bginfo");
   let i = Math.floor(Math.random() * order.length), paused = store.get("bg-paused") === "1", inst = null;
   function show() {
     if (inst) inst.destroy();
     inst = MathBG.mount(host, order[i], { paused });
     ctl.title = names[order[i]];
+    if (info) for (const d of info.children) { d.hidden = d.dataset.key !== order[i]; if (!d.hidden) info.dataset.place = d.dataset.place; }
     next.setAttribute("aria-label", ctl.dataset.next + ": " + names[order[(i + 1) % order.length]]);
     next.title = next.getAttribute("aria-label");
   }
@@ -22,8 +24,9 @@
     pz.setAttribute("aria-label", paused ? ctl.dataset.play : ctl.dataset.pause); pz.title = pz.getAttribute("aria-label");
     pz.classList.toggle("is-paused", paused);
   }
-  function setBare(b) { // hide the page content so that only the animation shows; not remembered between pages
+  function setBare(b) { // hide the page content and explain the animation instead; not remembered between pages
     document.documentElement.classList.toggle("bg-only", b);
+    if (info) info.hidden = !b; // the box with the explanation takes the place of the content
     hd.setAttribute("aria-label", b ? ctl.dataset.show : ctl.dataset.hide); hd.title = hd.getAttribute("aria-label");
   }
   const bare = () => document.documentElement.classList.contains("bg-only");

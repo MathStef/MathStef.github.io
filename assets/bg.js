@@ -341,7 +341,8 @@
     const small = W < 600, inset = small ? 20 : 34, gap = small ? 22 : 34, g = small ? 13 : 17;
     const label = document.documentElement.lang === "de" ? ["ungerade", "gerade"] : ["odd", "even"];
     let odd = Math.round((W - 2 * inset) / gap) + 1; if (odd % 2 === 0) odd++;
-    const rows = [[odd, 0.3], [odd - 1, 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
+    const far = small || H < 850; // leave room for the explanation box between the chains
+    const rows = [[odd, far ? 0.2 : 0.3], [odd - 1, far ? 0.8 : 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
     const prof = j => j < PROFILE.length ? PROFILE[j] : 0;
     const base = layer(W, H, dpr, c => {
       for (const { L, d, y } of rows) for (let j = 0; j < L; j++) {
