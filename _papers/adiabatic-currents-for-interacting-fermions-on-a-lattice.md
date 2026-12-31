@@ -27,7 +27,7 @@ related:
   - adiabatic-theorem-in-the-thermodynamic-limit-systems-with-a-uniform-gap
   - near-linearity-of-the-macroscopic-hall-current-response-in-infinitely-extended-gapped-fermion
   - the-generalized-adiabatic-theorem-for-extended-lattice-systems
-  - a-note-on-hall-conductance-and-hall-conductivity-in-interacting-fermion-systems
+  - quantum-adiabatic-theorem
 bibtex: |-
   @article{monaco2019adiabatic,
     author = {Monaco, Domenico and Teufel, Stefan},

@@ -12,8 +12,8 @@ pub_year: 2005
 venue: Conference proceedings, 186–192 (2005)
 description: Semiclassical dynamics of an electron moving in a slowly perturbed periodic potential. Stefan Teufel, Gianluca Panati. Conference proceedings, 186–192 (2005)
 related:
-  - semiclassical-limit-for-the-schrodinger-equation-with-a-short-scale-periodic-potential
   - effective-dynamics-for-bloch-electrons-peierls-substitution-and-beyond
+  - semiclassical-limit-for-the-schrodinger-equation-with-a-short-scale-periodic-potential
   - motion-of-electrons-in-adiabatically-perturbed-periodic-structures
   - propagation-of-wigner-functions-for-the-schrodinger-equation-with-a-perturbed-periodic-potential
 bibtex: |-
