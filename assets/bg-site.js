@@ -1,12 +1,12 @@
-/* Picks one background at random on each page load, and wires the small switch / pause control.
+/* Picks one background at random on each page load, and wires the small switch / pause / hide-content control.
    Names and labels come from data-* attributes set in _includes/footer.html (EN/DE). */
 (function () {
   "use strict";
   const host = document.getElementById("bg"), ctl = document.getElementById("bgctl");
   if (!host || !ctl || !window.MathBG || !window.ResizeObserver) { if (ctl) ctl.hidden = true; return; }
-  const order = ["edge", "gas", "lightcone", "butterfly", "bohm"];
+  const order = ["edge", "gas", "lightcone", "butterfly", "bohm", "spins"];
   const names = JSON.parse(ctl.dataset.names);
-  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause");
+  const next = ctl.querySelector(".bg-next"), pz = ctl.querySelector(".bg-pause"), hd = ctl.querySelector(".bg-hide");
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   let i = Math.floor(Math.random() * order.length), paused = store.get("bg-paused") === "1", inst = null;
@@ -22,9 +22,16 @@
     pz.setAttribute("aria-label", paused ? ctl.dataset.play : ctl.dataset.pause); pz.title = pz.getAttribute("aria-label");
     pz.classList.toggle("is-paused", paused);
   }
+  function setBare(b) { // hide the page content so that only the animation shows; not remembered between pages
+    document.documentElement.classList.toggle("bg-only", b);
+    hd.setAttribute("aria-label", b ? ctl.dataset.show : ctl.dataset.hide); hd.title = hd.getAttribute("aria-label");
+  }
+  const bare = () => document.documentElement.classList.contains("bg-only");
+  hd.addEventListener("click", () => setBare(!bare()));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && bare()) setBare(false); });
   next.addEventListener("click", () => { i = (i + 1) % order.length; show(); });
   pz.addEventListener("click", () => { paused = !paused; store.set("bg-paused", paused ? "1" : "0"); setPause(); if (inst) inst.pause(paused); });
   if (reduce) pz.hidden = true;
   document.documentElement.classList.add("has-bg");
-  ctl.hidden = false; setPause(); show();
+  ctl.hidden = false; setPause(); setBare(false); show();
 })();

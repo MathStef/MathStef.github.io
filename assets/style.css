@@ -139,6 +139,10 @@ footer a{color:#fff}
 .bgctl svg{width:14px;height:14px;fill:currentColor}
 .bgctl .bg-pause .r,.bgctl .bg-pause.is-paused .p{display:none}
 .bgctl .bg-pause.is-paused .r{display:inline}
+.bgctl .bg-hide svg{width:17px;height:17px}
+.bgctl .bg-hide .e,.bgctl .bg-hide .s{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+.bg-only .bg-hide .s{display:none}
+@media screen{.bg-only body>:not(#bg):not(.bgctl){visibility:hidden}}
 @media(max-width:720px){.bgctl{left:10px;bottom:10px}}
 @media print{#bg,.bgctl{display:none}}
 /* paper pages */
