@@ -379,7 +379,13 @@
     let odd = Math.round((W - 2 * inset) / gap) + 1; if (odd % 2 === 0) odd++;
     const far = small || H < 850; // leave room for the explanation box between the chains
     const rows = [[odd, far ? 0.2 : 0.3], [odd - 1, far ? 0.8 : 0.72]].map(([L, f]) => { const d = (W - 2 * inset) / (L - 1); return { L, d, y: H * f, R: Math.min(d * 0.46, 16) }; });
-    const prof = j => j < PROFILE.length ? PROFILE[j] : 0;
+    // Narrow screens show a short chain, in which the true profile would still be large in the middle. There the decay is
+    // sped up in proportion, so that the middle site always sits at least 20 sites deep in the profile; signs still alternate.
+    const sc = Math.max(1, 40 / (odd - 1));
+    const prof = j => {
+      const s = j * sc, k = Math.floor(s + 1e-9), u = Math.max(0, s - k); if (k >= PROFILE.length) return 0;
+      return (j % 2 ? -1 : 1) * ((1 - u) * Math.abs(PROFILE[k]) + u * Math.abs(PROFILE[k + 1] || 0));
+    };
     const base = layer(W, H, dpr, c => {
       for (const { L, d, y } of rows) for (let j = 0; j < L; j++) {
         const x = inset + j * d, q = d * 0.2;
@@ -412,7 +418,7 @@
             if (Math.abs(b) > 1 && w > 0.1) arrow(c, inset + a * g, y + b * g * 0.95, hx, hy, 1.8 + 1.5 * x, GOLD, Math.min(1, 1.15 * w), 1.6);
           }
           for (let j = 0; j < L; j++) {
-            // arrows only near the ends (about 15 sites), however strong the field is: further inside the magnetization is
+            // arrows only near the ends (about 15 sites, fewer in a short chain), however strong the field is: further inside the magnetization is
             // exponentially small, uniformly in the field strength. The cutoff depends on the site alone.
             const near = Math.min(1, (Math.max(Math.abs(prof(j)), Math.abs(prof(L - 1 - j))) - 0.04) / 0.06);
             if (near <= 0) continue;
